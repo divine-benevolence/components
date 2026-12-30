@@ -52,7 +52,7 @@ Plain HTML, CSS and WebGL 2. No framework, no build step.
 
 To run it, start `python3 -m http.server` in this folder and open `localhost:8000`. Add `?fine` to an address for full sharpness on a slow machine.
 
-**A new page** needs a folder with an `index.html` whose sections carry `data-view`, a file that builds its boxes, and one that says how each view looks. Copy `motion/`, the smallest, and start from there.
+**A new page** needs a folder with an `index.html` whose sections carry `data-view`, a file that builds its boxes, and one that says how each view looks. Add its address to `sitemap.xml`. Copy `motion/`, the smallest, and start from there.
 
 **Smooth scrolling is a rule here.** Everything a page needs is built, sent to the graphics card and drawn once before the page opens. While you scroll, nothing is made, measured or loaded. A slow device draws fewer pixels, and only that.
 

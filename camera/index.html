@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camera: It counts the light — Karamjot Singh</title>
+<meta name="description" content="What is inside a phone camera? Follow a few particles of light through the lens into a sensor that sees no colour, and out again as a photograph.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/camera/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/camera/">
+<meta property="og:title" content="It counts the light">
+<meta property="og:description" content="What is inside a phone camera? Follow a few particles of light through the lens into a sensor that sees no colour, and out again as a photograph.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/camera/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="mod:hero">
+  <h1 class="sign">It counts the light</h1>
+  <div class="hero-text">
+    <p>A photograph begins with particles of light falling into millions of tiny wells. The camera counts them. Everything else is guesswork, and it guesses very well.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="mod:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A lens throws a small, upside-down picture onto a chip. The chip is a field of wells, one for each dot. Light that falls into a well knocks electrons loose, and the camera counts them. Many means bright, few means dark.</p><p>The wells cannot see colour, and in a phone they are smaller than a bacterium. So most of the work happens afterwards, in software.</p><p>The two main cameras we compare are the <b>iPhone 18 Pro's</b>, with 48 million dots, and the <b>Galaxy S26 Ultra's</b>, with 200 million.</p>
+  </div>
+</section>
+<section class="say" data-view="lens:say" id="lens" data-name="The lens"><h2 class="sign">How does it make a picture at all?</h2></section>
+<section class="stop">
+  <div class="block" data-view="lens">
+    <h3>Seven or eight at once</h3><p class="fate">The lens stack</p>
+    <p>One lens bends the edge of a picture more than its middle, and blue more than red. So there is a stack, and each one repairs what the last one spoiled. In a phone they are moulded from plastic, in shapes no one could grind from glass.</p>
+  </div>
+  <div class="block" data-view="iris">
+    <h3>The hole</h3>
+    <p>The wider it is, the more light comes in, and the less of the picture is sharp from front to back. In most phones it never changes. A few have small blades again, like a real camera.</p><dl class="pair"><div><dt>iPhone 18 Pro</dt><dd>Blades that close, from f/1.5 to f/4</dd></div><div><dt>Galaxy S26 Ultra</dt><dd>Always wide open, at f/1.4</dd></div></dl>
+  </div>
+  <div class="block" data-view="coil">
+    <h3>It floats</h3><p class="fate">Focus and stabiliser</p>
+    <p>The whole stack hangs in a cage of thin springs, between magnets and coils. A little current moves it up and down to focus. More of it moves it sideways against the shaking of your hand, thousands of times a second. The <a href="../motion/">motion sensors</a> tell it where to go.</p>
+  </div>
+</section>
+<section class="ans" data-view="lens:ans"><p class="sign">With eight mistakes that cancel.</p></section>
+<section class="say" data-view="well:say" id="sensor" data-name="The sensor"><h2 class="sign">What does the light fall on?</h2></section>
+<section class="stop">
+  <div class="block" data-view="well">
+    <h3>A field of wells</h3><p class="fate">The photodiode</p>
+    <p>Each particle of light, a photon, that lands in the silicon sets one electron free. The electrons gather in the well below. When the time is up, they are counted.</p><p><b>Why size matters:</b> light comes in like rain, not evenly. A small bucket in light rain may get three drops or seven. That uncertainty is the grain you see in dark photos, and only more light helps.</p>
+  </div>
+  <div class="block" data-view="micro">
+    <h3>A lens on every well</h3>
+    <p>There are walls and wires between the wells, and light that falls there would be lost. So every well has a drop of plastic on top that bends the light into it. Deep walls keep it from leaking to the neighbour.</p>
+  </div>
+  <div class="block" data-view="back">
+    <h3>Turned over</h3>
+    <p>Sensors used to have their wires on top, in the way of the light. Then somebody turned them over, ground away the back and let the light in from there. Today a second chip with the counting circuits is glued underneath, and sometimes a third.</p>
+  </div>
+</section>
+<section class="ans" data-view="well:ans"><p class="sign">Millions of wells.</p></section>
+<section class="say" data-view="bayer:say" id="colour" data-name="Colour"><h2 class="sign">It sees no colour. So how?</h2></section>
+<section class="stop">
+  <div class="block" data-view="bayer">
+    <h3>Coloured glass</h3><p class="fate">The Bayer pattern</p>
+    <p>An electron does not remember what colour set it free. So each well gets a filter, red, green or blue. There are twice as many green ones, because our eyes are keenest there.</p><p>Every dot now knows one colour, and two thirds of the light has been thrown away.</p>
+  </div>
+  <div class="block" data-view="mosaic">
+    <h3>And two thirds are guessed</h3>
+    <p>The other two colours of each dot are worked out from its neighbours. If the wells around it say red, this one is probably red as well. It is called <b>demosaicing</b>. In every photograph you have ever taken with a phone, two thirds of the colour was a guess.</p>
+  </div>
+  <div class="block" data-view="quad">
+    <h3>Four act as one</h3>
+    <p>Why 200 million dots, if the photo has 12 or 24? Because in the dark, four or sixteen neighbours under the same colour pool their electrons and act as one big well. In bright light each works alone, and you can zoom in.</p><dl class="pair"><div><dt>iPhone 18 Pro</dt><dd>48 million wells, 1.2 thousandths of a millimetre wide</dd></div><div><dt>Galaxy S26 Ultra</dt><dd>200 million wells, half as wide, on the same area</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="bayer:ans"><p class="sign">It guesses from next door.</p></section>
+<section class="say" data-view="stack:say" id="software" data-name="Software"><h2 class="sign">Then why do phone photos look so good?</h2></section>
+<section class="stop">
+  <div class="block" data-view="stack">
+    <h3>Because it took nine</h3><p class="fate">Computational photography</p>
+    <p>Before you press the button, the phone is already taking pictures and throwing them away. When you press, it keeps a handful, some short and some long. It lays them over each other, moves them until they fit, and averages the grain away.</p><p>Bright sky comes from a short one, the dark corner from a long one. This is the real advance of the last fifteen years, and there is <a href="https://divine-benevolence.github.io/computational-photography/">a whole guide</a> to it.</p>
+  </div>
+  <div class="block" data-view="read">
+    <h3>Row by row</h3>
+    <p>The wells are not read all at once but from top to bottom, in a few thousandths of a second. If something moves faster than that, it bends. Look at a photo of a propeller.</p>
+  </div>
+</section>
+<section class="ans" data-view="stack:ans"><p class="sign">It is nine photos.</p></section>
+<section class="talk" data-view="mod:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Two main cameras</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Two main cameras"><table class="board"><thead><tr><td></td><th scope="col">iPhone 18 Pro</th><th scope="col">Galaxy S26 Ultra</th></tr></thead><tbody>
+      <tr><th scope="row">Wells</th><td>48 million</td><td>200 million</td></tr>
+      <tr><th scope="row">Width of one</th><td>About 1.2 µm</td><td>About 0.6 µm</td></tr>
+      <tr><th scope="row">Size of the sensor</th><td>About 10 by 7 mm</td><td>About 10 by 7 mm</td></tr>
+      <tr><th scope="row">Opening</th><td>f/1.5 to f/4, with blades</td><td>f/1.4, fixed</td></tr>
+      <tr><th scope="row">Normal photo</th><td>24 million dots</td><td>12 or 24 million dots</td></tr>
+      <tr><th scope="row">Sensor made by</th><td>Sony, according to reports</td><td>Samsung</td></tr>
+    </tbody></table></div>
+    <p>The two sensors are about the same size, so they catch about the same light. One cuts the field into fewer, larger plots. The other cuts it finely and joins them when it is dark. The photos differ mostly because of taste, in the software.</p>
+  </div>
+</section>
+<section class="talk last" data-view="mod:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A camera counts particles of light, and works out the rest.</p>
+      <ul>
+        <li data-hue="sky"><b>The lenses</b> make the picture and repair each other.</li>
+        <li data-hue="steel"><b>The aperture</b> sets how much light comes in.</li>
+        <li data-hue="gold"><b>Coils and magnets</b> focus, and hold it still.</li>
+        <li data-hue="azure"><b>The wells</b> (photodiodes) turn photons into electrons.</li>
+        <li data-hue="white"><b>Microlenses</b> bring the light into the well.</li>
+        <li data-hue="lime"><b>Colour filters</b> let each well see one colour.</li>
+        <li data-hue="orange"><b>Demosaicing</b> guesses the other two.</li>
+        <li data-hue="violet"><b>Stacking</b> makes one good photo from many poor ones.</li>
+      </ul>
+      <h3>What makes a dark photo better?</h3>
+      <p><b>More light</b>: a larger sensor, a wider opening, a longer time, or more pictures.</p>
+      <h3>More megapixels?</h3>
+      <p>They help when it is <b>bright</b> and you zoom. In the dark, <b>large wells</b> win, or small ones that work together.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="mod:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The camera is drawn from imagination</b>, after the general plan of a phone camera. There are far fewer wells than in a real one, their colours are only there to show the filters, and of the nine photographs only five are drawn.</p><p><b>The figures</b> come from comparisons published in 2026. They disagree a little on the exact size of the iPhone's sensor. Apple does not say who makes it.</p>
+      <ul class="links">
+        <li><a href="https://www.phonearena.com/phones/compare/Samsung-Galaxy-S26-Ultra,Apple-iPhone-18-Pro/phones/12802,12884">PhoneArena: the two phones compared</a></li>
+        <li><a href="https://www.dpreview.com/news/iphone-18-pro-vs-pixel-11-pro-vs-galaxy-s26-which-flagship-wins/">DPReview: three flagships</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Bayer_filter">Wikipedia: Bayer filter</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Back-illuminated_sensor">Wikipedia: back-illuminated sensor</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Camera&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/camera/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

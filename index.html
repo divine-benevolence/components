@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
-<link rel="stylesheet" href="engine/base.css?v=2">
+<link rel="stylesheet" href="engine/base.css?v=3">
 <script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
 </head>
 <body>
@@ -54,11 +54,41 @@
     <p class="fate">Apple M6 and AMD Ryzen</p>
     <p><a class="go" href="cpu/">Open the processor</a></p>
   </div>
+  <div class="block" data-view="gpu" id="gpu" data-name="Graphics card">
+    <h2>Graphics card</h2>
+    <p>Eight million dots, right now. Lift off the fans, and follow one triangle until it is light on a screen.</p>
+    <p class="fate">Nvidia RTX 5090 and AMD RX 9070 XT</p>
+    <p><a class="go" href="gpu/">Open the graphics card</a></p>
+  </div>
   <div class="block" data-view="ai" id="ai" data-name="AI accelerator">
     <h2>AI accelerator</h2>
     <p>The machine that guesses. Leave a sentence unfinished, and follow it through a chip that only multiplies and adds.</p>
     <p class="fate">Nvidia Rubin and Google's TPU</p>
     <p><a class="go" href="ai/">Open the accelerator</a></p>
+  </div>
+  <div class="block" data-view="memory" id="memory" data-name="Memory">
+    <h2>Memory</h2>
+    <p>It forgets, all the time. Billions of tiny buckets of charge, all of them leaking, and something that never stops filling them.</p>
+    <p class="fate">DDR5 sticks and LPDDR5X</p>
+    <p><a class="go" href="memory/">Open the memory</a></p>
+  </div>
+  <div class="block" data-view="euv" id="euv" data-name="Chip printer">
+    <h2>The machine that prints chips</h2>
+    <p>It prints with a tiny sun. Drops of tin, a laser, and the flattest mirrors ever made. Everything on this board depends on it.</p>
+    <p class="fate">ASML's EUV and High-NA machines</p>
+    <p><a class="go" href="euv/">Open the machine</a></p>
+  </div>
+  <div class="block" data-view="camera" id="camera" data-name="Camera">
+    <h2>Camera</h2>
+    <p>It counts the light. A field of millions of wells that see no colour, and guess two thirds of it.</p>
+    <p class="fate">iPhone 18 Pro and Galaxy S26 Ultra</p>
+    <p><a class="go" href="camera/">Open the camera</a></p>
+  </div>
+  <div class="block" data-view="screen" id="screen" data-name="Monitor">
+    <h2>Monitor</h2>
+    <p>There is no white. Go close enough, and it falls apart into red, green and blue.</p>
+    <p class="fate">OLED and mini-LED</p>
+    <p><a class="go" href="screen/">Open the screen</a></p>
   </div>
   <div class="block" data-view="radio" id="radio" data-name="Wi-Fi, 5G and GPS">
     <h2>Wi-Fi, 5G and GPS</h2>
@@ -78,41 +108,17 @@
     <p class="fate">Apple Face ID and Google Pixel</p>
     <p><a class="go" href="face/">Open the scanner</a></p>
   </div>
-  <div class="block" data-view="camera" id="camera" data-name="Camera">
-    <h2>Camera</h2>
-    <p>A field of millions of wells that count light. Each one sees a single colour and guesses the other two.</p>
-    <p class="fate">Sony and Samsung sensors</p><p class="note">Not written yet</p>
-  </div>
-  <div class="block" data-view="mic" id="mic" data-name="Microphone">
-    <h2>Microphone</h2>
-    <p>A drum skin thinner than a hair, cut from silicon, that moves by less than the width of an atom when you whisper.</p>
-    <p class="fate">The one in a phone and the one in a studio</p><p class="note">Not written yet</p>
-  </div>
-  <div class="block" data-view="speaker" id="speaker" data-name="Speaker">
-    <h2>Speaker</h2>
-    <p>A magnet, a coil and a cone. And the tricks that get deep sound out of a laptop thinner than a finger.</p>
-    <p class="fate">A MacBook and a hi-fi</p><p class="note">Not written yet</p>
-  </div>
-  <div class="block" data-view="screen" id="screen" data-name="Monitor">
-    <h2>Monitor</h2>
-    <p>Look closely enough at white on a screen, and it is red, green and blue, standing close together.</p>
-    <p class="fate">OLED and mini-LED</p><p class="note">Not written yet</p>
-  </div>
   <div class="block" data-view="touch" id="touch" data-name="Touch and fingerprint">
     <h2>Touch and fingerprint</h2>
     <p>A net of wires too thin to see, that feels your finger before it lands. And the light or sound that reads its ridges.</p>
     <p class="fate">Samsung and Apple</p>
     <p class="note">Not written yet</p>
   </div>
-  <div class="block" data-view="memory" id="memory" data-name="Memory">
-    <h2>Memory</h2>
-    <p>Billions of tiny buckets of charge, all of them leaking. It has to read itself again many times a second, or forget.</p>
-    <p class="fate">Laptop memory and the stacks beside AI chips</p><p class="note">Not written yet</p>
-  </div>
-  <div class="block" data-view="gpu" id="gpu" data-name="Graphics card">
-    <h2>Graphics card</h2>
-    <p>Thousands of simple calculators in step. Why the chip that draws games is also the one that trains AI.</p>
-    <p class="fate">Nvidia and AMD</p><p class="note">Not written yet</p>
+  <div class="block" data-view="battery" id="battery" data-name="Battery and charger">
+    <h2>Battery and charger</h2>
+    <p>Lithium that moves from one side to the other and back, a thousand times. And a charger that shrank to the size of an egg.</p>
+    <p class="fate">A phone's battery and an electric car's</p>
+    <p class="note">Not written yet</p>
   </div>
   <div class="block" data-view="ssd" id="ssd" data-name="SSD">
     <h2>SSD</h2>
@@ -124,27 +130,25 @@
     <p>The land the cities are built on. Most of it is about delivering power, very evenly.</p>
     <p class="fate">A desktop board and the inside of a MacBook</p><p class="note">Not written yet</p>
   </div>
-  <div class="block" data-view="battery" id="battery" data-name="Battery and charger">
-    <h2>Battery and charger</h2>
-    <p>Lithium that moves from one side to the other and back, a thousand times. And a charger that shrank to the size of an egg.</p>
-    <p class="fate">A phone's battery and an electric car's</p>
-    <p class="note">Not written yet</p>
-  </div>
   <div class="block" data-view="ports" id="ports" data-name="Ports">
     <h2>Ports</h2>
     <p>Twenty-four pins that work either way up, and what they say to each other before anything else happens.</p>
     <p class="fate">USB-C, HDMI and DisplayPort</p><p class="note">Not written yet</p>
   </div>
+  <div class="block" data-view="mic" id="mic" data-name="Microphone">
+    <h2>Microphone</h2>
+    <p>A drum skin thinner than a hair, cut from silicon, that moves by less than the width of an atom when you whisper.</p>
+    <p class="fate">The one in a phone and the one in a studio</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="speaker" id="speaker" data-name="Speaker">
+    <h2>Speaker</h2>
+    <p>A magnet, a coil and a cone. And the tricks that get deep sound out of a laptop thinner than a finger.</p>
+    <p class="fate">A MacBook and a hi-fi</p><p class="note">Not written yet</p>
+  </div>
   <div class="block" data-view="watch" id="watch" data-name="System in a package">
     <h2>System in a package</h2>
     <p>A whole computer, with its radios and sensors, poured into one block of resin and worn on a wrist.</p>
     <p class="fate">Apple Watch and Galaxy Watch</p><p class="note">Not written yet</p>
-  </div>
-  <div class="block" data-view="euv" id="euv" data-name="Chip printer">
-    <h2>The machine that prints chips</h2>
-    <p>Drops of tin, a laser, and the flattest mirrors ever made. It is as big as a bus, and everything on this board depends on it.</p>
-    <p class="fate">ASML's EUV machines</p>
-    <p class="note">Not written yet</p>
   </div>
 </section>
 
@@ -161,9 +165,9 @@
   <span class="footer-links"><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Components&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Send feedback</a></span>
 </footer>
 
-<script src="engine/stage.js?v=2"></script>
-<script src="engine/journey.js?v=2"></script>
-<script src="hub.js?v=2"></script>
+<script src="engine/stage.js?v=3"></script>
+<script src="engine/journey.js?v=3"></script>
+<script src="hub.js?v=3"></script>
 <script src="/assets/footbar.js" defer></script>
 </body>
 </html>

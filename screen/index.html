@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitor: There is no white — Karamjot Singh</title>
+<meta name="description" content="How does a screen make a picture? Go close, until white falls apart into red, green and blue, and see how OLED and mini-LED screens are built.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/screen/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/screen/">
+<meta property="og:title" content="There is no white">
+<meta property="og:description" content="How does a screen make a picture? Go close, until white falls apart into red, green and blue, and see how OLED and mini-LED screens are built.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/screen/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="lap:hero">
+  <h1 class="sign">There is no white</h1>
+  <div class="hero-text">
+    <p>You are looking at one now. Go closer than your eyes can, and most of what you see on it turns out not to be there.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="lap:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A screen is a grid of dots, and each dot is three tiny lamps: red, green and blue. From a distance they melt together. All three on looks white, all three off looks black, and everything else is a mixture.</p><p>There are two ways to build such lamps. In an <b>OLED</b> screen every one of them makes its own light. In an <b>LCD</b> there is one big lamp behind everything, and millions of tiny shutters in front of it.</p><p>Apple sells the same laptop with both, which is handy for a comparison: the <b>MacBook Pro</b> with the new tandem OLED screen, and the one with <b>mini-LED</b>, the best kind of LCD.</p>
+  </div>
+</section>
+<section class="say" data-view="px:say" id="dots" data-name="Dots of three"><h2 class="sign">What does white look like up close?</h2></section>
+<section class="stop">
+  <div class="block" data-view="px">
+    <h3>Three lamps</h3><p class="fate">One pixel, three subpixels</p>
+    <p>This is a patch of plain white. Your eye has three kinds of colour sensors, and each lamp speaks to one of them. If all three are lit, the brain says <em>white</em>, although there is no white light anywhere.</p>
+  </div>
+  <div class="block" data-view="mixc">
+    <h3>Any colour you like</h3>
+    <p>Each lamp can be set to 256 levels, or to 1,024 on a good screen. That gives between 16 million and a billion mixtures.</p><p><b>Why they are so small:</b> once a dot is narrower than your eye can tell apart, the three melt into one. On a laptop that is about a tenth of a millimetre.</p>
+  </div>
+</section>
+<section class="ans" data-view="px:ans"><p class="sign">Red, green and blue.</p></section>
+<section class="say" data-view="oled:say" id="oled" data-name="OLED"><h2 class="sign">And who makes the light?</h2></section>
+<section class="stop">
+  <div class="block" data-view="oled">
+    <h3>A film that glows</h3><p class="fate">Each dot is its own lamp</p>
+    <p>Between two electric contacts lies a stack of films, all together a hundred times thinner than a hair. Push a current through, and the one in the middle glows. What it is made of decides the colour.</p>
+  </div>
+  <div class="block" data-view="tandem">
+    <h3>Two of them, one on the other</h3>
+    <p>A glowing film wears out, and the harder it works, the sooner. So the newest screens stack two and send the same current through both. Twice the light for the same wear. That is what <b>tandem</b> means.</p><dl class="pair"><div><dt>MacBook Pro, OLED</dt><dd>Up to 2,000 nits, in the newest model</dd></div><div><dt>MacBook Pro, mini-LED</dt><dd>Up to 1,600 nits for films, 1,000 otherwise</dd></div></dl>
+  </div>
+  <div class="block" data-view="black">
+    <h3>And black is really off</h3>
+    <p>To show black, the lamp is switched off. Nothing glows, and so nothing leaks. That is why stars look so good on OLED, and why a dark screen saves the battery.</p><p class="aside">The price is wear. If a bright logo stays in the same place for years, its lamps tire first, and a shadow of it can remain. It is called burn-in.</p>
+  </div>
+</section>
+<section class="ans" data-view="oled:ans"><p class="sign">Each dot by itself.</p></section>
+<section class="say" data-view="lcd:say" id="lcd" data-name="LCD and mini-LED"><h2 class="sign">And how does the other kind do it?</h2></section>
+<section class="stop">
+  <div class="block" data-view="lcd">
+    <h3>One lamp and millions of shutters</h3><p class="fate">Liquid crystal</p>
+    <p>Here white light comes from behind and is on all the time. In front of each dot is a drop of <b>liquid crystal</b>, thin rods that float. A voltage turns them, and they let light through or do not. A colour filter on top makes it red, green or blue.</p><p><b>What it costs:</b> two thirds of the light dies in the filter. And the shutters never close completely, so black is a dark grey.</p>
+  </div>
+  <div class="block" data-view="mini">
+    <h3>Thousands of lamps instead</h3>
+    <p>So the lamp behind was cut into pieces: about ten thousand tiny LEDs, in more than two thousand groups. Where the picture is dark, the group behind it goes dim. Black gets nearly black, and it can be extremely bright.</p><p>Look closely at a white star, though. A group is larger than a star, and so it wears a faint halo.</p><dl class="pair"><div><dt>MacBook Pro, OLED</dt><dd>Millions of lamps, one for each colour of each dot</dd></div><div><dt>MacBook Pro, mini-LED</dt><dd>About ten thousand lamps, and shutters in front</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="lcd:ans"><p class="sign">It holds back the light.</p></section>
+<section class="say" data-view="scan:say" id="driving" data-name="Driving it"><h2 class="sign">Who tells each dot what to do?</h2></section>
+<section class="stop">
+  <div class="block" data-view="scan">
+    <h3>One row at a time</h3><p class="fate">The backplane</p>
+    <p>Behind every coloured lamp sits a transistor and a tiny store for charge, printed on glass. A wire opens one row, all columns write their levels into it at once, and the next row follows. You know this from <a href="../memory/#grid">the memory page</a>. A screen is a memory you can look at.</p>
+  </div>
+  <div class="block" data-view="rate">
+    <h3>120 times a second</h3>
+    <p>When the last row is done, it starts again at the top. Good screens do that 120 times a second for scrolling and once a second for a still page, to save power. Gaming monitors reach 500 and more.</p><p>A dot that changes slowly smears. OLED switches in a few hundredths of a thousandth of a second. Liquid crystals need a hundred times as long, because something in them has to turn.</p>
+  </div>
+</section>
+<section class="ans" data-view="scan:ans"><p class="sign">Row by row.</p></section>
+<section class="talk" data-view="lap:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Two ways to make a picture</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Two ways to make a picture"><table class="board"><thead><tr><td></td><th scope="col">Tandem OLED</th><th scope="col">Mini-LED LCD</th><th scope="col">Ordinary LCD</th></tr></thead><tbody>
+      <tr><th scope="row">Light comes from</th><td>Every dot</td><td>Thousands of LEDs behind</td><td>A strip of LEDs at the edge</td></tr>
+      <tr><th scope="row">Black</th><td>Off</td><td>Nearly off, with halos</td><td>Dark grey</td></tr>
+      <tr><th scope="row">Brightest</th><td>Up to 2,000 nits</td><td>Up to 1,600 nits</td><td>About 500 nits</td></tr>
+      <tr><th scope="row">Changes</th><td>At once</td><td>More slowly</td><td>More slowly</td></tr>
+      <tr><th scope="row">Wears out</th><td>Slowly, and unevenly</td><td>Hardly</td><td>Hardly</td></tr>
+      <tr><th scope="row">Best at</th><td>Films, dark rooms</td><td>Bright rooms, all day</td><td>The price</td></tr>
+    </tbody></table></div>
+    <p>A <b>nit</b> is a measure of brightness: one candle, spread over a square metre. A sunny day outside is several thousand, which is why screens are hard to read there.</p>
+  </div>
+</section>
+<section class="talk last" data-view="lap:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A screen is millions of coloured lamps, too small and too close together to tell apart.</p>
+      <ul>
+        <li data-hue="rose"><b>Subpixels</b> are the lamps: one red, one green, one blue in every dot.</li>
+        <li data-hue="orange"><b>OLED</b> is a film that glows when a current runs through it.</li>
+        <li data-hue="gold"><b>Tandem</b> means two of these films, one on the other.</li>
+        <li data-hue="sky"><b>Liquid crystal</b> is a shutter that turns.</li>
+        <li data-hue="white"><b>The backlight</b> is the lamp behind it, and mini-LED cuts it into thousands.</li>
+        <li data-hue="lime"><b>Colour filters</b> make white light red, green or blue.</li>
+        <li data-hue="violet"><b>The backplane</b> holds a transistor and a store for every lamp.</li>
+        <li data-hue="azure"><b>The refresh rate</b> is how often all of it is written again.</li>
+      </ul>
+      <h3>OLED or LCD?</h3>
+      <p>OLED <b>makes</b> light where it is needed. LCD <b>blocks</b> it where it is not.</p>
+      <h3>Why is black so hard?</h3>
+      <p>Because a shutter always <b>leaks</b> a little, and a lamp that is off does not.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="lap:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The layers are drawn</b> far too thick, and pulled apart. Real screens arrange the coloured lamps in several patterns, and some OLED screens, mostly televisions, add a white one.</p><p><b>The figures</b> for the two MacBook Pros come from reports on Apple's announcements. The number of LEDs behind the mini-LED screen is what has been published for Apple's similar iPad display. Apple does not give it for the laptop.</p>
+      <ul class="links">
+        <li><a href="https://www.cnbc.com/2026/10/28/apple-mac-touchscreen-launch.html">CNBC: Apple brings touch to the Mac</a></li>
+        <li><a href="https://www.macworld.com/article/3275157">Macworld: the OLED MacBook Pro</a></li>
+        <li><a href="https://www.macrumors.com/2021/10/19/new-16-inch-macbook-pro-brighter-display/">MacRumors: the mini-LED display</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/OLED">Wikipedia: OLED</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Liquid-crystal_display">Wikipedia: liquid-crystal display</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Monitor&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/screen/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

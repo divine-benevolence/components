@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Graphics card: Eight million dots, right now — Karamjot Singh</title>
+<meta name="description" content="What is inside a graphics card, and what is each part for? Follow one triangle through Nvidia's RTX 5090 and AMD's RX 9070 XT until it is a dot of light.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/gpu/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/gpu/">
+<meta property="og:title" content="Eight million dots, right now">
+<meta property="og:description" content="What is inside a graphics card, and what is each part for? Follow one triangle through Nvidia's RTX 5090 and AMD's RX 9070 XT until it is a dot of light.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/gpu/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="card:hero">
+  <h1 class="sign">Eight million dots, right now</h1>
+  <div class="hero-text">
+    <p>A game asks for eight million coloured dots, and it wants them in a hundredth of a second. Then it asks again. This is the thing that says yes.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="card:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A picture on a screen is a grid of dots, about eight million of them in 4K. A graphics card works out the colour of every dot, and has done it again before you can blink.</p><p>It manages because no dot has to wait for another. So a graphics chip, a <b>GPU</b>, is not one quick worker but tens of thousands of slow ones, and most of the card around it is there to feed them and to cool them.</p><p>The examples are <b>Nvidia's GeForce RTX 5090</b> and <b>AMD's Radeon RX 9070 XT</b>.</p>
+  </div>
+</section>
+<section class="say" data-view="card:say" id="card" data-name="The card"><h2 class="sign">What is all that metal for?</h2></section>
+<section class="stop">
+  <div class="block" data-view="cooler">
+    <h3>Mostly for cooling</h3><p class="fate">Fans, fins and heat pipes</p>
+    <p>Take the fans off, and under them are rows of thin metal sheets. Flat pipes run through them with a little water inside. It boils over the chip, drifts to the cold end, turns back into water and creeps home. Nothing in there needs a pump.</p>
+  </div>
+  <div class="block" data-view="board">
+    <h3>And under that</h3>
+    <p>A chip in the middle, a ring of memory around it, and a crowd of small blocks. Those blocks turn 12 volts into about one volt and share the current between them, because no single one could carry it.</p><dl class="pair"><div><dt>GeForce RTX 5090</dt><dd>Up to 575 watts, a small heater</dd></div><div><dt>Radeon RX 9070 XT</dt><dd>304 watts</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="card:ans"><p class="sign">To stay cool.</p></section>
+<section class="say" data-view="tri:say" id="triangle" data-name="Triangles"><h2 class="sign">What does it get to draw?</h2></section>
+<section class="stop">
+  <div class="block" data-view="tri">
+    <h3>Triangles, only triangles</h3>
+    <p>A face, a tree, a dragon: in a game everything is made of triangles, because three points always lie flat. The processor sends a list of corners and says where the camera is.</p><p>First the card moves every corner to its place in the picture. This is the <b>vertex</b> step, and it is one multiplication by a small table of numbers.</p>
+  </div>
+  <div class="block" data-view="raster">
+    <h3>Which dots does it cover?</h3><p class="fate">The rasteriser</p>
+    <p>Now it lays the grid of the screen over the triangle and finds the dots inside. That is called <b>rasterising</b>, and a special part does nothing else, because it never changes.</p><p>If two triangles cover the same dot, only the nearer one counts. The card keeps a note of how far away each dot is.</p>
+  </div>
+  <div class="block" data-view="shade">
+    <h3>What colour is it?</h3>
+    <p>For each dot a small program runs, called a <b>shader</b>. Which way does the surface face? Where is the lamp? Is it wet? It takes the pattern of bark or skin from memory and mixes it all to one colour.</p>
+  </div>
+</section>
+<section class="ans" data-view="tri:ans"><p class="sign">Just triangles.</p></section>
+<section class="say" data-view="die:say" id="chip" data-name="The chip"><h2 class="sign">And who runs eight million programs?</h2></section>
+<section class="stop">
+  <div class="block" data-view="die">
+    <h3>A crowd</h3>
+    <p>The chip is the same small block, copied again and again. Each block has its own workers, its own little memory and its own foreman.</p><dl class="pair"><div><dt>GeForce RTX 5090</dt><dd>21,760 workers, 92 billion transistors</dd></div><div><dt>Radeon RX 9070 XT</dt><dd>4,096 workers, 54 billion transistors</dd></div></dl><p class="aside">The two companies count differently, so do not divide one by the other. The Nvidia chip is a little over twice as large.</p>
+  </div>
+  <div class="block" data-view="simd">
+    <h3>All together now</h3>
+    <p>The workers do not decide anything alone. They stand in rows of 32 or 64, and a whole row carries out the same instruction at the same moment, each on its own dot.</p><p><b>The catch:</b> if half of a row has to go left and the other half right, it goes left first and right after, and half of them wait each time. Good shaders avoid that.</p>
+  </div>
+  <div class="block" data-view="rt">
+    <h3>Two kinds of specialist</h3><p class="fate">For light, and for guessing</p>
+    <p><b>Ray tracing</b> units answer one question: which triangle does this ray of light hit? They search a tree of boxes inside boxes, millions of times for each picture.</p><p>The other kind multiplies tables of numbers, for AI. Many games now draw a small picture and let a neural network paint the rest.</p>
+  </div>
+</section>
+<section class="ans" data-view="die:ans"><p class="sign">Thousands, in step.</p></section>
+<section class="say" data-view="vram:say" id="memory" data-name="Its own memory"><h2 class="sign">Where does it keep a whole world?</h2></section>
+<section class="stop">
+  <div class="block" data-view="vram">
+    <h3>In a ring around the chip</h3>
+    <p>The patterns of a big game fill many gigabytes, and every dot needs a few of them. So the card has its own memory, soldered as close as possible, with hundreds of wires in parallel.</p><p><b>Why it is needed:</b> ordinary memory is built to answer quickly. This is built to deliver a lot at once. For eight million dots, that matters more.</p><dl class="pair"><div><dt>GeForce RTX 5090</dt><dd>32 GB, about 1,800 GB a second</dd></div><div><dt>Radeon RX 9070 XT</dt><dd>16 GB, about 645 GB a second</dd></div></dl>
+  </div>
+  <div class="block" data-view="rays">
+    <h3>Following the light</h3>
+    <p>In older games light was a trick. Now a ray goes out from your eye through the dot, hits the floor, bounces to the wall, and finds the lamp or does not. A few rays for each dot give a noisy picture, and a neural network cleans it.</p>
+  </div>
+</section>
+<section class="ans" data-view="vram:ans"><p class="sign">Right next door.</p></section>
+<section class="say" data-view="dots:say" id="picture" data-name="The picture"><h2 class="sign">Then where is my picture?</h2></section>
+<section class="stop">
+  <div class="block" data-view="dots">
+    <h3>Finished, and out the door</h3>
+    <p>The colours are written into a finished picture in memory. Another part reads it row by row and sends it down the cable, up to 240 times a second.</p><p>By then the crowd is already working on the next one. And because the same crowd is just as good at the sums behind AI, the chips on <a href="../ai/">the AI page</a> are its grandchildren.</p>
+  </div>
+</section>
+<section class="ans" data-view="dots:ans"><p class="sign">There.</p></section>
+<section class="talk" data-view="card:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Side by side</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Side by side"><table class="board"><thead><tr><td></td><th scope="col">Nvidia RTX 5090</th><th scope="col">AMD RX 9070 XT</th></tr></thead><tbody>
+      <tr><th scope="row">Came out</th><td>January 2025</td><td>March 2025</td></tr>
+      <tr><th scope="row">Chip</th><td>750 mm²</td><td>357 mm²</td></tr>
+      <tr><th scope="row">Transistors</th><td>92 billion</td><td>54 billion</td></tr>
+      <tr><th scope="row">Workers</th><td>21,760</td><td>4,096</td></tr>
+      <tr><th scope="row">Memory</th><td>32 GB of GDDR7</td><td>16 GB of GDDR6</td></tr>
+      <tr><th scope="row">Memory speed</th><td>About 1,800 GB a second</td><td>About 645 GB a second</td></tr>
+      <tr><th scope="row">Power</th><td>575 watts</td><td>304 watts</td></tr>
+      <tr><th scope="row">First price</th><td>1,999 dollars</td><td>599 dollars</td></tr>
+    </tbody></table></div>
+    <p>The Nvidia card is far quicker, and costs more than three times as much. For most people at most screens, the second one is plenty.</p>
+  </div>
+</section>
+<section class="talk last" data-view="card:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A graphics card does the same easy sum for millions of dots at the same time.</p>
+      <ul>
+        <li data-hue="orange"><b>The workers</b> (shader cores) are many and simple, and move in rows.</li>
+        <li data-hue="gold"><b>The rasteriser</b> finds which dots a triangle covers.</li>
+        <li data-hue="violet"><b>Ray tracing units</b> find what a ray of light hits.</li>
+        <li data-hue="azure"><b>AI units</b> paint in what was not calculated.</li>
+        <li data-hue="lime"><b>Its own memory</b> delivers a lot at once, from next door.</li>
+        <li data-hue="teal"><b>The power blocks</b> make one volt out of twelve.</li>
+        <li data-hue="steel"><b>Pipes and fins</b> carry the heat away, without a pump.</li>
+        <li data-hue="rose"><b>The display part</b> sends the finished picture out on time.</li>
+      </ul>
+      <h3>CPU or GPU?</h3>
+      <p>A CPU does <b>one hard thing after another</b>. A GPU does <b>one easy thing everywhere at once</b>.</p>
+      <h3>The life of a dot</h3>
+      <p><b>Corners</b> are placed, <b>dots</b> are found, <b>colours</b> are mixed, and the picture goes out.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="card:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The card and the chip are drawn</b>, not photographed. The number of memory chips fits the RTX 5090, and the plan of the chip follows its published blocks roughly. The triangle is drawn on a far coarser grid than a real screen.</p><p><b>The figures</b> are from the makers and from TechPowerUp's database. Prices are the makers' prices at launch, and shops have often asked for more.</p>
+      <ul class="links">
+        <li><a href="https://www.techpowerup.com/gpu-specs/geforce-rtx-5090.c4216">TechPowerUp: RTX 5090</a></li>
+        <li><a href="https://techpowerup.com/gpu-specs/details.c4229">TechPowerUp: RX 9070 XT</a></li>
+        <li><a href="https://www.tomshardware.com/pc-components/gpus/amd-rdna4-rx-9000-series-gpus-specifications-pricing-release-date">Tom's Hardware: RDNA 4</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Graphics_pipeline">Wikipedia: graphics pipeline</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Graphics%20card&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/gpu/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

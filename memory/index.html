@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory: It forgets, all the time — Karamjot Singh</title>
+<meta name="description" content="What is inside a memory chip? Follow a single bit into a bucket that leaks, and see how a computer remembers anything at all.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/memory/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/memory/">
+<meta property="og:title" content="It forgets, all the time">
+<meta property="og:description" content="What is inside a memory chip? Follow a single bit into a bucket that leaks, and see how a computer remembers anything at all.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/memory/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="stick:hero">
+  <h1 class="sign">It forgets, all the time</h1>
+  <div class="hero-text">
+    <p>Everything open on your computer lies in billions of tiny buckets, and every one of them leaks. This page is about how it remembers anyway.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="stick:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>Memory, or RAM, keeps what the computer is working on right now. Each zero or one is a tiny bucket: full of electric charge, or empty.</p><p>The buckets are so small that they leak. In a fraction of a second they would all be empty, so the memory reads every one of them and fills it up again, many times a second, for as long as the computer is on. Pull the plug, and everything is gone.</p><p>We look at the two kinds you are likely to own: <b>DDR5</b>, on sticks you can change, and <b>LPDDR5X</b>, soldered into phones and thin laptops.</p>
+  </div>
+</section>
+<section class="say" data-view="cell:say" id="cell" data-name="One cell"><h2 class="sign">What does a bit look like?</h2></section>
+<section class="stop">
+  <div class="block" data-view="cell">
+    <h3>A bucket and a tap</h3><p class="fate">One bit</p>
+    <p>The deep pot is a <b>capacitor</b>, and it holds a little charge. Above it is a <b>transistor</b>, the tap. Open the tap, and you can fill the pot, empty it, or find out whether there is something in it.</p><p>That is a whole cell. Nothing smaller has ever been found that works as well, and so the design is almost sixty years old.</p>
+  </div>
+  <div class="block" data-view="leak">
+    <h3>And it leaks</h3>
+    <p>A full pot holds only some tens of thousands of electrons. They slip out through the closed tap and through the walls. After a while nobody can say whether the pot was full.</p><p>Processors have memory that does not leak, the <a href="../cpu/#cache">caches</a>. It takes six transistors for a bit instead of one, and so it is far too big and dear for sixteen gigabytes.</p>
+  </div>
+  <div class="block" data-view="deep">
+    <h3>Why it is so deep</h3>
+    <p>The pots have to stand closer together every year, but may not hold less. So they grew tall. Today each is about fifty times as deep as it is wide, a tower that would fall over if it were not held up.</p>
+  </div>
+</section>
+<section class="ans" data-view="cell:ans"><p class="sign">A bucket and a tap.</p></section>
+<section class="say" data-view="grid:say" id="grid" data-name="Rows and columns"><h2 class="sign">How do you find one in billions?</h2></section>
+<section class="stop">
+  <div class="block" data-view="row">
+    <h3>Open a whole row</h3><p class="fate">The word line</p>
+    <p>The pots stand in a grid. A wire along each row opens all its taps at the same moment, and thousands of pots pour what they have into the wires that run across.</p><p>You cannot open just one. That sounds wasteful, and it is why memory likes to be asked for things that lie side by side.</p>
+  </div>
+  <div class="block" data-view="sense">
+    <h3>A very fine ear</h3><p class="fate">The sense amplifier</p>
+    <p>One pot is tiny and the wire is long, so the wire hardly changes. At its end sits a <b>sense amplifier</b>. It notices a difference of a few hundredths of a volt and tips it all the way, to a clear one or a clear zero.</p><p>Looking has emptied the pots. So the same amplifier pours the answer straight back in. Every reading is also a writing.</p>
+  </div>
+  <div class="block" data-view="col">
+    <h3>Then pick a column</h3>
+    <p>The whole row now waits in the amplifiers, and the bits you asked for are sent out. If the next question is about the same row, the answer comes quickly. If not, the row is closed and another one opened, and that takes about three times as long.</p>
+  </div>
+</section>
+<section class="ans" data-view="grid:ans"><p class="sign">By row, then column.</p></section>
+<section class="say" data-view="fresh:say" id="refresh" data-name="Refresh"><h2 class="sign">And the leaking?</h2></section>
+<section class="stop">
+  <div class="block" data-view="fresh">
+    <h3>It never stops reading</h3>
+    <p>Row after row is opened, read and filled up again, from the first to the last and from the start. Every row has its turn at least every 32 or 64 thousandths of a second. When it is hot, twice as often, because warm pots leak faster.</p><p><b>What it costs:</b> while a part is being refreshed it cannot answer, and a phone in your pocket spends energy on it all night.</p><dl class="pair"><div><dt>DDR5 sticks</dt><dd>Refreshed by small groups, so that the rest can work</dd></div><div><dt>LPDDR5X, soldered</dt><dd>Can refresh only the part that is in use</dd></div></dl>
+  </div>
+  <div class="block" data-view="hammer">
+    <h3>A row that is knocked too hard</h3>
+    <p>Open the same row hundreds of thousands of times, and its neighbours lose charge sooner. Attackers have used that to change bits they were not allowed to touch. It is called <b>row hammer</b>, and newer memory counts the knocks and refreshes the neighbours in time.</p>
+  </div>
+</section>
+<section class="ans" data-view="fresh:ans"><p class="sign">It writes it all again.</p></section>
+<section class="say" data-view="stick:say" id="stick" data-name="The stick"><h2 class="sign">How does it get to the processor?</h2></section>
+<section class="stop">
+  <div class="block" data-view="stick">
+    <h3>Eight chips answer together</h3><p class="fate">The module</p>
+    <p>On a stick lie eight chips or more, and each question goes to all of them. Each gives a few of the bits, so 64 arrive at once. Some sticks have a ninth chip that checks the others.</p>
+  </div>
+  <div class="block" data-view="chan">
+    <h3>The long way</h3>
+    <p>From the stick to the processor it is several centimetres, and at more than five billion bits a second on each wire even the length of a line matters. That is why the lines on a board run in odd little curves: all of them must be equally long.</p><dl class="pair"><div><dt>DDR5 sticks</dt><dd>You can change it and add more</dd></div><div><dt>LPDDR5X, soldered</dt><dd>Closer, quicker, thriftier, and fixed forever</dd></div></dl>
+  </div>
+  <div class="block" data-view="tower">
+    <h3>Or no way at all</h3>
+    <p>The other answer is to bring the memory to the chip. In AI machines it stands in towers right beside the processor. That is <a href="../ai/#memory">HBM</a>, and inside it are the same leaking buckets.</p>
+  </div>
+</section>
+<section class="ans" data-view="stick:ans"><p class="sign">All eight at once.</p></section>
+<section class="talk" data-view="stick:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Four kinds of the same bucket</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Four kinds of the same bucket"><table class="board"><thead><tr><td></td><th scope="col">DDR5</th><th scope="col">LPDDR5X</th><th scope="col">GDDR7</th><th scope="col">HBM4</th></tr></thead><tbody>
+      <tr><th scope="row">Lives in</th><td>PCs and servers</td><td>Phones, thin laptops</td><td>Graphics cards</td><td>AI machines</td></tr>
+      <tr><th scope="row">Good at</th><td>Size and price</td><td>Little power</td><td>A lot at once</td><td>An enormous amount at once</td></tr>
+      <tr><th scope="row">Where</th><td>On a stick</td><td>Beside or on the chip</td><td>In a ring around the chip</td><td>In towers next to the chip</td></tr>
+      <tr><th scope="row">Can you change it?</th><td>Yes</td><td>Rarely</td><td>No</td><td>No</td></tr>
+      <tr><th scope="row">Next</th><td>DDR6, near the end of the decade</td><td>LPDDR6, starting now</td><td>Newly arrived</td><td>HBM4E</td></tr>
+    </tbody></table></div>
+    <p>They differ in the wires and the packaging. The cell inside is the same one Robert Dennard of IBM thought of in the 1960s.</p>
+  </div>
+</section>
+<section class="talk last" data-view="stick:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>Memory is billions of leaking buckets, and somebody who never stops filling them.</p>
+      <ul>
+        <li data-hue="azure"><b>The capacitor</b> is the bucket: full is one, empty is zero.</li>
+        <li data-hue="orange"><b>The transistor</b> is the tap.</li>
+        <li data-hue="gold"><b>The word line</b> opens a whole row at once.</li>
+        <li data-hue="violet"><b>The bit line</b> carries the answer away.</li>
+        <li data-hue="rose"><b>The sense amplifier</b> hears a whisper and says it aloud, and writes it back.</li>
+        <li data-hue="lime"><b>Refresh</b> fills every bucket again before it has leaked too far.</li>
+        <li data-hue="teal"><b>The module</b> lets eight chips answer as one.</li>
+        <li data-hue="steel"><b>The channel</b> is the road to the processor, and every lane is equally long.</li>
+      </ul>
+      <h3>RAM or SSD?</h3>
+      <p>RAM is quick and <b>forgets without power</b>. An SSD is slower and <b>remembers</b>.</p>
+      <h3>Sticks or soldered?</h3>
+      <p>Sticks can be <b>changed</b>. Soldered memory is <b>closer</b>, so it is quicker and needs less power.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="stick:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The cells are drawn</b> far fewer and fatter than they are. A real chip has billions, and its pots are much deeper for their width. The leaking is shown much faster here than the refreshing would allow.</p><p><b>The figures</b> are typical ones. How many electrons a cell holds, and how deep it is, differs from maker to maker, and they rarely say.</p>
+      <ul class="links">
+        <li><a href="https://en.wikipedia.org/wiki/Dynamic_random-access_memory">Wikipedia: dynamic random-access memory</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Row_hammer">Wikipedia: row hammer</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Memory_refresh">Wikipedia: memory refresh</a></li>
+        <li><a href="https://www.tomshardware.com/pc-components/dram/jedec-publishes-first-lpddr6-standard-new-interface-promises-double-the-effective-bandwidth-of-current-gen">Tom's Hardware: the LPDDR6 standard</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Memory&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/memory/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

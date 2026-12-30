@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The machine that prints chips: It prints with a tiny sun — Karamjot Singh</title>
+<meta name="description" content="How is a processor printed? Follow one flash of light through ASML's EUV machine, from a drop of tin to a finished chip, and see what each part is for.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/euv/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/euv/">
+<meta property="og:title" content="It prints with a tiny sun">
+<meta property="og:description" content="How is a processor printed? Follow one flash of light through ASML's EUV machine, from a drop of tin to a finished chip, and see what each part is for.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/euv/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="bus:hero">
+  <h1 class="sign">It prints with a tiny sun</h1>
+  <div class="hero-text">
+    <p>The finest lines in every new chip are drawn by one kind of machine, made by one company in a small Dutch town. It is as big as a bus. Scroll, and follow its light.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="bus:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A chip is printed the way a photograph used to be. You shine light through a pattern onto something that reacts to light. The smaller the pattern, the shorter the waves of the light have to be.</p><p>For the finest layers, only one kind is short enough: <b>extreme ultraviolet</b>, EUV. No lamp makes it, air swallows it, and glass swallows it too. So the machine makes its own light, and carries it with mirrors through empty space.</p><p>Only <b>ASML</b> builds it. We look at its two kinds, the standard <b>NXE</b> and the newer <b>High-NA EXE</b>, and at the older sort of machine that still prints most of a chip.</p>
+  </div>
+</section>
+<section class="say" data-view="drop:say" id="light" data-name="The light source"><h2 class="sign">Where do you get light like that?</h2></section>
+<section class="stop">
+  <div class="block" data-view="drop">
+    <h3>From a drop of tin</h3><p class="fate">The droplet generator</p>
+    <p>A nozzle lets drops of melted tin fall through a vacuum, 50,000 every second. Each is about a third as wide as a hair, and they fly faster than a car on a motorway.</p>
+  </div>
+  <div class="block" data-view="hit">
+    <h3>Hit twice</h3>
+    <p>A laser hits each drop in flight. The first pulse is weak, and only squashes it into a disc, like a pancake. The second is one of the strongest lasers used in any factory. It turns the pancake into a gas many times hotter than the surface of the Sun.</p><p>For an instant that gas glows in exactly the right colour. Then the next drop is there.</p>
+  </div>
+  <div class="block" data-view="coll">
+    <h3>And caught</h3><p class="fate">The collector</p>
+    <p>The light flies off in all directions, so a mirror like a bowl stands around the spot and throws it to one point. <b>Why it is hard:</b> tin sprays about too, and one thin layer of it would blind the mirror. A stream of hydrogen sweeps it away all the time.</p>
+  </div>
+</section>
+<section class="ans" data-view="drop:ans"><p class="sign">From a drop of tin.</p></section>
+<section class="say" data-view="mirror:say" id="mirrors" data-name="The mirrors"><h2 class="sign">And how do you bend it?</h2></section>
+<section class="stop">
+  <div class="block" data-view="mirror">
+    <h3>Not with a lens</h3>
+    <p>Glass is as black as coal to this light. So there is no lens anywhere, only mirrors, about ten in a row. And ordinary mirrors swallow it as well.</p>
+  </div>
+  <div class="block" data-view="layer">
+    <h3>A mirror made of eighty layers</h3>
+    <p>Each layer is a few atoms thick, one metal, then silicon, again and again. Every border sends back a little light, and the layers are spaced so that all those bits add up. Even so, a third is lost each time. After all the mirrors, only one or two parts in a hundred are left.</p>
+  </div>
+  <div class="block" data-view="flat">
+    <h3>The flattest things ever made</h3>
+    <p>They come from <b>Zeiss</b>, in Germany. If you blew one up to the size of the whole country, the biggest bump would be a tenth of a millimetre high. They are polished with beams of atoms, a spot at a time, for months.</p><dl class="pair"><div><dt>NXE, the standard one</dt><dd>Sees details of 13 nanometres</dd></div><div><dt>EXE, High-NA</dt><dd>Larger mirrors, and details of 8</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="mirror:ans"><p class="sign">Only with mirrors.</p></section>
+<section class="say" data-view="mask:say" id="pattern" data-name="The mask"><h2 class="sign">Where is the pattern?</h2></section>
+<section class="stop">
+  <div class="block" data-view="mask">
+    <h3>On a dark mirror</h3><p class="fate">The mask</p>
+    <p>The drawing of one layer of the chip is on a plate, four times as large as it will be printed. The plate is a mirror too, and the pattern is what does <em>not</em> shine.</p><p>One speck of dust here would be printed on every chip. The plate is held face down, and never touched by a hand.</p>
+  </div>
+  <div class="block" data-view="mask2">
+    <h3>A chip needs dozens</h3>
+    <p>Each layer has its own plate, and a modern chip has 80 or more layers. Only about twenty of the finest need this machine. The rest are printed with older ones, which use longer waves and real lenses, and are much cheaper.</p><p class="aside">A full set of masks for one new chip costs tens of millions. That is one reason why small companies rarely make the newest kind.</p>
+  </div>
+</section>
+<section class="say" data-view="wafer:say" id="wafer" data-name="The wafer"><h2 class="sign">And what is it printed on?</h2></section>
+<section class="stop">
+  <div class="block" data-view="wafer">
+    <h3>A disc of silicon</h3><p class="fate">The wafer</p>
+    <p>Thirty centimetres across, cut from a single perfect crystal, and coated with a film that changes where light has touched it. The machine prints one small rectangle, moves on, and prints the next, about a hundred on each disc.</p>
+  </div>
+  <div class="block" data-view="stage">
+    <h3>Racing, and exactly on time</h3>
+    <p>To print one rectangle, the plate and the wafer rush past each other in opposite directions. They float on magnets, and at the moment of the flash they must be right to within a fraction of a nanometre. That is like two jets flying side by side, close enough to thread a needle.</p><dl class="pair"><div><dt>NXE, the standard one</dt><dd>More than 200 wafers an hour</dd></div><div><dt>EXE, High-NA</dt><dd>Up to 175 an hour</dd></div></dl>
+  </div>
+  <div class="block" data-view="two">
+    <h3>Always two at once</h3>
+    <p>While one wafer is printed, the next lies under a row of sensors that map every hill and valley on it. The printing then follows that map. So the machine never has to wait.</p>
+  </div>
+</section>
+<section class="ans" data-view="wafer:ans"><p class="sign">On a perfect crystal.</p></section>
+<section class="say" data-view="chem:say" id="after" data-name="After the light"><h2 class="sign">Is it a chip now?</h2></section>
+<section class="stop">
+  <div class="block" data-view="chem">
+    <h3>Not yet</h3>
+    <p>It is a disc with an invisible picture on it. Outside this machine the film is washed, and the parts that were lit come away, or the parts that were not. Then a gas eats into the silicon wherever it lies bare, and the gaps are filled with metal or glass and polished flat.</p><p>Then it goes back for the next layer. That takes around three months.</p>
+  </div>
+  <div class="block" data-view="cut">
+    <h3>Then it is cut</h3>
+    <p>At the end every rectangle is tested. The good ones are sawn out, and each is one of the cities from <a href="../cpu/">the processor page</a>. The bad ones are thrown away. How many are good is called the <b>yield</b>, and a factory lives or dies by it.</p>
+  </div>
+</section>
+<section class="ans" data-view="chem:ans"><p class="sign">Only after eighty rounds.</p></section>
+<section class="talk" data-view="bus:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Three machines</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three machines"><table class="board"><thead><tr><td></td><th scope="col">Older (DUV)</th><th scope="col">EUV, NXE</th><th scope="col">EUV, High-NA EXE</th></tr></thead><tbody>
+      <tr><th scope="row">Length of the wave</th><td>193 nm</td><td>13.5 nm</td><td>13.5 nm</td></tr>
+      <tr><th scope="row">Light from</th><td>A gas laser</td><td>Drops of tin</td><td>Drops of tin</td></tr>
+      <tr><th scope="row">Bends it with</th><td>Lenses, and water</td><td>Mirrors</td><td>Larger mirrors</td></tr>
+      <tr><th scope="row">Finest detail</th><td>About 38 nm</td><td>13 nm</td><td>8 nm</td></tr>
+      <tr><th scope="row">Wafers an hour</th><td>Around 300</td><td>More than 200</td><td>Up to 175</td></tr>
+      <tr><th scope="row">Costs about</th><td>Tens of millions</td><td>200 million</td><td>350 to 400 million</td></tr>
+      <tr><th scope="row">Used for</th><td>Most layers of every chip</td><td>The finest layers</td><td>Just starting</td></tr>
+    </tbody></table></div>
+    <p>The older one is not out of date. It goes over the finest layers several times with shifted patterns, and can do more than anybody expected. But every extra pass costs time and brings errors.</p>
+  </div>
+</section>
+<section class="talk last" data-view="bus:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>It is a camera that makes its own light and prints a drawing onto silicon.</p>
+      <ul>
+        <li data-hue="gold"><b>Drops of tin</b> are hit twice by a laser and glow for an instant.</li>
+        <li data-hue="orange"><b>The collector</b> catches that light in a bowl.</li>
+        <li data-hue="sky"><b>The mirrors</b> replace lenses, and are the flattest things ever made.</li>
+        <li data-hue="violet"><b>The mask</b> carries the drawing of one layer, four times too large.</li>
+        <li data-hue="teal"><b>The stages</b> race the mask and the wafer past each other, on magnets.</li>
+        <li data-hue="rose"><b>The film</b> changes where light has touched it.</li>
+        <li data-hue="azure"><b>Vacuum</b> is needed because air swallows the light.</li>
+        <li data-hue="lime"><b>Etching and filling</b> turn the picture into a chip, layer after layer.</li>
+      </ul>
+      <h3>Why so short a wave?</h3>
+      <p>You cannot draw a thin line with a <b>thick brush</b>. The wave is the brush.</p>
+      <h3>Why only one company?</h3>
+      <p>It took about <b>thirty years</b>, and parts from hundreds of suppliers that nobody else has.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="bus:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The machine is drawn from imagination.</b> The order of its parts is right. Their shapes, their number and the path between them are simplified. In truth nobody could stand inside it, and the light could not be seen.</p><p><b>The figures</b> are from ASML's reports and pages, and the prices from the press. Speed depends on how much light a layer needs: 175 wafers an hour for the EXE is ASML's figure, and tests elsewhere gave less. The comparison with Germany is Zeiss's own.</p>
+      <ul class="links">
+        <li><a href="https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography">Wikipedia: extreme ultraviolet lithography</a></li>
+        <li><a href="https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm">ASML: annual report 2025</a></li>
+        <li><a href="https://www.tomshardware.com/tech-industry/semiconductors/intel-installs-industrys-first-commercial-high-na-euv-lithography-tool-asml-twinscan-exe-5200b-sets-the-stage-for-14a">Tom's Hardware: Intel installs a High-NA machine</a></li>
+        <li><a href="https://www.asml.com/en/products/euv-lithography-systems">ASML: EUV systems</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20The%20machine%20that%20prints%20chips&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/euv/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

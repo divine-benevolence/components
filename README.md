@@ -13,19 +13,19 @@ What is inside the technology around us, and what is each piece for? One page fo
 | [Wi-Fi, 5G and GPS](https://divine-benevolence.github.io/components/radio/) | Apple N1 and C2, Qualcomm | Written |
 | [Motion sensors](https://divine-benevolence.github.io/components/motion/) | Bosch, ST | Written |
 | [Face ID and LiDAR](https://divine-benevolence.github.io/components/face/) | Apple, Google Pixel | Written |
-| Graphics card | Nvidia, AMD | Planned |
-| Memory | Laptop memory, the stacks beside AI chips | Planned |
+| [Monitor](https://divine-benevolence.github.io/components/screen/) | OLED, mini-LED | Written |
+| [Camera](https://divine-benevolence.github.io/components/camera/) | iPhone 18 Pro, Galaxy S26 Ultra | Written |
+| [The machine that prints chips](https://divine-benevolence.github.io/components/euv/) | ASML's NXE and High-NA EXE | Written |
+| [Memory](https://divine-benevolence.github.io/components/memory/) | DDR5, LPDDR5X | Written |
+| [Graphics card](https://divine-benevolence.github.io/components/gpu/) | Nvidia RTX 5090, AMD RX 9070 XT | Written |
 | SSD | Samsung, SanDisk | Planned |
 | Motherboard | A desktop board, the inside of a MacBook | Planned |
-| Camera | Sony, Samsung | Planned |
 | Microphone | A phone's, a studio's | Planned |
 | Speaker | A MacBook's, a hi-fi's | Planned |
-| Monitor | OLED, mini-LED | Planned |
 | Touch and fingerprint | Samsung, Apple | Planned |
 | Battery and charger | A phone's, an electric car's | Planned |
 | Ports | USB-C, HDMI, DisplayPort | Planned |
 | System in a package | Apple Watch, Galaxy Watch | Planned |
-| The machine that prints chips | ASML's EUV machines | Planned |
 
 ## What every page has
 

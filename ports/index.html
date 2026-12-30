@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ports: Twenty-four pins, either way up — Karamjot Singh</title>
+<meta name="description" content="What happens when you plug in a cable? Look inside USB-C, HDMI and DisplayPort, and listen to what the two ends say to each other.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/ports/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/ports/">
+<meta property="og:title" content="Twenty-four pins, either way up">
+<meta property="og:description" content="What happens when you plug in a cable? Look inside USB-C, HDMI and DisplayPort, and listen to what the two ends say to each other.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/ports/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="plug:hero">
+  <h1 class="sign">Twenty-four pins, either way up</h1>
+  <div class="hero-text">
+    <p>You push it in, and it works. In the second before, the two ends have had a whole conversation. Here is what they said.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="plug:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A port is a handful of metal contacts and an agreement about what each of them is for. The metal is easy. The agreement is hundreds of pages long.</p><p><b>USB-C</b> has 24 contacts, and carries power, data and pictures at the same time. <b>HDMI</b> and <b>DisplayPort</b> are made for pictures, and do that one thing well.</p><p>The fastest of each move about ten billion bytes a second over a few thin wires. That is not easy, and we will see why.</p>
+  </div>
+</section>
+<section class="say" data-view="plug:say" id="usbc" data-name="Inside USB-C"><h2 class="sign">Why does it fit both ways?</h2></section>
+<section class="stop">
+  <div class="block" data-view="plug2">
+    <h3>Because it is there twice</h3><p class="fate">24 contacts</p>
+    <p>Twelve contacts are on the upper side of the tongue, twelve on the lower, and the second row is the first one turned round. Whichever way you push the plug in, power meets power and data meets data.</p>
+  </div>
+  <div class="block" data-view="pins">
+    <h3>Who does what</h3><p class="fate">Power, data, talk</p>
+    <p>Four carry the current and four bring it back. Eight are for fast data, in pairs. Four are the old, slow USB that every keyboard still uses. Two are spare, and help out with pictures. And two are for talking: they find out which way up the plug is, and everything else as well.</p>
+  </div>
+</section>
+<section class="ans" data-view="plug:ans"><p class="sign">It is there twice.</p></section>
+<section class="say" data-view="talk:say" id="talk" data-name="The conversation"><h2 class="sign">And what do they say?</h2></section>
+<section class="stop">
+  <div class="block" data-view="talk">
+    <h3>Who are you?</h3>
+    <p>At first there is no power on the plug at all. A small resistor in the device says: <em>somebody is here</em>. Then the two agree which of them gives and which takes. Then they exchange lists: what voltage, how much current, are you a screen, how fast can you go?</p><p><b>Why it is needed:</b> up to 240 watts can come through this plug, as much as a small heater. Nobody should get that who did not ask for it.</p>
+  </div>
+  <div class="block" data-view="cable">
+    <h3>The cable talks too</h3>
+    <p>In every good cable is a chip smaller than a grain of rice, and it says what the cable can stand. If it says little, both sides stay slow and careful. So two cables can look the same, and one is more than a hundred times as fast.</p><dl class="pair"><div><dt>USB-C with Thunderbolt 5</dt><dd>Asks the cable first</dd></div><div><dt>HDMI 2.1</dt><dd>Also has better and worse cables, and only a label</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="talk:ans"><p class="sign">First: who are you?</p></section>
+<section class="say" data-view="pair:say" id="data" data-name="Fast data"><h2 class="sign">How do you send ten billion bytes?</h2></section>
+<section class="stop">
+  <div class="block" data-view="pair">
+    <h3>Two wires, one message</h3><p class="fate">A differential pair</p>
+    <p>Every signal travels over two wires, and one always does the opposite of the other. If a phone rings nearby, both are disturbed in the same way. The other end only looks at the difference, and the disturbance is gone.</p>
+  </div>
+  <div class="block" data-view="eye">
+    <h3>And it arrives in ruins</h3>
+    <p>At this speed a metre of copper swallows nearly everything. The sharp ones and zeros that went in come out as a soft smear. So the sender exaggerates each change beforehand, and the receiver knows what copper does and calculates it back.</p><p>That is also why fast cables are short. Thunderbolt 5 at full speed goes about one metre, unless there are amplifiers in the plugs.</p>
+  </div>
+  <div class="block" data-view="levels">
+    <h3>More than on and off</h3>
+    <p>The newest ones do not only send high and low, but three or four steps. So each beat carries more, and the wire has to shake less often.</p><dl class="pair"><div><dt>USB-C with Thunderbolt 5</dt><dd>80 billion bits a second each way, or 120 one way</dd></div><div><dt>HDMI 2.1</dt><dd>48 billion bits a second, all one way</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="pair:ans"><p class="sign">With every wire twice.</p></section>
+<section class="say" data-view="row:say" id="others" data-name="HDMI and DisplayPort"><h2 class="sign">Then why are there still others?</h2></section>
+<section class="stop">
+  <div class="block" data-view="hdmi">
+    <h3>HDMI, for the living room</h3><p class="fate">19 contacts</p>
+    <p>It came from television. It carries picture and sound, and the remote control of one device can switch another. Its makers charge a small fee for each device, and it has a lock against copying films.</p>
+  </div>
+  <div class="block" data-view="dp">
+    <h3>DisplayPort, for the desk</h3><p class="fate">20 contacts</p>
+    <p>It came from computers. It sends the picture in little packets, like the internet, so one cable can feed several screens. And it can travel through a USB-C cable as a guest. When a monitor runs on one single cable, that is what is happening.</p><dl class="pair"><div><dt>USB-C with Thunderbolt 5</dt><dd>Carries DisplayPort inside it</dd></div><div><dt>HDMI 2.1</dt><dd>Needs a plug of its own</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="row:ans"><p class="sign">Each has its home.</p></section>
+<section class="talk" data-view="plug:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Side by side</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Side by side"><table class="board"><thead><tr><td></td><th scope="col">USB-C, Thunderbolt 5</th><th scope="col">HDMI 2.1</th><th scope="col">DisplayPort 2.1</th></tr></thead><tbody>
+      <tr><th scope="row">Contacts</th><td>24</td><td>19</td><td>20</td></tr>
+      <tr><th scope="row">Either way up</th><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><th scope="row">Bits a second</th><td>80 billion, both ways</td><td>48 billion</td><td>80 billion</td></tr>
+      <tr><th scope="row">Power for a laptop</th><td>Up to 240 watts</td><td>No</td><td>No</td></tr>
+      <tr><th scope="row">Data, drives</th><td>Yes</td><td>No</td><td>No</td></tr>
+      <tr><th scope="row">Several screens</th><td>Yes</td><td>No</td><td>Yes</td></tr>
+      <tr><th scope="row">At home</th><td>Everywhere</td><td>Televisions, consoles</td><td>Computer screens</td></tr>
+      <tr><th scope="row">Coming</th><td>Longer cables</td><td>HDMI 2.2, twice as fast</td><td>More of the same</td></tr>
+    </tbody></table></div>
+    <p>If a USB-C port does not do what you hoped, look for a small sign next to it. A lightning bolt means Thunderbolt, and it can do nearly everything. No sign at all may mean slow USB and nothing else. The shape says nothing about the speed.</p>
+  </div>
+</section>
+<section class="talk last" data-view="plug:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A plug is some metal and a very long agreement.</p>
+      <ul>
+        <li data-hue="gold"><b>The contacts</b> are there twice, so that it fits both ways.</li>
+        <li data-hue="orange"><b>The power pins</b> stay dead until both sides agree.</li>
+        <li data-hue="lime"><b>The talking pins</b> settle everything before anything flows.</li>
+        <li data-hue="teal"><b>The chip in the cable</b> says what the cable can stand.</li>
+        <li data-hue="azure"><b>A pair</b> carries the same message twice, once upside down.</li>
+        <li data-hue="violet"><b>The equaliser</b> repairs what the copper has ruined.</li>
+        <li data-hue="steel"><b>HDMI</b> is for televisions.</li>
+        <li data-hue="sky"><b>DisplayPort</b> is for computers, and travels inside USB-C.</li>
+      </ul>
+      <h3>Which cable do I need?</h3>
+      <p>One that has its <b>speed and watts</b> printed on it. The shape tells you nothing.</p>
+      <h3>USB-C or HDMI?</h3>
+      <p>USB-C does <b>everything</b>, if both ends can. HDMI does <b>one thing</b>, on every television.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="plug:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The plugs are drawn</b> much larger and a little simpler than they are. The conversation is real, but it is over in less than a second and uses numbers, not sentences.</p><p><b>The figures</b> are from the published standards and from reports about them. The 240 watts are the limit of the standard; most chargers and laptops use far less.</p>
+      <ul class="links">
+        <li><a href="https://www.tomshardware.com/peripherals/usb/usbs-next-decade">Tom's Hardware: the future of USB</a></li>
+        <li><a href="https://intel.com/content/dam/www/central-libraries/us/en/documents/2023-09/thunderbolt-5-technology-brief.pdf">Intel: Thunderbolt 5</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/USB-C">Wikipedia: USB-C</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/HDMI">Wikipedia: HDMI</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/DisplayPort">Wikipedia: DisplayPort</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Ports&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/ports/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

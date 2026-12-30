@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Touch and fingerprint: It feels you coming — Karamjot Singh</title>
+<meta name="description" content="How does glass know where your finger is, and whose finger it is? See the net of wires in a touchscreen, and how sound and electricity read a fingerprint.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/touch/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/touch/">
+<meta property="og:title" content="It feels you coming">
+<meta property="og:description" content="How does glass know where your finger is, and whose finger it is? See the net of wires in a touchscreen, and how sound and electricity read a fingerprint.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/touch/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="net:hero">
+  <h1 class="sign">It feels you coming</h1>
+  <div class="hero-text">
+    <p>A touchscreen does not feel pressure. It feels that you are made of salty water. <span class="live-only">Move the pointer, and the finger follows.</span></p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="net:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>Under the glass lies a net of wires too thin to see. The screen measures, many times a second, how much electric charge each crossing can hold. A finger takes some of it away. That is a touch.</p><p>A fingerprint sensor does something similar, on a much finer scale. It looks at the hills and valleys of your skin, either with electricity or with sound.</p><p>Two will show you round: the <b>Galaxy S26 Ultra</b>, which listens through the screen, and <b>Touch ID</b>, the button on a MacBook.</p>
+  </div>
+</section>
+<section class="say" data-view="net:say" id="net" data-name="The net"><h2 class="sign">How can glass feel anything?</h2></section>
+<section class="stop">
+  <div class="block" data-view="net2">
+    <h3>A net you look through</h3><p class="fate">The grid</p>
+    <p>Wires run across and wires run down, and where they cross they do not touch. They are made of a transparent metal oxide, or of a metal mesh finer than your eye can see. They are in front of the picture, and you never notice.</p>
+  </div>
+  <div class="block" data-view="field">
+    <h3>A field that reaches out</h3>
+    <p>One set of wires is given a quick pulse, one wire after the other. At every crossing a little of it jumps over to the other set, and the way it jumps reaches a few millimetres out of the glass.</p><p>Your finger conducts, and it swallows part of it. The other wire receives a little less, less than a hundredth. That is all the screen ever notices.</p>
+  </div>
+  <div class="block" data-view="peak">
+    <h3>Between the lines</h3>
+    <p>The wires are about four millimetres apart, and still a phone knows where you are to a fraction of one. A finger covers several crossings, and from how much each of them loses, the chip works out the middle. It does this 120 times a second or more, for ten fingers at once.</p><p class="aside">Drops of water conduct too. That is why a wet screen goes mad, and why a normal glove does nothing at all.</p>
+  </div>
+</section>
+<section class="ans" data-view="net:ans"><p class="sign">You drain it a little.</p></section>
+<section class="say" data-view="ridge:say" id="print" data-name="Fingerprints"><h2 class="sign">And whose finger is it?</h2></section>
+<section class="stop">
+  <div class="block" data-view="cap">
+    <h3>With electricity</h3><p class="fate">Capacitive, Touch ID</p>
+    <p>Under the button lies a chip with thousands of tiny plates, about twenty to a millimetre. A ridge of your skin touches the glass above some of them, and a valley stays a hair's breadth away. The nearer the skin, the more charge a plate can hold. The result is a picture made of distance.</p>
+  </div>
+  <div class="block" data-view="sonic">
+    <h3>With sound</h3><p class="fate">Ultrasonic</p>
+    <p>A display is in the way, so the Galaxy uses sound far too high to hear. A thin film under the screen gives a click. Where skin touches the glass, the sound goes on into the finger. Where there is a valley, it bounces off the air and comes back.</p><p>It hears depth, down to the sweat pores, and it does not mind if your finger is wet.</p><dl class="pair"><div><dt>Galaxy S26 Ultra</dt><dd>Ultrasound, through the screen</dd></div><div><dt>Touch ID in a MacBook</dt><dd>Electricity, in a button of its own</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="ridge:ans"><p class="sign">Hills and valleys.</p></section>
+<section class="say" data-view="match:say" id="match" data-name="The match"><h2 class="sign">Does it keep a picture of my finger?</h2></section>
+<section class="stop">
+  <div class="block" data-view="match">
+    <h3>Only the places that matter</h3><p class="fate">Minutiae</p>
+    <p>The lines are nearly the same on every finger. What is yours alone are the places where a line ends or splits in two. The sensor notes where those are and which way they point, and throws the picture away.</p>
+  </div>
+  <div class="block" data-view="match2">
+    <h3>A handful is enough</h3>
+    <p>Next time it compares the new points with the stored ones. They never fit exactly, because you never touch the same way twice. If enough of them agree, it opens. As with <a href="../face/#you">Face ID</a>, all this happens in a locked corner of the chip.</p><dl class="pair"><div><dt>Galaxy S26 Ultra</dt><dd>Compared in a secure part of the phone</dd></div><div><dt>Touch ID in a MacBook</dt><dd>One stranger in 50,000 would get in</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="match:ans"><p class="sign">No, just the forks.</p></section>
+<section class="talk" data-view="net:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Three ways to read a finger</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three ways to read a finger"><table class="board"><thead><tr><td></td><th scope="col">Electricity</th><th scope="col">Sound</th><th scope="col">Light</th></tr></thead><tbody>
+      <tr><th scope="row">Example</th><td>Touch ID</td><td>Galaxy S26 Ultra</td><td>Many mid-range phones</td></tr>
+      <tr><th scope="row">Sees</th><td>Distance to the skin</td><td>Echoes from the skin</td><td>A photograph, lit by the screen</td></tr>
+      <tr><th scope="row">Works through a display</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Wet fingers</th><td>Badly</td><td>Well</td><td>So-so</td></tr>
+      <tr><th scope="row">In the dark</th><td>Yes</td><td>Yes</td><td>Lights up your finger</td></tr>
+      <tr><th scope="row">Hard to fool</th><td>Fairly</td><td>Fairly, it sees depth</td><td>Less</td></tr>
+    </tbody></table></div>
+    <p>None of them is a secret. You leave your fingerprints on everything, and cannot change them. That is why a phone still asks for the code now and then.</p>
+  </div>
+</section>
+<section class="talk last" data-view="net:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>Glass feels nothing. The wires under it notice what you take away.</p>
+      <ul>
+        <li data-hue="azure"><b>The sending wires</b> get a pulse, one after the other.</li>
+        <li data-hue="gold"><b>The receiving wires</b> listen for how much jumps over.</li>
+        <li data-hue="skin"><b>Your finger</b> conducts, and swallows a little.</li>
+        <li data-hue="violet"><b>The controller</b> finds the middle between the wires.</li>
+        <li data-hue="orange"><b>A capacitive reader</b> measures how far away the skin is.</li>
+        <li data-hue="sky"><b>An ultrasonic reader</b> listens for echoes from the valleys.</li>
+        <li data-hue="lime"><b>Minutiae</b> are the places where a line ends or forks.</li>
+        <li data-hue="rose"><b>The secure corner</b> keeps the points, not the picture.</li>
+      </ul>
+      <h3>Why not with a glove?</h3>
+      <p>Wool does not <b>conduct</b>. Gloves for phones have metal thread in the fingertips.</p>
+      <h3>Samsung and Apple</h3>
+      <p>Samsung reads <b>through</b> the screen, with sound. Apple reads <b>beside</b> it, with electricity.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="net:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The net and the finger are drawn.</b> Real wires cannot be seen, and there are more of them. The fingerprint is a formula and belongs to nobody. Sound does not travel in bright lines.</p><p><b>The odds of one in 50,000</b> are Apple's, for one enrolled finger. Samsung does not publish a figure for the Galaxy.</p>
+      <ul class="links">
+        <li><a href="https://www.qualcomm.com/news/onq/2024/12/the-magic-touch-why-more-smartphones-are-adopting-ultrasonic-fingerprint-sensors">Qualcomm: ultrasonic fingerprint sensors</a></li>
+        <li><a href="https://www.qualcomm.com/products/catalog/3d-sonic-gen-2">Qualcomm: 3D Sonic Gen 2</a></li>
+        <li><a href="https://support.apple.com/guide/security/sec067eb0c9e/web">Apple: Touch ID and Face ID security</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Touchscreen">Wikipedia: projected capacitance</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Minutiae">Wikipedia: minutiae</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Touch%20and%20fingerprint&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/touch/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

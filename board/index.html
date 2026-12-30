@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motherboard: The land under the city — Karamjot Singh</title>
+<meta name="description" content="What does a motherboard do? Walk across one, from the power station to the harbour, and compare it with the tiny board in a MacBook.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/board/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/board/">
+<meta property="og:title" content="The land under the city">
+<meta property="og:description" content="What does a motherboard do? Walk across one, from the power station to the harbour, and compare it with the tiny board in a MacBook.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/board/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="mobo:hero">
+  <h1 class="sign">The land under the city</h1>
+  <div class="hero-text">
+    <p>It does not calculate anything. It only holds everything together, feeds it, and carries its messages. Without it, all the other parts are just parts.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="mobo:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>Think of the processor as a city. The motherboard is the land it stands on: the power station, the water, the roads, the harbour, and the plan of who lives where.</p><p>It looks like one flat green or black sheet. In truth it is a stack of eight or more sheets, with copper roads on each. Most of what you see on top is there to deliver power, very evenly.</p><p>We walk across a large desktop board, the <b>ASUS Crosshair X870E Hero</b>, and then look at the opposite, the board in a <b>MacBook Pro</b>.</p>
+  </div>
+</section>
+<section class="say" data-view="vrm:say" id="power" data-name="Power"><h2 class="sign">Who feeds the processor?</h2></section>
+<section class="stop">
+  <div class="block" data-view="vrm">
+    <h3>A ring of small power stations</h3><p class="fate">The voltage regulators</p>
+    <p>The power supply sends 12 volts. The processor wants about one, but well over a hundred amps of it. So right next to it stands a row of small converters. Each has two switches and a coil, the grey cubes under the metal.</p>
+  </div>
+  <div class="block" data-view="phase">
+    <h3>They take turns</h3>
+    <p>One alone would get far too hot, and its current would come in bumps. So a dozen or more work in turn, each a little after the last, and together the bumps fill each other in.</p><p><b>Why it is hard:</b> the processor may go from asleep to flat out in a millionth of a second, and its voltage must hardly move. If it dips, the computer crashes.</p><dl class="pair"><div><dt>ASUS Crosshair X870E Hero</dt><dd>More than 20 converters</dd></div><div><dt>MacBook Pro</dt><dd>A handful, for a chip that needs far less</dd></div></dl>
+  </div>
+  <div class="block" data-view="caps">
+    <h3>And small tanks</h3>
+    <p>No converter is quick enough for that. So hundreds of tiny <b>capacitors</b> sit as close as possible, on the back of the board as well. Each holds a sip of electricity, and gives it at once.</p>
+  </div>
+</section>
+<section class="ans" data-view="vrm:ans"><p class="sign">They take turns.</p></section>
+<section class="say" data-view="layers:say" id="roads" data-name="The layers"><h2 class="sign">Where are all the roads?</h2></section>
+<section class="stop">
+  <div class="block" data-view="layers">
+    <h3>Eight sheets of copper</h3><p class="fate">The printed circuit board</p>
+    <p>You only see the top. Below it are more, glued together with glass fibre. Some are full of roads. Others are solid copper, one for power and one for <em>ground</em>, the way back for every current. Tiny plated holes lead from floor to floor.</p><dl class="pair"><div><dt>ASUS Crosshair X870E Hero</dt><dd>8 layers, large</dd></div><div><dt>MacBook Pro</dt><dd>More layers, in a fraction of the space</dd></div></dl>
+  </div>
+  <div class="block" data-view="bus">
+    <h3>Fast roads are fussy</h3>
+    <p>At billions of bits a second a road has to have exactly the right width and distance to the next, or the signal bounces back at every corner. Pairs run side by side, carrying the same thing upside down, so that noise hits both and cancels out.</p>
+  </div>
+</section>
+<section class="ans" data-view="layers:ans"><p class="sign">Under your eyes.</p></section>
+<section class="say" data-view="slots:say" id="sockets" data-name="The sockets"><h2 class="sign">What are all the sockets for?</h2></section>
+<section class="stop">
+  <div class="block" data-view="socket">
+    <h3>The socket</h3><p class="fate">AM5</p>
+    <p>1,718 tiny springs press against the bottom of the processor. A large part of them carry nothing but power and ground. The rest go to the memory, the graphics card, the drives and the ports.</p>
+  </div>
+  <div class="block" data-view="slots">
+    <h3>Room to change your mind</h3>
+    <p>Long slots for memory stand close to the processor, because every centimetre costs time. The big slot takes the graphics card, with up to 64 GB a second in each direction. The flat ones take <a href="../ssd/">SSDs</a>.</p><dl class="pair"><div><dt>ASUS Crosshair X870E Hero</dt><dd>Change memory, drives, graphics and processor</dd></div><div><dt>MacBook Pro</dt><dd>Nothing. It is all soldered</dd></div></dl>
+  </div>
+  <div class="block" data-view="chipset">
+    <h3>The harbour master</h3><p class="fate">The chipset</p>
+    <p>The processor speaks directly only to what is fast. Everything slow, such as USB, sound, network and more drives, goes through a second chip, the <b>chipset</b>, which collects it and passes it on over one road.</p>
+  </div>
+</section>
+<section class="ans" data-view="slots:ans"><p class="sign">For changing your mind.</p></section>
+<section class="say" data-view="boot:say" id="waking" data-name="Starting"><h2 class="sign">How does it wake up?</h2></section>
+<section class="stop">
+  <div class="block" data-view="boot">
+    <h3>One chip that remembers</h3><p class="fate">The firmware</p>
+    <p>When you press the button, the processor knows nothing, not even that there is memory. A little chip on the board holds the first program. It wakes the converters in the right order, tries out the memory, looks what is plugged in, and hands over to the drive.</p><p>A battery like a coin keeps the clock going, and a small crystal gives the beat for everybody.</p>
+  </div>
+</section>
+<section class="ans" data-view="boot:ans"><p class="sign">Somebody left a note.</p></section>
+<section class="say" data-view="mac:say" id="macbook" data-name="The other way"><h2 class="sign">Then why is a MacBook’s so small?</h2></section>
+<section class="stop">
+  <div class="block" data-view="mac">
+    <h3>Because it all moved into one chip</h3>
+    <p>What fills a whole board on a desktop, graphics, memory and chipset, sits in one package on a Mac. The board is a narrow strip between batteries.</p><p>It is faster, because the roads are short. It needs less power. And when one part breaks, you replace all of it.</p><dl class="pair"><div><dt>ASUS Crosshair X870E Hero</dt><dd>About 30 by 24 cm, and every part has its own place</dd></div><div><dt>MacBook Pro</dt><dd>A narrow strip, and everything in one</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="mac:ans"><p class="sign">It moved in together.</p></section>
+<section class="talk" data-view="mobo:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Two boards</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Two boards"><table class="board"><thead><tr><td></td><th scope="col">ASUS Crosshair X870E Hero</th><th scope="col">MacBook Pro</th></tr></thead><tbody>
+      <tr><th scope="row">Size</th><td>30.5 by 24.4 cm</td><td>A strip a few centimetres wide</td></tr>
+      <tr><th scope="row">Processor</th><td>In a socket, change it</td><td>Soldered</td></tr>
+      <tr><th scope="row">Memory</th><td>Four slots</td><td>In the processor package</td></tr>
+      <tr><th scope="row">Drives</th><td>Several M.2 slots</td><td>Flash chips on the board</td></tr>
+      <tr><th scope="row">Graphics</th><td>A slot for a card</td><td>In the processor</td></tr>
+      <tr><th scope="row">Best at</th><td>Change and repair</td><td>Small, quick, thrifty</td></tr>
+    </tbody></table></div>
+    <p>Neither is the better one. One is a building site that never closes, and the other a finished house.</p>
+  </div>
+</section>
+<section class="talk last" data-view="mobo:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A motherboard feeds, connects and wakes everything else.</p>
+      <ul>
+        <li data-hue="steel"><b>Voltage regulators</b> make one volt out of twelve, and take turns.</li>
+        <li data-hue="gold"><b>Capacitors</b> are small tanks for sudden thirst.</li>
+        <li data-hue="copper"><b>The layers</b> hold the roads, and whole sheets for power and ground.</li>
+        <li data-hue="orange"><b>The socket</b> joins the processor to all of it.</li>
+        <li data-hue="azure"><b>The slots</b> let you change your mind.</li>
+        <li data-hue="violet"><b>The chipset</b> gathers everything slow.</li>
+        <li data-hue="lime"><b>The firmware</b> knows how to wake up.</li>
+        <li data-hue="teal"><b>The crystal</b> gives the beat.</li>
+      </ul>
+      <h3>What matters when you buy one?</h3>
+      <p>The right <b>socket</b>, enough <b>slots</b>, and solid <b>converters</b> if the processor is hungry.</p>
+      <h3>Desktop or MacBook?</h3>
+      <p>One can be <b>changed</b>, the other is <b>smaller and thriftier</b>.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="mobo:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The boards are drawn from imagination</b>, after the usual plan of such boards. There are far fewer small parts than on real ones, and the layers are pulled apart and much too thick.</p><p><b>The figures</b> for the ASUS board come from ASUS and from Tom's Hardware. Apple does not publish anything about its boards; what is said here is general knowledge from repair guides.</p>
+      <ul class="links">
+        <li><a href="https://rog.asus.com/dk/motherboards/rog-crosshair/rog-crosshair-x870e-hero/">ASUS: Crosshair X870E Hero</a></li>
+        <li><a href="https://www.tomshardware.com/pc-components/motherboards/asus-rog-crosshair-x870e-hero-review">Tom's Hardware: the board in a test</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Motherboard">Wikipedia: motherboard</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Voltage_regulator_module">Wikipedia: voltage regulator module</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Motherboard&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/board/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

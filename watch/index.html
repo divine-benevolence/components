@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System in a package: A whole computer in one lump — Karamjot Singh</title>
+<meta name="description" content="What is inside a smartwatch? Take one apart, open the block of resin that holds the entire computer, and see how light reads a heartbeat.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/watch/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/watch/">
+<meta property="og:title" content="A whole computer in one lump">
+<meta property="og:description" content="What is inside a smartwatch? Take one apart, open the block of resin that holds the entire computer, and see how light reads a heartbeat.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/watch/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="wat:hero">
+  <h1 class="sign">A whole computer in one lump</h1>
+  <div class="hero-text">
+    <p>On your wrist is everything that is on this board: processor, memory, radios, sensors, screen and battery. It had to become very small, and very close.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="wat:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>On a circuit board there is space between the parts, and each has a housing of its own. In a watch there is no space. So the housings are left out. The bare chips are set side by side, joined up, and cast into one block of resin.</p><p>That is a <b>system in a package</b>. From outside it is a black lump the size of a fingernail. Inside is a whole computer.</p><p>We open the <b>Apple Watch Series 12</b> and compare it with Samsung's <b>Galaxy Watch9</b>.</p>
+  </div>
+</section>
+<section class="say" data-view="wat:say" id="inside" data-name="Taking it apart"><h2 class="sign">What is under the glass?</h2></section>
+<section class="stop">
+  <div class="block" data-view="open">
+    <h3>Layer by layer</h3><p class="fate">Six layers in a centimetre</p>
+    <p>On top the glass, and glued to it a screen no thicker than a sheet of paper. Below it the computer. Then the battery, which takes most of the space. Next to it a small motor that taps your wrist. And at the bottom a window for the sensors.</p>
+  </div>
+  <div class="block" data-view="batt">
+    <h3>Everything is about the battery</h3>
+    <p>It holds about a twelfth of what a phone's does. So everything in a watch is asleep nearly all the time. The screen shows one picture a second when you are not looking, and the big processor only wakes when a small one calls it.</p>
+  </div>
+</section>
+<section class="ans" data-view="wat:ans"><p class="sign">Mostly battery.</p></section>
+<section class="say" data-view="sip:say" id="sip" data-name="The package"><h2 class="sign">What is in the black lump?</h2></section>
+<section class="stop">
+  <div class="block" data-view="lump">
+    <h3>Everything, without its clothes</h3><p class="fate">System in a package</p>
+    <p>Below the resin lie the processor with memory on its back, flash for your music, Wi-Fi and Bluetooth, GPS, mobile radio, the chip that shares out the power, motion sensors, and hundreds of parts smaller than grains of salt.</p><p><b>Why it is needed:</b> on an ordinary board this would be as large as a playing card.</p>
+  </div>
+  <div class="block" data-view="press">
+    <h3>How it is made</h3>
+    <p>The parts are set on a thin board, closer together than anywhere else. Then hot resin is poured over all of it. It hardens, and no water, dust or shock can reach them any more. A thin layer of metal on the outside keeps the radios from disturbing each other.</p><dl class="pair"><div><dt>Apple Watch Series 12</dt><dd>The S11, Apple’s own</dd></div><div><dt>Galaxy Watch9</dt><dd>Snapdragon Wear Elite, by Qualcomm</dd></div></dl>
+  </div>
+  <div class="block" data-view="chiplet">
+    <h3>Not the same as one chip</h3>
+    <p>In an <a href="../cpu/">M6</a> everything is on one piece of silicon. Here they are many pieces, each made in the way that suits it best: memory by one factory, radios by another. You only have to agree on the size of the lump.</p><p class="aside">If a part breaks in there, nobody can repair it. The lump is changed as a whole.</p>
+  </div>
+</section>
+<section class="ans" data-view="sip:ans"><p class="sign">Everything, very close.</p></section>
+<section class="say" data-view="pulse:say" id="heart" data-name="The sensors"><h2 class="sign">How does it see my heart?</h2></section>
+<section class="stop">
+  <div class="block" data-view="pulse">
+    <h3>With green light</h3><p class="fate">The optical sensor</p>
+    <p>Blood is red because it swallows green. The watch shines green light into your skin and measures how much returns. With every beat there is a little more blood under it, and so a little less light. That is your pulse.</p>
+  </div>
+  <div class="block" data-view="oxy">
+    <h3>And red, for oxygen</h3>
+    <p>Blood full of oxygen is bright red, and blood without it is darker. Two more colours, red and infrared, tell the difference. At night, when you lie still, that works best. When you run, everything wobbles, and the <a href="../motion/">motion sensors</a> have to help take the wobbling out.</p>
+  </div>
+  <div class="block" data-view="ecg">
+    <h3>And with your finger</h3><p class="fate">The electrocardiogram</p>
+    <p>Your heart makes its own electricity. The back of the watch touches one arm. Put a finger of the other hand on the crown, and the circle is closed, right across your chest. Half a minute later there is a curve like the one at a doctor's, only simpler.</p><dl class="pair"><div><dt>Apple Watch Series 12</dt><dd>Finger on the crown</dd></div><div><dt>Galaxy Watch9</dt><dd>Finger on the button</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="pulse:ans"><p class="sign">Blood swallows green.</p></section>
+<section class="say" data-view="tap:say" id="day" data-name="Sleeping well"><h2 class="sign">And how does it stay on for a day?</h2></section>
+<section class="stop">
+  <div class="block" data-view="tap">
+    <h3>Two computers in one</h3>
+    <p>A tiny processor never sleeps. It counts steps, watches the pulse, and listens for a turn of the wrist, for a tiny part of the power. The large one is woken for a moment, does its work in a hurry, and goes back to sleep.</p><dl class="pair"><div><dt>Apple Watch Series 12</dt><dd>Shows the time all day, dimmed</dd></div><div><dt>Galaxy Watch9</dt><dd>Does the same</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="tap:ans"><p class="sign">By sleeping.</p></section>
+<section class="talk" data-view="wat:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Three ways to put a computer together</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three ways to put a computer together"><table class="board"><thead><tr><td></td><th scope="col">On a board</th><th scope="col">In a package</th><th scope="col">On one chip</th></tr></thead><tbody>
+      <tr><th scope="row">Example</th><td>A desktop computer</td><td>Apple Watch</td><td>Apple M6</td></tr>
+      <tr><th scope="row">Parts</th><td>Each in its own housing</td><td>Bare, in one block of resin</td><td>All on one piece of silicon</td></tr>
+      <tr><th scope="row">Size</th><td>As large as you like</td><td>A fingernail</td><td>A thumbnail</td></tr>
+      <tr><th scope="row">You can</th><td>Change and repair</td><td>Neither</td><td>Neither</td></tr>
+      <tr><th scope="row">Good for</th><td>Choice</td><td>Mixing different kinds in no space</td><td>Speed and short roads</td></tr>
+    </tbody></table></div>
+    <p>The three are often combined. The M6 is one chip, and sits in a package with its memory. That package sits on a board.</p>
+  </div>
+</section>
+<section class="talk last" data-view="wat:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A system in a package is a circuit board that lost its air.</p>
+      <ul>
+        <li data-hue="steel"><b>The bare chips</b> lie side by side, without housings.</li>
+        <li data-hue="violet"><b>The resin</b> holds them, and keeps out water and shock.</li>
+        <li data-hue="copper"><b>The metal skin</b> keeps the radios from disturbing each other.</li>
+        <li data-hue="gold"><b>The battery</b> takes most of the space, and decides everything.</li>
+        <li data-hue="lime"><b>Green light</b> counts your pulse.</li>
+        <li data-hue="rose"><b>Red and infrared</b> look for oxygen.</li>
+        <li data-hue="azure"><b>The crown</b> closes the circle for the heart curve.</li>
+        <li data-hue="teal"><b>The small processor</b> stays awake, so that the large one can sleep.</li>
+      </ul>
+      <h3>Package or chip?</h3>
+      <p>One chip is <b>quicker</b>. A package can <b>mix</b> what no factory could make on one piece.</p>
+      <h3>Apple or Samsung?</h3>
+      <p>The same idea. Apple designs the lump <b>itself</b>, and Samsung uses one by <b>Qualcomm</b> this time.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="wat:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The watch is drawn from imagination.</b> Neither maker publishes what lies where in its package, so the arrangement inside the lump is mine. The kinds of parts follow teardowns of earlier models.</p><p><b>A watch is not a doctor.</b> It can notice things, and it can be wrong. The figures for the battery compare typical watches and phones. The small processor that never sleeps is how such watches are built in general; I found no details of it for these two.</p>
+      <ul class="links">
+        <li><a href="https://wearablebeat.com/comparisons/apple-watch-series-12-vs-samsung-galaxy-watch-9/">WearableBeat: the two watches compared</a></li>
+        <li><a href="https://smartwatchinsight.com/galaxy-watch-9-vs-apple-watch-series-12/">Smartwatch Insight: Galaxy Watch9 or Series 12</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/System_in_a_package">Wikipedia: system in a package</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Photoplethysmogram">Wikipedia: photoplethysmogram</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20System%20in%20a%20package&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/watch/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

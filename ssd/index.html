@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSD: Electrons in a trap — Karamjot Singh</title>
+<meta name="description" content="How does an SSD remember without power? Go down a tower of more than 200 floors, and see how a few electrons are locked in for years.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/ssd/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/ssd/">
+<meta property="og:title" content="Electrons in a trap">
+<meta property="og:description" content="How does an SSD remember without power? Go down a tower of more than 200 floors, and see how a few electrons are locked in for years.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/ssd/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="stick:hero">
+  <h1 class="sign">Electrons in a trap</h1>
+  <div class="hero-text">
+    <p>Every photo you keep is a pattern of electrons, locked in tiny cages. No power holds them there. They simply cannot get out.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="stick:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>Memory forgets when the power goes. An SSD does not. It pushes electrons through a wall into a cage, and when the push stops, the wall is a wall again.</p><p>The cages are stacked in towers of more than 200 floors, and each holds not one bit but three. That is how two trillion bytes fit on something the size of a stick of gum.</p><p>The price is wear. Every push damages the wall a little. So a small processor on the drive spends its life spreading the work, and hiding it from you. We open two fast ones: <b>Samsung's 9100 Pro</b> and <b>SanDisk's WD Black SN8100</b>.</p>
+  </div>
+</section>
+<section class="say" data-view="cell:say" id="cell" data-name="One cell"><h2 class="sign">How do you lock up an electron?</h2></section>
+<section class="stop">
+  <div class="block" data-view="cell">
+    <h3>A cage in a wall</h3><p class="fate">The charge trap</p>
+    <p>Round the thin column in the middle lies a sleeve of glass, then a layer full of tiny traps, then more glass, and outside a ring of metal, the <b>gate</b>. Whatever is in the traps cannot leave: there is glass on both sides.</p>
+  </div>
+  <div class="block" data-view="write">
+    <h3>Through the wall</h3><p class="fate">Tunnelling</p>
+    <p>Put about 20 volts on the ring, and something strange happens. Electrons go straight through the glass, without making a hole. They are so small that where they are is never quite certain, and with a strong pull some of them are simply on the other side.</p><p>Switch it off, and they stay. For years.</p>
+  </div>
+  <div class="block" data-view="read">
+    <h3>Reading without touching</h3>
+    <p>Electrons in the cage push others away. So a cell with many of them needs a higher voltage before current runs through the column. The drive tries a few voltages and sees when it starts. The electrons in the trap never move.</p>
+  </div>
+</section>
+<section class="ans" data-view="cell:ans"><p class="sign">Behind glass.</p></section>
+<section class="say" data-view="levels:say" id="bits" data-name="Eight levels"><h2 class="sign">How do three bits fit in one?</h2></section>
+<section class="stop">
+  <div class="block" data-view="levels">
+    <h3>By how full it is</h3>
+    <p>Empty or full would be one bit. But you can also fill it a little, a little more, and so on, in eight steps. Eight possibilities are three bits.</p><p><b>What it costs:</b> the steps lie close together. Writing has to go in small, careful pushes with a look after each one, and when electrons leak away over the years, one step begins to look like the next. The drive stores extra bits to repair that.</p><dl class="pair"><div><dt>Samsung 9100 Pro</dt><dd>Three bits a cell</dd></div><div><dt>SanDisk WD Black SN8100</dt><dd>Three bits a cell</dd></div></dl><p class="aside">Cheaper drives put four bits in a cell, which means sixteen steps. They are slower and wear out sooner.</p>
+  </div>
+</section>
+<section class="say" data-view="tower:say" id="tower" data-name="The tower"><h2 class="sign">And two trillion of them?</h2></section>
+<section class="stop">
+  <div class="block" data-view="tower">
+    <h3>Build upwards</h3><p class="fate">3D NAND</p>
+    <p>The cages could not be made smaller. There would have been too few electrons in each. So since 2013 they are stacked. Layer upon layer of metal and glass goes down, more than two hundred of them.</p>
+  </div>
+  <div class="block" data-view="hole">
+    <h3>One hole, all the way down</h3>
+    <p>Then comes the astonishing part. Billions of holes are etched through all the layers at once, each a thousand times thinner than a hair and dozens of times deeper than wide, and perfectly straight. The sleeves and the column are laid inside, and every place where a layer crosses a hole is a cell.</p><dl class="pair"><div><dt>Samsung 9100 Pro</dt><dd>236 layers</dd></div><div><dt>SanDisk WD Black SN8100</dt><dd>218 layers</dd></div></dl>
+  </div>
+  <div class="block" data-view="stairs">
+    <h3>And a staircase</h3>
+    <p>Every layer needs its own wire. So the edge of the block is cut into steps, and a pin comes down on each. Seen from the side it looks like a stadium.</p>
+  </div>
+</section>
+<section class="ans" data-view="tower:ans"><p class="sign">Two hundred floors.</p></section>
+<section class="say" data-view="blocks:say" id="wear" data-name="Wear, and hiding it"><h2 class="sign">Why does it wear out?</h2></section>
+<section class="stop">
+  <div class="block" data-view="blocks">
+    <h3>You cannot rub out a word</h3>
+    <p>You can write a page, but you cannot change it. You can only erase a whole block, thousands of pages at once. So when you edit a photo, the drive writes it somewhere new and marks the old place as rubbish.</p><p>Later it collects the pages that are still good, moves them together, and erases the rest.</p>
+  </div>
+  <div class="block" data-view="wear">
+    <h3>Everybody takes a turn</h3><p class="fate">Wear levelling</p>
+    <p>A cell survives one to three thousand erasures. So the drive keeps count and always writes where the fewest have been. It wears evenly, like a carpet that somebody turns.</p><dl class="pair"><div><dt>Samsung 9100 Pro</dt><dd>Good for 1,200 trillion bytes, at 2 TB</dd></div><div><dt>SanDisk WD Black SN8100</dt><dd>The same</dd></div></dl><p class="aside">That is more than 600 GB a day for five years. Hardly anybody writes that much.</p>
+  </div>
+  <div class="block" data-view="ctrl">
+    <h3>The one who knows where</h3><p class="fate">The controller</p>
+    <p>Nothing is where your computer thinks it is. The <b>controller</b> keeps a map from every address to the place where it really lies, with several processor cores and memory of its own. It writes to many towers at the same time, and that is where the speed comes from.</p><dl class="pair"><div><dt>Samsung 9100 Pro</dt><dd>About 14,800 MB a second</dd></div><div><dt>SanDisk WD Black SN8100</dt><dd>About 14,900 MB a second</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="blocks:ans"><p class="sign">It writes, and tidies up.</p></section>
+<section class="talk" data-view="stick:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Where to put things</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Where to put things"><table class="board"><thead><tr><td></td><th scope="col">SSD</th><th scope="col">Memory (RAM)</th><th scope="col">Hard disk</th></tr></thead><tbody>
+      <tr><th scope="row">Remembers without power</th><td>For years</td><td>No</td><td>For years</td></tr>
+      <tr><th scope="row">Finds a piece in</th><td>About 50 millionths of a second</td><td>A tenth of a millionth</td><td>About 10 thousandths</td></tr>
+      <tr><th scope="row">Reads up to</th><td>14 GB a second</td><td>90 GB a second</td><td>0.3 GB a second</td></tr>
+      <tr><th scope="row">Wears out</th><td>Slowly, by writing</td><td>No</td><td>The mechanics do</td></tr>
+      <tr><th scope="row">Price for the same size</th><td>Middle</td><td>High</td><td>Low</td></tr>
+      <tr><th scope="row">Moves inside</th><td>Nothing</td><td>Nothing</td><td>A spinning disc</td></tr>
+    </tbody></table></div>
+    <p>An SSD in a drawer forgets as well, in the end. If it lies without power in a warm place for years, the electrons seep out. It is not the right thing for an archive.</p>
+  </div>
+</section>
+<section class="talk last" data-view="stick:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>An SSD pushes electrons through glass, and they cannot get back.</p>
+      <ul>
+        <li data-hue="gold"><b>The trap</b> is a layer that holds electrons between two walls of glass.</li>
+        <li data-hue="orange"><b>The gate</b> is the ring that pulls them in.</li>
+        <li data-hue="rose"><b>Tunnelling</b> is how they pass through a wall without a hole.</li>
+        <li data-hue="azure"><b>Eight levels</b> make three bits out of one cell.</li>
+        <li data-hue="sky"><b>The layers</b> are stacked more than two hundred high.</li>
+        <li data-hue="violet"><b>The staircase</b> gives every layer its own wire.</li>
+        <li data-hue="lime"><b>Wear levelling</b> lets every block take its turn.</li>
+        <li data-hue="teal"><b>The controller</b> knows where everything really is.</li>
+      </ul>
+      <h3>Deleted, or gone?</h3>
+      <p>When you delete a file, the drive only <b>marks</b> the place. It is erased later, when there is time.</p>
+      <h3>Samsung or SanDisk?</h3>
+      <p>Almost the same. Samsung has <b>more layers</b>, SanDisk glues the <b>control circuits</b> under the tower as a second chip.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="stick:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The tower is drawn</b> with 24 floors where a real one has more than 200, and with far fewer columns. The electrons in the trap can be counted here; in a real cell nobody counts them one by one.</p><p><b>The figures</b> for the two drives come from the makers and from reviews, for the 2 TB models. Sources disagree on the number of layers in the Samsung drive; most say 236.</p>
+      <ul class="links">
+        <li><a href="https://www.techrepublic.com/article/news-samsung-9100-pro-vs-wd-black-sn8100/">TechRepublic: the two drives compared</a></li>
+        <li><a href="https://www.tomshardware.com/pc-components/ssds/samsung-9100-pro-8tb-ssd-review">Tom's Hardware: Samsung 9100 Pro</a></li>
+        <li><a href="https://www.pcgamesn.com/wd/black-sn8100-review">PCGamesN: WD Black SN8100</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Charge_trap_flash">Wikipedia: charge trap flash</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Wear_leveling">Wikipedia: wear leveling</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20SSD&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/ssd/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

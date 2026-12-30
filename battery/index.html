@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Battery and charger: It rocks back and forth — Karamjot Singh</title>
+<meta name="description" content="What is inside a battery, and why did chargers become so small? Follow one lithium atom from side to side, and a mains socket on its way into your phone.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/battery/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/battery/">
+<meta property="og:title" content="It rocks back and forth">
+<meta property="og:description" content="What is inside a battery, and why did chargers become so small? Follow one lithium atom from side to side, and a mains socket on its way into your phone.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/battery/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=3">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="roll:hero">
+  <h1 class="sign">It rocks back and forth</h1>
+  <div class="hero-text">
+    <p>A battery holds no electricity. It holds atoms that want to be somewhere else. Plug in, and you push them back up the hill.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="roll:short" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A battery has two sides. Lithium atoms sit in one of them and would rather be in the other. On the way over, each has to leave an electron behind, and that electron can only get across through your phone. That is the current.</p><p>Charging pushes the lithium back. It can go to and fro about a thousand times before the battery is noticeably tired.</p><p>We look at two that could hardly be more different, the one in a <b>OnePlus 15</b> and the <b>BYD Blade</b> in an electric car, and then open the <b>charger</b>.</p>
+  </div>
+</section>
+<section class="say" data-view="cell:say" id="cell" data-name="The cell"><h2 class="sign">What moves in there?</h2></section>
+<section class="stop">
+  <div class="block" data-view="use">
+    <h3>Two shelves</h3><p class="fate">Anode and cathode</p>
+    <p>On the left are sheets of graphite, the stuff in pencils. On the right are sheets of a metal oxide. Lithium fits between both, like books on a shelf, but it sits more comfortably on the right.</p><p>When you use the phone, lithium wanders to the right through the liquid in the middle. The electrons take the long way round, through the wire, and do the work on their way.</p>
+  </div>
+  <div class="block" data-view="sep">
+    <h3>A wall with tiny holes</h3>
+    <p>Between the shelves is a <b>separator</b>, a plastic film thinner than a hair. Lithium gets through its pores and electrons do not. <b>Why it is needed:</b> if the two sides ever touch, everything happens at once, and that is a fire.</p>
+  </div>
+  <div class="block" data-view="charge">
+    <h3>And back again</h3>
+    <p>The charger pulls the electrons to the left, and the lithium has to follow. If you hurry it too much, or if it is freezing cold, it does not find its place in the shelf and piles up as bare metal on the outside. So a cold phone charges slowly, on purpose.</p>
+  </div>
+</section>
+<section class="ans" data-view="cell:ans"><p class="sign">Lithium, to and fro.</p></section>
+<section class="say" data-view="roll:say" id="size" data-name="How much fits"><h2 class="sign">Why does it last a day?</h2></section>
+<section class="stop">
+  <div class="block" data-view="rollup">
+    <h3>It is rolled up</h3><p class="fate">The jelly roll</p>
+    <p>Lithium only moves well over a very short way. So the layers are thin as paper, and to fit in a lot of them, they are rolled or stacked. Unrolled, the one in your phone would be more than a metre long.</p>
+  </div>
+  <div class="block" data-view="silicon">
+    <h3>Silicon holds more</h3>
+    <p>Silicon can hold about ten times as much lithium as graphite. But it swells to three times its size and crumbles. The newest phones mix tiny grains of it into carbon with room to breathe, and hold clearly more in the same space.</p><dl class="pair"><div><dt>OnePlus 15, a phone</dt><dd>7,300 mAh, with silicon in the carbon</dd></div><div><dt>BYD Blade, a car</dt><dd>Plain graphite. It has the room</dd></div></dl>
+  </div>
+  <div class="block" data-view="blade">
+    <h3>A car has a floor full</h3>
+    <p>A car needs as much as two or three thousand phones. BYD's cells are flat blades almost a metre long, laid side by side, so that they stiffen the car as well.</p><p>Their shelf on the right is made of iron and phosphate, not cobalt and nickel. It holds less, and it is cheap, lasts longer, and is very hard to set on fire.</p>
+  </div>
+</section>
+<section class="ans" data-view="roll:ans"><p class="sign">Thin, and very long.</p></section>
+<section class="say" data-view="curve:say" id="slow" data-name="Filling it up"><h2 class="sign">Why is the last bit so slow?</h2></section>
+<section class="stop">
+  <div class="block" data-view="curve">
+    <h3>The shelf is getting full</h3>
+    <p>At first there is space everywhere, and lithium pours in. Later each atom has to look for a gap. So the charger starts quickly and eases off, and the last fifth can take as long as the first half.</p>
+  </div>
+  <div class="block" data-view="age">
+    <h3>And how it grows old</h3>
+    <p>A thin crust grows on the graphite, and every charge uses up a little lithium for it. After about a thousand rounds some 80 percent is left. Heat makes it faster, and so does staying completely full. That is why your phone offers to stop at 80.</p><dl class="pair"><div><dt>OnePlus 15, a phone</dt><dd>Good for some three years</dd></div><div><dt>BYD Blade, a car</dt><dd>Several thousand rounds, often longer than the car</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="curve:ans"><p class="sign">The shelf is nearly full.</p></section>
+<section class="say" data-view="chg:say" id="charger" data-name="The charger"><h2 class="sign">And how did chargers get so small?</h2></section>
+<section class="stop">
+  <div class="block" data-view="rect">
+    <h3>First, one direction</h3><p class="fate">From the wall</p>
+    <p>The socket pushes and pulls, 50 or 60 times a second. Four little one-way valves turn that into pushes only, and a fat can, the <b>capacitor</b>, smooths the bumps.</p>
+  </div>
+  <div class="block" data-view="gan">
+    <h3>Then chop it up</h3><p class="fate">The switch</p>
+    <p>A switch turns the current on and off, a hundred thousand times a second or more. The faster it does that, the smaller each portion, and the smaller everything after it can be.</p><p>Silicon switches get hot at that speed. <b>Gallium nitride</b>, GaN, does not. That is the whole secret of the small charger.</p>
+  </div>
+  <div class="block" data-view="trafo">
+    <h3>And hand it over</h3><p class="fate">The transformer</p>
+    <p>Two coils that do not touch. The portion makes a magnetic field in the first, and the field makes a current in the second, at a lower voltage. <b>Why it is needed:</b> it is all that stands between you and the wall socket.</p><p>At five times the speed, a transformer needs about a third of the size.</p>
+  </div>
+  <div class="block" data-view="talk">
+    <h3>They talk first</h3>
+    <p>Before anything happens, charger and phone hold a short conversation over one thin wire. <em>I can give 5, 9, 15 or 20 volts. I would like 9.</em> And while it charges, they keep adjusting. That is why any USB-C charger can fill any phone, and none of them will burn it.</p>
+  </div>
+</section>
+<section class="ans" data-view="chg:ans"><p class="sign">By switching faster.</p></section>
+<section class="talk" data-view="roll:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Three batteries</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three batteries"><table class="board"><thead><tr><td></td><th scope="col">Phone, silicon-carbon</th><th scope="col">Phone, graphite</th><th scope="col">Car, iron phosphate</th></tr></thead><tbody>
+      <tr><th scope="row">Example</th><td>OnePlus 15</td><td>Most phones until now</td><td>BYD Blade</td></tr>
+      <tr><th scope="row">Holds lithium in</th><td>Silicon in carbon</td><td>Graphite</td><td>Graphite</td></tr>
+      <tr><th scope="row">Other side</th><td>Cobalt oxide</td><td>Cobalt oxide</td><td>Iron phosphate</td></tr>
+      <tr><th scope="row">Strong at</th><td>Much in little space</td><td>Well known, steady</td><td>Price, safety, long life</td></tr>
+      <tr><th scope="row">Weak at</th><td>Swells</td><td>Reached its limit</td><td>Heavier for the same energy</td></tr>
+      <tr><th scope="row">Rounds until 80%</th><td>About 1,000 or more</td><td>About 500 to 1,000</td><td>Several thousand</td></tr>
+    </tbody></table></div>
+    <p>An hour of 1,000 milliamps is 1,000 <b>mAh</b>. It says how much is in there, but only together with the voltage, which for phones is almost always just under 4.</p>
+  </div>
+</section>
+<section class="talk last" data-view="roll:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A battery is a place where lithium would rather be on the other side.</p>
+      <ul>
+        <li data-hue="steel"><b>The anode</b> is a shelf of graphite, sometimes with silicon.</li>
+        <li data-hue="orange"><b>The cathode</b> is a shelf of metal oxide, where lithium is comfortable.</li>
+        <li data-hue="white"><b>The separator</b> lets lithium through, and keeps the sides apart.</li>
+        <li data-hue="gold"><b>The wire</b> is the only way for electrons, and that is the current.</li>
+        <li data-hue="teal"><b>The capacitor</b> smooths the bumps from the wall.</li>
+        <li data-hue="violet"><b>The GaN switch</b> chops the current into small portions.</li>
+        <li data-hue="copper"><b>The transformer</b> hands them over without touching.</li>
+        <li data-hue="lime"><b>The conversation</b> decides how much is safe.</li>
+      </ul>
+      <h3>To make one last</h3>
+      <p>Keep it <b>cool</b>, and do not leave it <b>completely full</b> or empty for days.</p>
+      <h3>Phone or car?</h3>
+      <p>A phone wants <b>much in little space</b>. A car wants <b>cheap, safe and long-lived</b>.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="roll:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The shelves are drawn</b> with a few sheets and a few atoms. Real electrodes are grains of powder glued to metal foil, and the wire is not where the lithium is. How many rounds a battery survives depends on heat and habits; the figures are typical.</p><p><b>What is in the OnePlus 15</b> is from reports on silicon-carbon phones. How much more silicon really brings is disputed: figures between 10 and 30 percent are common.</p>
+      <ul class="links">
+        <li><a href="https://www.electronicsforu.com/news/silicon-carbon-battery-explained-why-phones-are-crossing-10000-mah">Electronics For You: silicon-carbon batteries</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Lithium-ion_battery">Wikipedia: lithium-ion battery</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/BYD_Blade_battery">Wikipedia: BYD Blade battery</a></li>
+        <li><a href="https://www.ti.com/seclit/ml/slup412/slup412.pdf">Texas Instruments: why frequency shrinks a transformer</a></li>
+        <li><a href="https://navitassemi.com/wp-content/uploads/2021/04/Gallium-Nitride-Catalyst-for-the-Next-Generation-of-Power.pdf">Navitas: gallium nitride</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Battery%20and%20charger&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/battery/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=3"></script>
+<script src="../engine/journey.js?v=3"></script>
+<script src="../engine/kit.js?v=3"></script>
+<script src="page.js?v=2"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

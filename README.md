@@ -18,14 +18,14 @@ What is inside the technology around us, and what is each piece for? One page fo
 | [The machine that prints chips](https://divine-benevolence.github.io/components/euv/) | ASML's NXE and High-NA EXE | Written |
 | [Memory](https://divine-benevolence.github.io/components/memory/) | DDR5, LPDDR5X | Written |
 | [Graphics card](https://divine-benevolence.github.io/components/gpu/) | Nvidia RTX 5090, AMD RX 9070 XT | Written |
-| SSD | Samsung, SanDisk | Planned |
-| Motherboard | A desktop board, the inside of a MacBook | Planned |
-| Microphone | A phone's, a studio's | Planned |
-| Speaker | A MacBook's, a hi-fi's | Planned |
-| Touch and fingerprint | Samsung, Apple | Planned |
-| Battery and charger | A phone's, an electric car's | Planned |
-| Ports | USB-C, HDMI, DisplayPort | Planned |
-| System in a package | Apple Watch, Galaxy Watch | Planned |
+| [Touch and fingerprint](https://divine-benevolence.github.io/components/touch/) | Galaxy S26 Ultra and Touch ID | Written |
+| [Battery and charger](https://divine-benevolence.github.io/components/battery/) | A phone's battery and an electric car's | Written |
+| [SSD](https://divine-benevolence.github.io/components/ssd/) | Samsung and SanDisk | Written |
+| [Motherboard](https://divine-benevolence.github.io/components/board/) | A desktop board and a MacBook Pro | Written |
+| [Ports](https://divine-benevolence.github.io/components/ports/) | USB-C, HDMI and DisplayPort | Written |
+| [Microphone](https://divine-benevolence.github.io/components/mic/) | The one in a phone and the one in a studio | Written |
+| [Speaker](https://divine-benevolence.github.io/components/speaker/) | MacBook Pro and HomePod | Written |
+| [System in a package](https://divine-benevolence.github.io/components/watch/) | Apple Watch and Galaxy Watch | Written |
 
 ## What every page has
 

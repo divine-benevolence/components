@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Components: Take It Apart — Karamjot Singh</title>
+<meta name="description" content="What is inside the technology around you? One page for each part, from the processor to the microphone, opened up in 3D and explained as you scroll.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/">
+<meta property="og:title" content="Components: Take It Apart">
+<meta property="og:description" content="What is inside the technology around you? One page for each part, opened up in 3D.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dark circuit board on which a processor, a camera, a loudspeaker and other parts stand like buildings.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="engine/base.css?v=1">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#cpu">Skip to the parts</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="https://divine-benevolence.github.io/">Karamjot Singh</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<section class="hero" data-view="hero">
+  <h1 class="sign">Take it apart</h1>
+  <div class="hero-text">
+    <p>You own dozens of these parts and have never seen inside one. Each page here opens one up and shows what every piece of it is for.</p>
+    <p><a class="go" href="cpu/">Start with the processor</a></p>
+  </div>
+</section>
+
+<section class="stop parts">
+  <div class="block" data-view="cpu" id="cpu" data-name="Processor">
+    <h2>Processor</h2>
+    <p>A city on your thumbnail. Follow one keypress through its districts, down to a single switch and back.</p>
+    <p class="fate">Apple M6 and AMD Ryzen</p>
+    <p><a class="go" href="cpu/">Open the processor</a></p>
+  </div>
+  <div class="block" data-view="gpu" id="gpu" data-name="Graphics card">
+    <h2>Graphics card</h2>
+    <p>Thousands of simple calculators in step. Why the chip that draws games is also the one that trains AI.</p>
+    <p class="fate">Nvidia and AMD</p><p class="note">Coming next</p>
+  </div>
+  <div class="block" data-view="memory" id="memory" data-name="Memory">
+    <h2>Memory</h2>
+    <p>Billions of tiny buckets of charge, all of them leaking. It has to read itself again many times a second, or forget.</p>
+    <p class="fate">Laptop memory and the stacks beside AI chips</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="ssd" id="ssd" data-name="SSD">
+    <h2>SSD</h2>
+    <p>How to trap electrons for years without power, in a tower hundreds of floors high.</p>
+    <p class="fate">Samsung and SanDisk</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="board" id="board" data-name="Motherboard">
+    <h2>Motherboard</h2>
+    <p>The land the cities are built on. Most of it is about delivering power, very evenly.</p>
+    <p class="fate">A desktop board and the inside of a MacBook</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="camera" id="camera" data-name="Camera">
+    <h2>Camera</h2>
+    <p>A field of millions of wells that count light. Each one sees a single colour and guesses the other two.</p>
+    <p class="fate">Sony and Samsung sensors</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="mic" id="mic" data-name="Microphone">
+    <h2>Microphone</h2>
+    <p>A drum skin thinner than a hair, cut from silicon, that moves by less than the width of an atom when you whisper.</p>
+    <p class="fate">The one in a phone and the one in a studio</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="speaker" id="speaker" data-name="Speaker">
+    <h2>Speaker</h2>
+    <p>A magnet, a coil and a cone. And the tricks that get deep sound out of a laptop thinner than a finger.</p>
+    <p class="fate">A MacBook and a hi-fi</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="screen" id="screen" data-name="Monitor">
+    <h2>Monitor</h2>
+    <p>Look closely enough at white on a screen, and it is red, green and blue, standing close together.</p>
+    <p class="fate">OLED and mini-LED</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="watch" id="watch" data-name="System in a package">
+    <h2>System in a package</h2>
+    <p>A whole computer, with its radios and sensors, poured into one block of resin and worn on a wrist.</p>
+    <p class="fate">Apple Watch and Galaxy Watch</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="ports" id="ports" data-name="Ports">
+    <h2>Ports</h2>
+    <p>Twenty-four pins that work either way up, and what they say to each other before anything else happens.</p>
+    <p class="fate">USB-C, HDMI and DisplayPort</p><p class="note">Not written yet</p>
+  </div>
+</section>
+
+<section class="say" data-view="next" id="next" data-name="What next?"><h2 class="sign">What should go here?</h2></section>
+<section class="talk last" data-view="next2">
+  <div class="col">
+    <p>There is an empty place on the board. If there is a part you have always wondered about, <a href="https://github.com/divine-benevolence/components/issues/new?title=Please%20take%20this%20apart%3A%20">tell me which one</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Components&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Send feedback</a></span>
+</footer>
+
+<script src="engine/stage.js?v=1"></script>
+<script src="engine/journey.js?v=1"></script>
+<script src="hub.js?v=1"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

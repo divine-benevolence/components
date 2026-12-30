@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPU: A City on Your Thumbnail — Karamjot Singh</title>
+<meta name="description" content="What is inside a processor, and what is each part for? Follow one keypress through Apple's M6 and an AMD Ryzen, built in 3D from real photographs of the chip.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/cpu/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/cpu/">
+<meta property="og:title" content="A City on Your Thumbnail">
+<meta property="og:description" content="What is inside a processor, and what is each part for? Follow one keypress through it.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/cpu/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A photograph of a real processor standing up as a city at night, with the words A city on your thumbnail.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=1">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+
+<section class="hero" data-view="hero">
+  <h1 class="sign">A city on your thumbnail</h1>
+  <div class="hero-text">
+    <p>This is a photograph of a real processor, stood up into buildings. <span class="live-only">Press a letter, then scroll, and follow it in.</span></p>
+    <figure class="photo flat-only"><img src="ccd.webp" width="1920" height="1244" alt="A processor die seen from above: rows of blue blocks, orange lines and dark fields"></figure>
+    <button type="button" id="press" class="key-cap" aria-label="Press a letter. The one you pressed is A"><span class="letter">A</span></button>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="lid" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A processor is a thin, flat piece of silicon with billions of switches printed on it, and copper wires above them. A switch can only be on or off. Everything else comes from how the switches are joined up.</p>
+    <p>Switches that work on the same job are printed next to each other. That is why a chip looks like a city seen from a plane: each district does one job, and the lines between them are roads.</p>
+    <p>Two chips will show you round. <b>Apple's M6</b>, the newest in a Mac, puts everything on one piece of silicon. <b>AMD's Ryzen</b> spreads it over several.</p>
+  </div>
+</section>
+
+<section class="say" data-view="lidsay" id="open" data-name="Taking the lid off"><h2 class="sign">First, take the lid off.</h2></section>
+<section class="stop">
+  <div class="block" data-view="lidup">
+    <h3>The lid</h3>
+    <p>What most people call the CPU is mostly packaging. The metal lid is there to spread heat and to protect what is under it.</p>
+    <p class="aside">This one is a Ryzen 5 7600, made in the last weeks of 2022. Every picture of it on this page is a photograph.</p>
+  </div>
+  <div class="block" data-view="board">
+    <h3>Two small mirrors</h3>
+    <p>Under the lid is a green board, and on the board sit the actual chips. They are called <b>dies</b>. This processor has two of them.</p>
+    <p>Look at the empty place on the left. The bigger Ryzen 9 has another die there, with eight more cores.</p>
+  </div>
+  <div class="block" data-view="roof">
+    <h3>The roof</h3>
+    <p>Turn the small one over and this is what you see: the top layer of its wiring. Each pale dot is a contact. Most of them bring in nothing but electricity.</p>
+  </div>
+  <div class="block" data-view="rise">
+    <h3>And under the roof, the city</h3>
+    <p>Someone polished the wiring away until the switches showed, and took this picture. The colours come from light bouncing between layers thinner than the light's own wavelength, the way oil on water shines.</p>
+  </div>
+  <div class="block" data-view="ccdmap">
+    <h3>You can already read it</h3>
+    <p>Four blue plots on the left and four on the right, all the same: those are eight <b>cores</b>. The dark fields between them are <b>memory</b>, thousands of identical rows. The orange lines are the borders.</p>
+    <p>Anything that repeats like a field is memory. Anything that looks like crumpled paper is <b>logic</b>, the part that works things out.</p>
+    <figure class="photo flat-only"><img src="ccd.webp" width="1920" height="1244" loading="lazy" alt="Photograph of a processor die: four blue cores on the left, four on the right, and dark rows of memory between them"><figcaption>One Ryzen die, 10 millimetres wide. Photograph: Fritzchens Fritz, CC0.</figcaption></figure>
+  </div>
+</section>
+
+<section class="say" data-view="m6say" id="m6" data-name="The M6, all of it"><h2 class="sign">Apple builds it all as one city.</h2></section>
+<section class="stop">
+  <div class="block" data-view="m6">
+    <h3>Apple M6</h3>
+    <p class="fate">August 2026. The first Mac chip made on a 2 nanometre process.</p>
+    <dl class="facts">
+      <div><dt>Size</dt><dd>About 142 mm², a thumbnail</dd></div>
+      <div><dt>Switches</dt><dd>Around 46 billion</dd></div>
+      <div><dt>Cores</dt><dd>12 for the CPU, 12 for graphics</dd></div>
+      <div><dt>Memory</dt><dd>Up to 32 GB, in the same package</dd></div>
+    </dl>
+    <p class="aside">There is no photograph of it that I may use, so this one is drawn. The parts and their sizes follow what is published. Their places are my guess.</p>
+  </div>
+</section>
+<section class="tour" data-view="m6map" id="map" data-name="The map">
+  <div class="probe" id="probe"><p><b>Fourteen districts</b><span>Point at one, or tap it, to see what it is for.</span></p></div>
+</section>
+
+<!-- 1 -->
+<section class="say" data-view="io:say" id="ports" data-name="Ports"><h2 class="sign">How does your <span class="letter">A</span> get in?</h2></section>
+<section class="stop">
+  <div class="block" data-view="io">
+    <h3>Ports</h3>
+    <p class="fate">The harbour. All round the edge.</p>
+    <p>You pressed <span class="letter">A</span>. The keyboard sends a short message down a wire, and it arrives here. Every cable, drive and wireless chip outside talks to a port like this one.</p>
+    <p><b>Why it is needed:</b> the world outside is slow, loud and far away. A signal strong enough for a cable would drown out the city, so these big, tough circuits translate between the two.</p>
+  </div>
+  <div class="block" data-view="ry:io">
+    <h4>In the photograph</h4>
+    <p>Here are the real ones, on the Ryzen's second die: the bright row along the top edge. They look coarse because they are. Sending a signal down a wire takes muscle, and muscle does not shrink.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>On the edge of the one die</dd></div><div><dt>Ryzen 9 9950X</dt><dd>On a separate, cheaper die, made on an older process</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="io:ans"><p class="sign">By the harbour.</p></section>
+
+<!-- 2 -->
+<section class="say" data-view="eff:say" id="small" data-name="Small cores"><h2 class="sign">Who gets up to answer?</h2></section>
+<section class="stop">
+  <div class="block" data-view="eff">
+    <h3>Efficiency cores</h3>
+    <p class="fate">The night shift. Six of them.</p>
+    <p>A <b>core</b> is the part that follows instructions, one after another. Small jobs like a keypress, a clock or a new email go to a small core.</p>
+    <p><b>Why it is needed:</b> a big core burns a lot of power even for an easy job. A small one takes longer and uses far less, which is most of the reason a laptop lasts a day.</p>
+  </div>
+  <div class="block" data-view="ry:cores">
+    <h4>The Ryzen has none</h4>
+    <p>AMD's desktop chip has one kind of core, and all of them are big. It lives in a machine that is plugged into the wall.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>6 small, 4 middle, 2 large</dd></div><div><dt>Ryzen 9 9950X</dt><dd>16, all large</dd></div></dl>
+    <p class="aside">The photographed 7600 is sold with six cores. Count them again: eight. Two are switched off, often because one had a flaw. Selling it as a smaller chip beats throwing it away.</p>
+  </div>
+</section>
+<section class="ans" data-view="eff:ans"><p class="sign">Someone small.</p></section>
+
+<!-- 3 -->
+<section class="say" data-view="mem:say" id="memory" data-name="Memory controllers"><h2 class="sign">But where are the instructions?</h2></section>
+<section class="stop">
+  <div class="block" data-view="mem">
+    <h3>Memory controllers</h3>
+    <p class="fate">The freight yard. Both long sides.</p>
+    <p>The core knows how to follow instructions, but it does not keep them. The program that handles your <span class="letter">A</span> is in main memory, on separate chips, and everything that comes from there goes through these.</p>
+    <p><b>Why it is needed:</b> memory chips have strict timetables: which row to open, when to read, when to refresh. The controller lines up the requests from the whole city and keeps the lorries full.</p>
+  </div>
+  <div class="block" data-view="dram">
+    <h4>Apple moved the memory in</h4>
+    <p>In an M6 the memory chips sit in the same package, a few millimetres away, and the CPU and graphics share them. Nothing has to be copied from one to the other. The price is that you can never add more.</p>
+  </div>
+  <div class="block" data-view="ry:mem">
+    <h4>In the photograph</h4>
+    <p>The tall bright strip on the right is the Ryzen's. It drives memory sticks several centimetres away on the motherboard, and you can swap those yourself.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>Up to 170 GB a second, up to 32 GB, fixed</dd></div><div><dt>Ryzen 9 9950X</dt><dd>About 90 GB a second, and as many GB as you plug in</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="mem:ans"><p class="sign">Out of town.</p></section>
+
+<!-- 4 -->
+<section class="say" data-view="l2:say" id="cache" data-name="Caches"><h2 class="sign">Must it go that far every time?</h2></section>
+<section class="stop">
+  <div class="block" data-view="l2">
+    <h3>Caches</h3>
+    <p class="fate">The corner shop, the supermarket, the warehouse.</p>
+    <p>A trip to main memory takes several hundred ticks of the core's clock, and the core could have done a thousand small jobs meanwhile. So each time something is fetched, a copy stays nearby.</p>
+    <p><b>Why it is needed:</b> without it, a modern core would spend nearly all its life waiting.</p>
+  </div>
+  <div class="block" data-view="slc">
+    <h4>Why there are several</h4>
+    <p>Small memory is quick and big memory is slow, because signals have further to go. So there is a ladder. If the nearest step took one second:</p>
+    <ol class="ladder" aria-label="How long each step would take"><li style="--v:1.2%"><b>L1</b><span>1 second</span></li><li style="--v:3.5%"><b>L2</b><span>4 seconds</span></li><li style="--v:12%"><b>L3</b><span>12 seconds</span></li><li style="--v:100%"><b>Memory</b><span>about 2 minutes</span></li></ol>
+    <p>The M6 has one more, a 16 MB <b>system cache</b> that the whole city shares, graphics and all.</p>
+  </div>
+  <div class="block" data-view="ry:l3">
+    <h4>In the photograph</h4>
+    <p>These dark fields are 32 MB of L3 cache. It is the largest thing on the die. One bit takes six switches, so this field alone holds more than 1.6 billion of them.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>Large L2 caches, then 16 MB for everyone</dd></div><div><dt>Ryzen 9 9950X</dt><dd>1 MB of L2 per core, then two L3 fields of 32 MB</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="l2:ans"><p class="sign">Almost never.</p></section>
+
+<!-- 5 -->
+<section class="say" data-view="super:say" id="cores" data-name="Big cores"><h2 class="sign">Then who does the hard work?</h2></section>
+<section class="stop">
+  <div class="block" data-view="super">
+    <h3>Super and performance cores</h3>
+    <p class="fate">Downtown. Two large, four middle-sized.</p>
+    <p>Your letter wakes the app, and the app has real work to do: find the cursor, check the spelling, move every line below. That goes to a big core.</p>
+    <p><b>Why it is needed:</b> many jobs are a chain, where each step needs the one before. More cores do not help with a chain. One very quick core does.</p>
+  </div>
+  <div class="block" data-view="ry:core">
+    <h4>In the photograph</h4>
+    <p>One Ryzen core. The brick-orange blocks are its own tiny memories, with the instructions and numbers it needs right now. The crumpled blue around them is where the thinking happens.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>2 super cores and 4 performance cores</dd></div><div><dt>Ryzen 9 9950X</dt><dd>16 cores, two threads each, up to 5.7 billion ticks a second</dd></div></dl>
+  </div>
+</section>
+
+<section class="say" data-view="corein:say" id="inside" data-name="Inside one core"><h2 class="sign">What happens in there?</h2></section>
+<section class="stop">
+  <div class="block" data-view="fetch">
+    <h3>Fetch, and guess</h3>
+    <p>Each small cube is one instruction, and there are only a few kinds: add, compare, load, store, jump. The core takes in about eight at every tick.</p>
+    <p>Often it meets a fork: <em>if this, go left</em>. It has no time to find out, so a <b>branch predictor</b> guesses from what happened last time. It is right well over nine times in ten. When it is wrong, everything after the fork is thrown away.</p>
+  </div>
+  <div class="block" data-view="decode">
+    <h3>Decode</h3>
+    <p>Instructions arrive packed small. The <b>decoder</b> unpacks each one into plain orders: which numbers, which tool, where to put the answer.</p>
+    <p class="aside">Apple's instructions are all the same length. On a Ryzen they run from 1 to 15 bytes, so just finding where the next one starts is work.</p>
+  </div>
+  <div class="block" data-view="wait">
+    <h3>The waiting room</h3>
+    <p>This is the clever part. The core does <em>not</em> work in order. Hundreds of instructions sit in the <b>scheduler</b>, and whichever has its numbers ready goes first. Watch the pale ones: they are waiting for memory, and the others walk past.</p>
+  </div>
+  <div class="block" data-view="work">
+    <h3>The machines</h3>
+    <p>And here, finally, something is calculated. An <b>ALU</b> adds or compares two numbers. The gold ones are <b>load and store</b> units, which fetch from the cache and put back. A <b>vector unit</b> does the same sum on a whole row of numbers at once.</p>
+    <p>That is the whole trade of a CPU. It adds, compares, and moves things.</p>
+  </div>
+  <div class="block" data-view="retire">
+    <h3>Back in line</h3>
+    <p>They finished in any order, but they leave in the order they came. Look at the colours. To the program, it seems that everything happened one step at a time.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>Apple does not publish these numbers</dd></div><div><dt>Ryzen 9 9950X</dt><dd>8 instructions a tick, 448 in flight, 6 ALUs per core</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="corein:ans"><p class="sign">It adds, and it guesses.</p></section>
+
+<!-- 6 -->
+<section class="say" data-view="gpu:say" id="gpu" data-name="GPU"><h2 class="sign">Who draws the letter?</h2></section>
+<section class="stop">
+  <div class="block" data-view="gpu">
+    <h3>GPU</h3>
+    <p class="fate">The crowd. The largest district of all.</p>
+    <p>A good screen has millions of dots, redrawn up to 120 times a second or more. Each dot is an easy sum, and none has to wait for another. So the GPU has thousands of simple calculators in place of a few clever ones.</p>
+    <p><b>Why it is needed:</b> a CPU core is a brilliant cook. This is an army making sandwiches. For millions of sandwiches, you want the army.</p>
+  </div>
+  <div class="block" data-view="ry:mid">
+    <h4>In the photograph</h4>
+    <p>The Ryzen keeps a very small GPU somewhere in the middle here, enough to show a desktop. For games you buy a second chip, often bigger than all of this together.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>12 GPU cores, each with its own AI unit</dd></div><div><dt>Ryzen 9 9950X</dt><dd>2 small ones</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="gpu:ans"><p class="sign">A crowd.</p></section>
+
+<!-- 7 -->
+<section class="say" data-view="ne:say" id="neural" data-name="Neural Engine"><h2 class="sign">Who guesses the next word?</h2></section>
+<section class="stop">
+  <div class="block" data-view="ne">
+    <h3>Neural Engine</h3>
+    <p class="fate">The oracle. Two halls of sixteen.</p>
+    <p>You typed <span class="letter">A</span>, and grey text already suggests the rest. That comes from a neural network, which is millions of multiplications followed by additions, over and over.</p>
+    <p><b>Why it is needed:</b> it can do almost nothing else, and so it does this for a small part of the power. It is also what finds faces in your photos and turns speech into text.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>Two 16-core engines</dd></div><div><dt>Ryzen 9 9950X</dt><dd>None. AMD puts one in its laptop chips</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="ne:ans"><p class="sign">Multiplication.</p></section>
+
+<!-- 8 -->
+<section class="say" data-view="spec:say" id="specialists" data-name="The specialists"><h2 class="sign">Why so many odd little buildings?</h2></section>
+<section class="stop">
+  <div class="block" data-view="media">
+    <h3>Media engine</h3>
+    <p>Video is stored squeezed, often to a hundredth of its size. This unpacks it, and packs what you record. A core could do it too, and your laptop would get hot and the fan would start.</p>
+  </div>
+  <div class="block" data-view="secure">
+    <h3>Secure Enclave</h3>
+    <p>A small computer with a wall around it. It keeps your fingerprint and your keys, and answers only yes or no. Even the rest of the chip cannot look inside.</p>
+  </div>
+  <div class="block" data-view="camera">
+    <h3>Image processor</h3>
+    <p>A camera gives a dark, noisy grid of dots. This turns it into a picture, for every frame of a video call, while there is still time.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>All of these, on the die</dd></div><div><dt>Ryzen 9 9950X</dt><dd>A security processor and a basic video unit</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="spec:ans"><p class="sign">One job costs less.</p></section>
+
+<!-- 9 -->
+<section class="say" data-view="roads:say" id="roads" data-name="The roads"><h2 class="sign">And what holds it together?</h2></section>
+<section class="stop">
+  <div class="block" data-view="roads">
+    <h3>The fabric</h3>
+    <p class="fate">Every road between the districts.</p>
+    <p>All of these have to talk, and often want the same thing at once. The <b>fabric</b> carries the messages, decides who goes first, and makes sure nobody reads an old copy of a number another part has just changed.</p>
+    <p><b>Why it is needed:</b> moving a number across a chip costs more energy than adding it. Much of designing a chip is deciding who lives next to whom.</p>
+  </div>
+  <div class="block" data-view="ry:link">
+    <h4>In the photograph</h4>
+    <p>The Ryzen's cores live on an island. Everything they need comes over this bridge, through the board, and that takes longer. In return AMD can make one small die in huge numbers, and put one, two or twelve of them on a board.</p>
+    <dl class="pair"><div><dt>Apple M6</dt><dd>One die, short roads, hard to make bigger</dd></div><div><dt>Ryzen 9 9950X</dt><dd>Three dies, a bridge, easy to make bigger</dd></div></dl>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="say" data-view="display:say" id="screen" data-name="Display engine"><h2 class="sign">So does it ever reach the screen?</h2></section>
+<section class="stop">
+  <div class="block" data-view="display">
+    <h3>Display engine</h3>
+    <p class="fate">The way out.</p>
+    <p>The GPU has painted your letter into memory. The display engine reads the finished picture, line by line, and sends it to the screen exactly on time, every time. If it were ever late, you would see a tear.</p>
+  </div>
+</section>
+<section class="ans letter-ans" data-view="display:ans"><p class="sign"><span class="letter">A</span></p></section>
+
+<!-- the small world -->
+<section class="say" data-view="dive:say" id="billions" data-name="How 46 billion fit"><h2 class="sign">How do 46 billion of anything fit?</h2></section>
+<section class="stop">
+  <div class="block" data-view="wtop">
+    <h3>By being absurdly small</h3>
+    <p>So go down. This corner of a chip is about two thousandths of a millimetre wide. The big pillars bring power from outside, and under them the wires get finer with every storey, because the lower ones serve single switches.</p>
+    <p class="aside">Real chips have fifteen or more of these layers.</p>
+  </div>
+  <div class="block" data-view="wmid">
+    <h3>Storey by storey</h3>
+    <p>Wires on one storey run north to south, on the next east to west, joined by tiny posts. That way any two points can be connected without two wires ever touching.</p>
+  </div>
+  <div class="block" data-view="wlow">
+    <h3>The ground floor</h3>
+    <p>The orange bars are gates, and wherever one crosses a blue strip there is a switch. On the M6's process the gates stand 48 nanometres apart. About 1,600 of them would fit across a human hair.</p>
+    <p class="aside">The "2 nm" in the name measures nothing on the chip. It is the name of a generation.</p>
+  </div>
+  <div class="block" data-view="gate">
+    <h3>One switch</h3>
+    <p>A <b>transistor</b>. Current wants to run through the three blue sheets, from one side to the other. The orange gate is wrapped right round them. Put a voltage on it and the current flows.</p>
+    <p>Take it away, and it stops. That is all a transistor does. Four of them can tell whether two others are both on. A few dozen can add 1 and 1. And 46 billion can run your Mac.</p>
+  </div>
+</section>
+<section class="talk" data-view="wphoto">
+  <div class="col wide">
+    <figure class="two">
+      <img src="wires-top.webp" width="1280" height="793" loading="lazy" alt="Broad pale metal bars and a large contact pad, seen through a microscope">
+      <img src="wires-below.webp" width="1280" height="793" loading="lazy" alt="The same place with the glass cleared: much finer orange wires and rows of dots appear between the bars">
+      <figcaption>The real thing. One corner of the Ryzen, through a microscope at 80 times: the top wires, and then the same place with the layer below showing between them. Even the finest lines you can see here are giants. Light itself is too coarse to show the switches.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="say" data-view="print:say" id="printing" data-name="How it is made"><h2 class="sign">Nobody puts them there one by one.</h2></section>
+<section class="stop">
+  <div class="block" data-view="print1">
+    <h3>They are printed with light</h3>
+    <p>A disc of silicon gets a coat that reacts to light. A machine shines a pattern on it, a whole chip in one sweep, and the pattern is etched in. All 46 billion switches are drawn at the same time.</p>
+  </div>
+  <div class="block" data-view="print2">
+    <h3>Then again, for every layer</h3>
+    <p>Coat, expose, etch, fill, polish. It takes months and around a thousand steps, and each layer has to land on the last within a few nanometres.</p>
+    <p>The finest layers need light so short that air swallows it. The machine makes it by hitting falling drops of tin with a laser, 50,000 times a second, in a vacuum.</p>
+  </div>
+</section>
+
+<!-- needs -->
+<section class="say" data-view="need:say" id="needs" data-name="What it needs"><h2 class="sign">What does such a city need?</h2></section>
+<section class="stop">
+  <div class="block" data-view="power">
+    <h3>Power, evenly</h3>
+    <p>A chip runs on about one volt, less than a torch battery. But a large desktop one can draw well over 100 amps, about what starts a car. That is why most of those dots on the roof were for power.</p>
+  </div>
+  <div class="block" data-view="clock">
+    <h3>A heartbeat</h3>
+    <p>Billions of switches must agree on <em>now</em>. A crystal and a few special circuits send out a <b>clock</b>, up to 5.7 billion ticks a second on the Ryzen 9. In one of those ticks, light itself travels only 5 centimetres.</p>
+  </div>
+  <div class="block" data-view="heat">
+    <h3>A way to cool down</h3>
+    <p>Every switch that flips makes a little heat, and there is hardly any room for it to leave. This is what limits a modern chip. It could not run every district flat out for long, so most of the city is dark most of the time.</p>
+    <p>And that explains the odd little buildings. If you cannot light everything at once, you may as well fill the space with specialists and wake the one you need.</p>
+  </div>
+</section>
+<section class="ans" data-view="need:ans"><p class="sign">Mostly, to stay cool.</p></section>
+
+<!-- compare -->
+<section class="say" data-view="cmp:say" id="compare" data-name="Side by side"><h2 class="sign">Three ways to build one.</h2></section>
+<section class="stop">
+  <div class="block" data-view="cmp:m6"><h3>One city</h3><p><b>Apple M6.</b> Everything together, memory next door. The shortest roads and the least power, for machines you carry.</p></div>
+  <div class="block" data-view="cmp:ry"><h3>Islands</h3><p><b>AMD Ryzen.</b> Cores on small dies on the finest process, the harbour on a cheap one. The largest Ryzen 9 has two core islands. Servers have twelve or more.</p></div>
+  <div class="block" data-view="cmp:in"><h3>Tiles</h3><p><b>Intel Core Ultra 9.</b> Four tiles, made on three processes, set edge to edge on a sheet of silicon that carries the roads. Close to a single city, in parts.</p></div>
+</section>
+<section class="talk" data-view="cmp:all" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Same job, three plans</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three processors compared">
+    <table class="board">
+      <thead><tr><td></td><th scope="col">Apple M6</th><th scope="col">AMD Ryzen 9 9950X</th><th scope="col">Intel Core Ultra 9 285K</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Came out</th><td>September 2026</td><td>August 2024</td><td>October 2024</td></tr>
+        <tr><th scope="row">Made for</th><td>Laptops, small desktops</td><td>Large desktops</td><td>Large desktops</td></tr>
+        <tr><th scope="row">Pieces</th><td>1 die</td><td>3 dies</td><td>4 tiles on a base</td></tr>
+        <tr><th scope="row">Cores made on</th><td>TSMC 2 nm</td><td>TSMC 4 nm</td><td>TSMC 3 nm</td></tr>
+        <tr><th scope="row">CPU cores</th><td>2 + 4 + 6</td><td>16</td><td>8 + 16</td></tr>
+        <tr><th scope="row">Last shared cache</th><td>16 MB</td><td>2 × 32 MB</td><td>36 MB</td></tr>
+        <tr><th scope="row">Graphics</th><td>12 cores</td><td>Very small</td><td>Small</td></tr>
+        <tr><th scope="row">AI unit</th><td>Two</td><td>None</td><td>One</td></tr>
+        <tr><th scope="row">Memory</th><td>In the package</td><td>Sticks you can change</td><td>Sticks you can change</td></tr>
+        <tr><th scope="row">Fastest tick</th><td>Not published</td><td>5.7 GHz</td><td>5.7 GHz</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>None of them is simply the best. The M6 does a great deal with very little power. The Ryzen gives you sixteen big cores and lets you change everything around them.</p>
+  </div>
+</section>
+
+<!-- the box -->
+<section class="talk last" data-view="end" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A chip is billions of switches, grouped into districts that each do one job.</p>
+      <ul id="remember-list">
+        <li data-part="io"><b>Ports</b> are the harbour. They translate between a loud, slow world and the city.</li>
+        <li data-part="eff"><b>Efficiency cores</b> do small jobs for very little power.</li>
+        <li data-part="super"><b>Super and performance cores</b> do the hard jobs that cannot be split up.</li>
+        <li data-part="mem"><b>Memory controllers</b> run the traffic to and from main memory.</li>
+        <li data-part="slc"><b>Caches</b> keep copies nearby, because main memory is far away.</li>
+        <li data-part="gpu"><b>The GPU</b> does millions of easy sums at the same time.</li>
+        <li data-part="ne"><b>The Neural Engine</b> multiplies and adds, for anything with AI in it.</li>
+        <li data-part="media"><b>The media engine</b> packs and unpacks video.</li>
+        <li data-part="secure"><b>The Secure Enclave</b> keeps your keys and tells nobody.</li>
+        <li data-part="camera"><b>The image processor</b> turns camera noise into pictures.</li>
+        <li data-part="display"><b>The display engine</b> sends the finished picture out on time.</li>
+        <li data-part="roads"><b>The fabric</b> is every road between them.</li>
+      </ul>
+      <h3>Inside a core</h3>
+      <p><b>Fetch</b> and guess, <b>decode</b>, <b>wait</b> for the numbers, <b>work</b> in any order, <b>leave</b> in the right one.</p>
+      <h3>Under everything</h3>
+      <p><b>Transistors</b> are the switches, <b>wires</b> in many storeys join them, and light prints both. The city needs even <b>power</b>, one <b>clock</b>, and a way to lose its <b>heat</b>.</p>
+      <h3>Apple and AMD</h3>
+      <p>Apple builds <b>one city</b>, which saves power. AMD builds <b>islands</b>, which are cheaper to make and easier to grow.</p>
+    </div>
+  </div>
+</section>
+
+<section class="talk sources" data-view="end2">
+  <div class="col">
+    <details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The photographs</b> are by <a href="https://commons.wikimedia.org/wiki/Category:Photographs_by_Fritzchens_Fritz">Fritzchens Fritz</a>, who opens processors and gives the pictures away (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). They show a Ryzen 5 7600 (Zen 4). The second die was photographed in infrared, which has no colours, so I gave it the colours of the first.</p>
+      <p><b>The buildings are invented.</b> A real chip is flatter than a mirror. Here every building stands on something visible in the photograph, and its height comes from the colour. In the board view both dies are turned so that they fit the board; which way they are mirrored may be wrong.</p>
+      <p><b>The numbers next to the Ryzen</b> are for the Ryzen 9 9950X (Zen 5), the top of the current desktop range. It has two dies with eight cores each and the same kind of plan. AMD's next desktop generation, Zen 6, is expected in 2027.</p>
+      <p><b>The M6 is a drawing.</b> Apple says how many cores there are and little more. The die area (about 142 mm²), the 16 MB system cache and the 46 billion transistors are estimates by others, and Apple has not confirmed them. Which district lies where, and what colour it is, is mine.</p>
+      <p><b>The core, the wires and the switch</b> are models that show the idea and are not to scale with one another. The Intel tiles have their published areas, but their insides are invented. "Seconds" on the cache ladder are typical delays, with L1 set to one second.</p>
+      <ul class="links">
+        <li><a href="https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/">Apple: M6</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Apple_M6">Wikipedia: Apple M6</a></li>
+        <li><a href="https://www.macworld.com/article/3252009/m6-deep-dive-a-brilliant-2nm-design-held-back-by-bandwidth.html">Macworld: M6 deep dive</a></li>
+        <li><a href="https://appleinsider.com/articles/26/10/07/how-apples-m6-chip-gets-more-performance-at-a-smaller-scale">AppleInsider: M6 at a smaller scale</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Zen_4">Wikipedia: Zen 4</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Zen_5">Wikipedia: Zen 5</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Zen_6">Wikipedia: Zen 6</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor)">Wikipedia: Arrow Lake</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/2_nm_process">Wikipedia: the 2 nm process</a></li>
+        <li><a href="https://www.techpowerup.com/298338/amd-zen-4-dies-transistor-counts-cache-sizes-and-latencies-detailed">TechPowerUp: Zen 4 dies and delays</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details>
+  </div>
+</section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20CPU&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/cpu/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=1"></script>
+<script src="../engine/journey.js?v=1"></script>
+<script src="world.js?v=1"></script>
+<script src="page.js?v=1"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

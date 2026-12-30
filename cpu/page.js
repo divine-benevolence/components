@@ -132,10 +132,10 @@
 
   J = window.Journey({
     view, scene, labels,
-    async load(S, step) {
-      const env = this.env || (J && J.env); S.boxes('m6', C.m6); S.boxes('table', C.table); S.boxes('slab', C.slab); S.boxes('lid', C.lid); S.boxes('roof', C.roof); S.boxes('intel', C.intel); S.boxes('core', C.core); S.boxes('wires', C.wires); S.boxes('gate', C.gate); page.S = S; step(.1);
-      const bin = async (id, b, tall) => { const r = await fetch(id + '.bin'); if (!r.ok) throw new Error(id); S.boxes(id, C.decode(new Uint16Array(await r.arrayBuffer()), b, tall)); }; let n = 0; const tick = p => p.then(() => step(.1 + .8 * ++n / 4));
-      await Promise.all([tick(bin('ccd', RY.ccd, .62)), tick(bin('iod', RY.iod, .5)), tick(S.photo('ccd', 'ccd.webp')), tick(S.photo('iod', 'iod.webp'))]); ['board', 'lid', 'roof'].forEach(k => S.photo(k, k + '.webp').catch(e => console.error(e)));
+    async load(S, step, env) {
+      S.boxes('m6', C.m6); S.boxes('table', C.table); S.boxes('slab', C.slab); S.boxes('lid', C.lid); S.boxes('roof', C.roof); S.boxes('intel', C.intel); S.boxes('core', C.core); S.boxes('wires', C.wires); S.boxes('gate', C.gate); instructions(S, 0); page.S = S; step(.1);
+      const bin = async (id, b, tall) => { const r = await fetch(id + (id === 'ccd' && env && env.lean ? '-small' : '') + '.bin'); if (!r.ok) throw new Error(id); S.boxes(id, C.decode(new Uint16Array(await r.arrayBuffer()), b, tall)); }; let n = 0; const tick = p => p.then(() => step(.1 + .8 * ++n / 7));
+      await Promise.all([tick(bin('ccd', RY.ccd, .62)), tick(bin('iod', RY.iod, .5)), tick(S.photo('ccd', 'ccd.webp')), tick(S.photo('iod', 'iod.webp')), ...['board', 'lid', 'roof'].map(k => tick(S.photo(k, k + '.webp').catch(e => console.error(e))))]);
     },
     /* on the map: which district is under the finger */
     point(env, m, tap) { if (!env.here || env.here.view !== 'm6map') { env.hit = null; return; } if (env.touched === 'touch' && !tap) return; const g = env.ground(m, .15, view('m6map', env.u || 0, 0, env)); let hit = null; if (g) for (const k in JOBS) if (M6.parts[k].rects.some(r => g[0] > r[0] - .05 && g[0] < r[0] + r[2] + .05 && g[2] > r[1] - .05 && g[2] < r[1] + r[3] + .05)) hit = k; env.hit = hit; }

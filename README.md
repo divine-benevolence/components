@@ -9,7 +9,11 @@ What is inside the technology around us, and what is each piece for? One page fo
 | Page | Shown with | State |
 |---|---|---|
 | [Processor](https://divine-benevolence.github.io/components/cpu/) | Apple M6, AMD Ryzen, Intel Core Ultra | Written |
-| Graphics card | Nvidia, AMD | Next |
+| [AI accelerator](https://divine-benevolence.github.io/components/ai/) | Nvidia Rubin, Google TPU | Written |
+| [Wi-Fi, 5G and GPS](https://divine-benevolence.github.io/components/radio/) | Apple N1 and C2, Qualcomm | Written |
+| [Motion sensors](https://divine-benevolence.github.io/components/motion/) | Bosch, ST | Written |
+| [Face ID and LiDAR](https://divine-benevolence.github.io/components/face/) | Apple, Google Pixel | Written |
+| Graphics card | Nvidia, AMD | Planned |
 | Memory | Laptop memory, the stacks beside AI chips | Planned |
 | SSD | Samsung, SanDisk | Planned |
 | Motherboard | A desktop board, the inside of a MacBook | Planned |
@@ -17,8 +21,11 @@ What is inside the technology around us, and what is each piece for? One page fo
 | Microphone | A phone's, a studio's | Planned |
 | Speaker | A MacBook's, a hi-fi's | Planned |
 | Monitor | OLED, mini-LED | Planned |
-| System in a package | Apple Watch, Galaxy Watch | Planned |
+| Touch and fingerprint | Samsung, Apple | Planned |
+| Battery and charger | A phone's, an electric car's | Planned |
 | Ports | USB-C, HDMI, DisplayPort | Planned |
+| System in a package | Apple Watch, Galaxy Watch | Planned |
+| The machine that prints chips | ASML's EUV machines | Planned |
 
 ## What every page has
 
@@ -37,6 +44,7 @@ Plain HTML, CSS and WebGL 2. No framework, no build step.
 |---|---|
 | [`engine/stage.js`](engine/stage.js) | Draws worlds made of boxes, light and words |
 | [`engine/journey.js`](engine/journey.js) | Turns scrolling into a walk from one view to the next |
+| [`engine/kit.js`](engine/kit.js) | Building blocks for a new page: rings, towers, little cities, and stops |
 | [`engine/base.css`](engine/base.css) | The look shared by all pages |
 | [`cpu/world.js`](cpu/world.js) | What stands in the processor's world |
 | [`cpu/page.js`](cpu/page.js) | Where the camera stands at each stop, and what is lit |
@@ -44,6 +52,8 @@ Plain HTML, CSS and WebGL 2. No framework, no build step.
 
 To run it, start `python3 -m http.server` in this folder and open `localhost:8000`. Add `?fine` to an address for full sharpness on a slow machine.
 
-**A new page** needs a folder with an `index.html` whose sections carry `data-view`, a file that builds its boxes, and one that says how each view looks. Copy `cpu/` and start from there.
+**A new page** needs a folder with an `index.html` whose sections carry `data-view`, a file that builds its boxes, and one that says how each view looks. Copy `motion/`, the smallest, and start from there.
+
+**Smooth scrolling is a rule here.** Everything a page needs is built, sent to the graphics card and drawn once before the page opens. While you scroll, nothing is made, measured or loaded. A slow device draws fewer pixels, and only that.
 
 **Photographs of the Ryzen** are by [Fritzchens Fritz](https://commons.wikimedia.org/wiki/Category:Photographs_by_Fritzchens_Fritz), CC0. Everything else is under the [MIT licence](LICENSE).

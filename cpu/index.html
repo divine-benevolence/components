@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
-<link rel="stylesheet" href="../engine/base.css?v=1">
+<link rel="stylesheet" href="../engine/base.css?v=2">
 <script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
 </head>
 <body>
@@ -47,7 +47,7 @@
   <div class="hero-text">
     <p>This is a photograph of a real processor, stood up into buildings. <span class="live-only">Press a letter, then scroll, and follow it in.</span></p>
     <figure class="photo flat-only"><img src="ccd.webp" width="1920" height="1244" alt="A processor die seen from above: rows of blue blocks, orange lines and dark fields"></figure>
-    <button type="button" id="press" class="key-cap" aria-label="Press a letter. The one you pressed is A"><span class="letter">A</span></button>
+    <button type="button" id="press" class="key-cap" aria-label="Press a letter. The one you pressed is A"><span class="letter swap">A</span></button>
     <p class="by">Karamjot Singh, 30 December 2026</p>
   </div>
 </section>
@@ -108,12 +108,12 @@
 </section>
 
 <!-- 1 -->
-<section class="say" data-view="io:say" id="ports" data-name="Ports"><h2 class="sign">How does your <span class="letter">A</span> get in?</h2></section>
+<section class="say" data-view="io:say" id="ports" data-name="Ports"><h2 class="sign">How does your <span class="letter swap">A</span> get in?</h2></section>
 <section class="stop">
   <div class="block" data-view="io">
     <h3>Ports</h3>
     <p class="fate">The harbour. All round the edge.</p>
-    <p>You pressed <span class="letter">A</span>. The keyboard sends a short message down a wire, and it arrives here. Every cable, drive and wireless chip outside talks to a port like this one.</p>
+    <p>You pressed <span class="letter swap">A</span>. The keyboard sends a short message down a wire, and it arrives here. Every cable, drive and wireless chip outside talks to a port like this one.</p>
     <p><b>Why it is needed:</b> the world outside is slow, loud and far away. A signal strong enough for a cable would drown out the city, so these big, tough circuits translate between the two.</p>
   </div>
   <div class="block" data-view="ry:io">
@@ -148,7 +148,7 @@
   <div class="block" data-view="mem">
     <h3>Memory controllers</h3>
     <p class="fate">The freight yard. Both long sides.</p>
-    <p>The core knows how to follow instructions, but it does not keep them. The program that handles your <span class="letter">A</span> is in main memory, on separate chips, and everything that comes from there goes through these.</p>
+    <p>The core knows how to follow instructions, but it does not keep them. The program that handles your <span class="letter swap">A</span> is in main memory, on separate chips, and everything that comes from there goes through these.</p>
     <p><b>Why it is needed:</b> memory chips have strict timetables: which row to open, when to read, when to refresh. The controller lines up the requests from the whole city and keeps the lorries full.</p>
   </div>
   <div class="block" data-view="dram">
@@ -254,7 +254,7 @@
   <div class="block" data-view="ne">
     <h3>Neural Engine</h3>
     <p class="fate">The oracle. Two halls of sixteen.</p>
-    <p>You typed <span class="letter">A</span>, and grey text already suggests the rest. That comes from a neural network, which is millions of multiplications followed by additions, over and over.</p>
+    <p>You typed <span class="letter swap">A</span>, and grey text already suggests the rest. That comes from a neural network, which is millions of multiplications followed by additions, over and over.</p>
     <p><b>Why it is needed:</b> it can do almost nothing else, and so it does this for a small part of the power. It is also what finds faces in your photos and turns speech into text.</p>
     <dl class="pair"><div><dt>Apple M6</dt><dd>Two 16-core engines</dd></div><div><dt>Ryzen 9 9950X</dt><dd>None. AMD puts one in its laptop chips</dd></div></dl>
   </div>
@@ -305,7 +305,7 @@
     <p>The GPU has painted your letter into memory. The display engine reads the finished picture, line by line, and sends it to the screen exactly on time, every time. If it were ever late, you would see a tear.</p>
   </div>
 </section>
-<section class="ans letter-ans" data-view="display:ans"><p class="sign"><span class="letter">A</span></p></section>
+<section class="ans letter-ans" data-view="display:ans"><p class="sign"><span class="letter swap">A</span></p></section>
 
 <!-- the small world -->
 <section class="say" data-view="dive:say" id="billions" data-name="How 46 billion fit"><h2 class="sign">How do 46 billion of anything fit?</h2></section>
@@ -465,10 +465,10 @@
   <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20CPU&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/cpu/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
 </footer>
 
-<script src="../engine/stage.js?v=1"></script>
-<script src="../engine/journey.js?v=1"></script>
-<script src="world.js?v=1"></script>
-<script src="page.js?v=1"></script>
+<script src="../engine/stage.js?v=2"></script>
+<script src="../engine/journey.js?v=2"></script>
+<script src="world.js?v=2"></script>
+<script src="page.js?v=2"></script>
 <script src="/assets/footbar.js" defer></script>
 </body>
 </html>

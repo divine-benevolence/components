@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Face ID and LiDAR: It knows you in the dark — Karamjot Singh</title>
+<meta name="description" content="How does a phone recognise a face, or measure a room? Follow the invisible dots of Face ID and LiDAR, and see what each part is for.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/face/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/face/">
+<meta property="og:title" content="It knows you in the dark">
+<meta property="og:description" content="How does a phone recognise a face, or measure a room? Follow the invisible dots of Face ID and LiDAR, and see what each part is for.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/face/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=2">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="face:hero">
+  <h1 class="sign">It knows you in the dark</h1>
+  <div class="hero-text">
+    <p>Each time you look at an iPhone, it throws tens of thousands of dots at your face. You cannot see them. Here you can.</p>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="face" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>A photograph is flat, and a face is not. That is the whole idea. Face ID measures the shape of your face with infrared light, turns the shape into a list of numbers, and compares the list with one it made earlier.</p><p>The scanner on the back of a Pro iPhone also measures shape, but in another way. It sends out light and times how long it takes to come back. That is <b>LiDAR</b>.</p><p>We go through both, and then look at a <b>Google Pixel</b>, which unlocks with nothing but an ordinary camera.</p>
+  </div>
+</section>
+<section class="say" data-view="flood:say" id="dark" data-name="Light you cannot see"><h2 class="sign">How does it see you at night?</h2></section>
+<section class="stop">
+  <div class="block" data-view="flood">
+    <h3>Flood illuminator</h3><p class="fate">The lamp</p>
+    <p>A small lamp in the top of the screen lights your whole face. Its light is infrared, just past the deepest red, so you notice nothing. To the camera next to it, you are standing in bright light.</p><p><b>Why it is needed:</b> it makes noon and midnight look the same.</p>
+  </div>
+  <div class="block" data-view="ircam">
+    <h3>Infrared camera</h3><p class="fate">The eye</p>
+    <p>An ordinary camera sensor, behind a filter that lets through one colour of infrared and nothing else. Sunlight, street lamps and the glow of the screen stay outside.</p><p>It also sees whether your eyes are open and looking at the phone. If they are not, it stays locked.</p>
+  </div>
+</section>
+<section class="ans" data-view="flood:ans"><p class="sign">It brings a lamp.</p></section>
+<section class="say" data-view="dots:say" id="shape" data-name="The dots"><h2 class="sign">Is that you, or a photograph?</h2></section>
+<section class="stop">
+  <div class="block" data-view="dots">
+    <h3>Dot projector</h3><p class="fate">The measuring tape</p>
+    <p>Now a second lamp throws a pattern of more than 30,000 dots. On a wall they would land exactly where they were aimed.</p><p><b>Why it is needed:</b> a picture of you has all the right colours and no nose.</p>
+  </div>
+  <div class="block" data-view="shift">
+    <h3>What the nose does to a dot</h3>
+    <p>The projector and the camera sit a little apart, like your two eyes. A dot that lands on the tip of the nose is closer, so the camera sees it shifted to the side. A dot on the ear is shifted less.</p><p>Measure the shift of each dot, and you know how far away that bit of face is.</p>
+  </div>
+  <div class="block" data-view="map">
+    <h3>A face without a face</h3>
+    <p>What comes out is a map of depth. No skin colour, no make-up, no light and shadow. Only hills and valleys.</p><p class="aside">It is the same as sitting in the dark with a torch, and feeling the room by how the spot of light moves.</p>
+  </div>
+</section>
+<section class="ans" data-view="dots:ans"><p class="sign">A photograph has no nose.</p></section>
+<section class="say" data-view="vcsel:say" id="projector" data-name="Inside the projector"><h2 class="sign">Where do 30,000 dots come from?</h2></section>
+<section class="stop">
+  <div class="block" data-view="vcsel">
+    <h3>A few hundred lasers</h3><p class="fate">VCSEL, a laser that shines upwards</p>
+    <p>At the bottom is a chip smaller than a lentil, covered with tiny lasers that shine straight up. They are switched on together, for a moment. They stand in no order, on purpose, so that no two corners of the pattern look alike.</p>
+  </div>
+  <div class="block" data-view="lens">
+    <h3>A folded path</h3>
+    <p>The light bounces through a small piece of glass, back and forth, so that a long lens fits in a thin phone.</p>
+  </div>
+  <div class="block" data-view="doe">
+    <h3>And a copying glass</h3>
+    <p>The last piece has a pattern of steps, smaller than the light itself. It splits the picture into many copies, side by side. A few hundred lasers become 30,000 dots.</p><p>It is also a safety part. If it ever cracks, the phone notices and switches the lasers off, because without it the light would be too strong.</p>
+  </div>
+</section>
+<section class="ans" data-view="vcsel:ans"><p class="sign">It makes copies.</p></section>
+<section class="say" data-view="code:say" id="you" data-name="You, as numbers"><h2 class="sign">But how does it know it is you?</h2></section>
+<section class="stop">
+  <div class="block" data-view="code">
+    <h3>A face becomes a list</h3>
+    <p>The depth map and the infrared picture go into a neural network, which was trained on a very large number of faces. Out comes a list of numbers. Two pictures of you give nearly the same list. You and your neighbour do not.</p>
+  </div>
+  <div class="block" data-view="vault">
+    <h3>Compared behind a wall</h3>
+    <p>The list from the day you set it up is kept in the <b>Secure Enclave</b>, a small locked computer on the chip. The new list goes in, and only yes or no comes out. No app sees your face, and neither does Apple.</p><p>When you grow a beard or buy glasses, it lets the list drift along with you.</p><dl class="pair"><div><dt>iPhone, Face ID</dt><dd>Less than 1 in 1,000,000 that a stranger gets in</dd></div><div><dt>Google Pixel</dt><dd>Good enough for payments since the Pixel 8</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="code:ans"><p class="sign">Your numbers match.</p></section>
+<section class="say" data-view="lidar:say" id="lidar" data-name="LiDAR"><h2 class="sign">And the one on the back?</h2></section>
+<section class="stop">
+  <div class="block" data-view="lidar">
+    <h3>It throws light and waits</h3><p class="fate">LiDAR</p>
+    <p>On the back of a Pro iPhone is another laser. It sends a short flash as a grid of dots, and starts a clock. The further the wall, the later the dot comes back.</p><p>Light covers 30 centimetres in a billionth of a second, so this is a very quick clock. It works up to about five metres.</p>
+  </div>
+  <div class="block" data-view="spad">
+    <h3>A sensor that hears a pin drop</h3><p class="fate">SPAD, a sensor for single photons</p>
+    <p>What returns is a few single particles of light. Each cell of this sensor is kept on the edge, like a snow slope before an avalanche. One particle is enough to set it off, and the chip writes down the time.</p><p>It does this again and again, thousands of times, and takes the moment that comes up most.</p>
+  </div>
+  <div class="block" data-view="scan">
+    <h3>And a room appears</h3>
+    <p>With that, the phone knows where the floor is before you have moved. A virtual chair stands still on it, and the camera can focus in a room too dark to see in.</p><dl class="pair"><div><dt>Face ID</dt><dd>Bends a pattern. Very fine, and close up</dd></div><div><dt>LiDAR</dt><dd>Times a flash. Coarser, and across a room</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="lidar:ans"><p class="sign">It counts the wait.</p></section>
+<section class="say" data-view="pixel:say" id="without" data-name="Without the dots"><h2 class="sign">Do you need all this?</h2></section>
+<section class="stop">
+  <div class="block" data-view="pixel">
+    <h3>One camera and a lot of learning</h3>
+    <p>A Google Pixel has no dots and no infrared lamp on the front. A neural network looks at an ordinary picture and judges whether it sees a real face. It has learned what screens, prints and masks look like.</p><p>That costs less and leaves more room for the screen. In the dark, though, there is nothing for the camera to see.</p><dl class="pair"><div><dt>iPhone, Face ID</dt><dd>Works in total darkness, needs room at the top</dd></div><div><dt>Google Pixel</dt><dd>Needs some light, needs only a small hole</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="pixel:ans"><p class="sign">Not by day.</p></section>
+<section class="talk" data-view="face:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Three ways to see</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three ways to see"><table class="board"><thead><tr><td></td><th scope="col">Face ID</th><th scope="col">LiDAR</th><th scope="col">Pixel face unlock</th></tr></thead><tbody>
+      <tr><th scope="row">Measures</th><td>The shape of a face</td><td>The shape of a room</td><td>A flat picture</td></tr>
+      <tr><th scope="row">By</th><td>How dots shift</td><td>How long light takes</td><td>Learning from examples</td></tr>
+      <tr><th scope="row">Its own light</th><td>Infrared lamp and dots</td><td>Infrared flashes</td><td>None</td></tr>
+      <tr><th scope="row">Reaches</th><td>An arm’s length</td><td>About 5 metres</td><td>An arm’s length</td></tr>
+      <tr><th scope="row">In the dark</th><td>Works</td><td>Works</td><td>Does not</td></tr>
+      <tr><th scope="row">Used for</th><td>Unlocking and paying</td><td>Focus, measuring, AR</td><td>Unlocking and paying</td></tr>
+    </tbody></table></div>
+    <p>Neither way is wrong. One brings more hardware, the other more training.</p>
+  </div>
+</section>
+<section class="talk last" data-view="face:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A depth sensor sends out light it knows, and looks at what comes back.</p>
+      <ul>
+        <li data-hue="rose"><b>The flood lamp</b> makes night look like day.</li>
+        <li data-hue="violet"><b>The infrared camera</b> sees only that light.</li>
+        <li data-hue="orange"><b>The dot projector</b> throws a pattern that every bump shifts.</li>
+        <li data-hue="gold"><b>VCSELs</b> are the tiny lasers that make it.</li>
+        <li data-hue="sky"><b>The splitter</b> turns a few hundred dots into 30,000.</li>
+        <li data-hue="teal"><b>The neural network</b> turns a face into a list of numbers.</li>
+        <li data-hue="lime"><b>The Secure Enclave</b> compares the lists and says only yes or no.</li>
+        <li data-hue="azure"><b>LiDAR</b> times the light, with a sensor that notices single photons.</li>
+      </ul>
+      <h3>Two ways to measure depth</h3>
+      <p><b>Shift:</b> how far has the dot moved? <b>Time:</b> how long did it take?</p>
+      <h3>Apple and Google</h3>
+      <p>Apple <b>measures</b> the face. Google <b>recognises</b> it.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="face:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>Nobody posed for this face.</b> It is a formula. The dots are fewer than the real ones, and the parts of the projector are pulled apart and simplified. Real infrared has no colour.</p><p><b>The 30,000 dots</b> and the odds of one in a million are Apple's. The number of lasers and the working of the splitter come from teardowns of earlier models. Sources differ on how many dots the LiDAR scanner sends. Its reach of five metres is what Apple gave when it introduced it.</p>
+      <ul class="links">
+        <li><a href="https://support.apple.com/guide/security/sec067eb0c9e/web">Apple: Face ID security</a></li>
+        <li><a href="https://support.apple.com/102381">Apple: about Face ID</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Face_ID">Wikipedia: Face ID</a></li>
+        <li><a href="https://www.eetasia.com/look-inside-ipad-pro-11s-lidar-scanner/">EE Times Asia: inside the LiDAR scanner</a></li>
+        <li><a href="https://9to5google.com/2023/08/18/pixel-face-unlock-future/">9to5Google: the Pixel's face unlock</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Face%20ID%20and%20LiDAR&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/face/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=2"></script>
+<script src="../engine/journey.js?v=2"></script>
+<script src="../engine/kit.js?v=2"></script>
+<script src="page.js?v=1"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

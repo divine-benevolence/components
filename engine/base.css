@@ -56,7 +56,9 @@ main { position: relative; }
 .block h4 { font-size: 1.45rem; }
 .block > .fate { margin-top: .4rem; color: var(--lamp); font-size: 1.12rem; }
 .aside, .note { color: var(--text-2); font-size: 1rem; }
-.live .block { transition: opacity .5s; opacity: .12; text-shadow: 0 0 .35em var(--night), 0 0 .9em var(--night); }
+.live .block { transition: opacity .5s; opacity: .12; contain: layout style; }
+.live .col { contain: layout style; }
+@media (min-aspect-ratio: 85/100) { .live .block { text-shadow: 0 0 .35em var(--night), 0 0 .9em var(--night); } }
 .live .block.on { opacity: 1; }
 
 dl.facts div { display: grid; grid-template-columns: 6rem 1fr; gap: .8rem; padding: .5rem 0; border-top: 1px solid var(--line); }
@@ -152,3 +154,9 @@ div.wait i { position: absolute; inset: 0; background: var(--lamp); transform: s
 .go { display: inline-block; padding: .55rem 1.1rem; border-radius: 6px; background: var(--lamp); color: var(--night); font-weight: 600; text-decoration: none; text-shadow: none; }
 .go:hover { background: var(--hot); color: var(--night); }
 #labels .soon { opacity: 0; color: var(--text-2); }
+
+/* a choice for the reader, at the top of a page */
+.picks { display: flex; flex-wrap: wrap; gap: .5rem; }
+.picks button { font: 500 1rem/1.2 var(--sans); color: var(--text); background: rgba(20, 20, 48, .8); border: 1px solid var(--line); border-radius: 6px; padding: .55rem .9rem; cursor: pointer; }
+.picks button:hover { border-color: var(--lamp); }
+.picks button[aria-pressed="true"] { background: var(--lamp); border-color: var(--lamp); color: var(--night); }

@@ -21,7 +21,7 @@ CCD += [('spine', 51, .482, .016, .52, .8205), ('l3', 50, .287, .016, .714, .820
 IOD = [('mem', 61, .865, .155, 1, .985), ('link', 62, .27, .895, .84, .985), ('io', 63, 0, 0, 1, .155), ('io', 63, 0, .155, .06, .985), ('mid', 64, .06, .155, .865, .985)]
 # the eight-core die is turned round, so that its link faces the other die, as it does in the package
 CCD = [(n, i, 1 - x1, 1 - y1, 1 - x0, 1 - y0) for n, i, x0, y0, x1, y1 in CCD]
-PLAN = {'ccd': (CCD, 9000, 1920, 74, 180, None), 'iod': (IOD, 6000, 1440, 66, 0, [(0, (5, 5, 34)), (.2, (14, 10, 92)), (.36, (40, 26, 190)), (.55, (150, 84, 205)), (.75, (244, 138, 92)), (1, (255, 236, 200))])}
+PLAN = {'ccd-small': (CCD, 4600, 1920, 74, 180, None), 'ccd': (CCD, 9000, 1920, 74, 180, None), 'iod': (IOD, 6000, 1440, 66, 0, [(0, (5, 5, 34)), (.2, (14, 10, 92)), (.36, (40, 26, 190)), (.55, (150, 84, 205)), (.75, (244, 138, 92)), (1, (255, 236, 200))])}
 
 def main(name, src, dst):
     D, LEAVES, wide, q, turn, tint = PLAN[name]; im = Image.open(src).rotate(turn); im = im.resize((wide, round(wide * im.height / im.width)), Image.LANCZOS)

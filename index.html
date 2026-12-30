@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
-<link rel="stylesheet" href="engine/base.css?v=1">
+<link rel="stylesheet" href="engine/base.css?v=2">
 <script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
 </head>
 <body>
@@ -54,25 +54,29 @@
     <p class="fate">Apple M6 and AMD Ryzen</p>
     <p><a class="go" href="cpu/">Open the processor</a></p>
   </div>
-  <div class="block" data-view="gpu" id="gpu" data-name="Graphics card">
-    <h2>Graphics card</h2>
-    <p>Thousands of simple calculators in step. Why the chip that draws games is also the one that trains AI.</p>
-    <p class="fate">Nvidia and AMD</p><p class="note">Coming next</p>
+  <div class="block" data-view="ai" id="ai" data-name="AI accelerator">
+    <h2>AI accelerator</h2>
+    <p>The machine that guesses. Leave a sentence unfinished, and follow it through a chip that only multiplies and adds.</p>
+    <p class="fate">Nvidia Rubin and Google's TPU</p>
+    <p><a class="go" href="ai/">Open the accelerator</a></p>
   </div>
-  <div class="block" data-view="memory" id="memory" data-name="Memory">
-    <h2>Memory</h2>
-    <p>Billions of tiny buckets of charge, all of them leaking. It has to read itself again many times a second, or forget.</p>
-    <p class="fate">Laptop memory and the stacks beside AI chips</p><p class="note">Not written yet</p>
+  <div class="block" data-view="radio" id="radio" data-name="Wi-Fi, 5G and GPS">
+    <h2>Wi-Fi, 5G and GPS</h2>
+    <p>The air is full of voices. See the waves that are passing through you now, and how a message gets on one.</p>
+    <p class="fate">Apple N1 and C2, and Qualcomm</p>
+    <p><a class="go" href="radio/">Open the radio</a></p>
   </div>
-  <div class="block" data-view="ssd" id="ssd" data-name="SSD">
-    <h2>SSD</h2>
-    <p>How to trap electrons for years without power, in a tower hundreds of floors high.</p>
-    <p class="fate">Samsung and SanDisk</p><p class="note">Not written yet</p>
+  <div class="block" data-view="motion" id="motion" data-name="Motion sensors">
+    <h2>Motion sensors</h2>
+    <p>Something in your phone is moving: a weight on springs, smaller than a grain of rice, that knows which way is down.</p>
+    <p class="fate">Bosch and ST</p>
+    <p><a class="go" href="motion/">Open the sensor</a></p>
   </div>
-  <div class="block" data-view="board" id="board" data-name="Motherboard">
-    <h2>Motherboard</h2>
-    <p>The land the cities are built on. Most of it is about delivering power, very evenly.</p>
-    <p class="fate">A desktop board and the inside of a MacBook</p><p class="note">Not written yet</p>
+  <div class="block" data-view="face" id="face" data-name="Face ID and LiDAR">
+    <h2>Face ID and LiDAR</h2>
+    <p>It knows you in the dark. Tens of thousands of dots you never see, and a clock that times light.</p>
+    <p class="fate">Apple Face ID and Google Pixel</p>
+    <p><a class="go" href="face/">Open the scanner</a></p>
   </div>
   <div class="block" data-view="camera" id="camera" data-name="Camera">
     <h2>Camera</h2>
@@ -94,15 +98,53 @@
     <p>Look closely enough at white on a screen, and it is red, green and blue, standing close together.</p>
     <p class="fate">OLED and mini-LED</p><p class="note">Not written yet</p>
   </div>
-  <div class="block" data-view="watch" id="watch" data-name="System in a package">
-    <h2>System in a package</h2>
-    <p>A whole computer, with its radios and sensors, poured into one block of resin and worn on a wrist.</p>
-    <p class="fate">Apple Watch and Galaxy Watch</p><p class="note">Not written yet</p>
+  <div class="block" data-view="touch" id="touch" data-name="Touch and fingerprint">
+    <h2>Touch and fingerprint</h2>
+    <p>A net of wires too thin to see, that feels your finger before it lands. And the light or sound that reads its ridges.</p>
+    <p class="fate">Samsung and Apple</p>
+    <p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="memory" id="memory" data-name="Memory">
+    <h2>Memory</h2>
+    <p>Billions of tiny buckets of charge, all of them leaking. It has to read itself again many times a second, or forget.</p>
+    <p class="fate">Laptop memory and the stacks beside AI chips</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="gpu" id="gpu" data-name="Graphics card">
+    <h2>Graphics card</h2>
+    <p>Thousands of simple calculators in step. Why the chip that draws games is also the one that trains AI.</p>
+    <p class="fate">Nvidia and AMD</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="ssd" id="ssd" data-name="SSD">
+    <h2>SSD</h2>
+    <p>How to trap electrons for years without power, in a tower hundreds of floors high.</p>
+    <p class="fate">Samsung and SanDisk</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="board" id="board" data-name="Motherboard">
+    <h2>Motherboard</h2>
+    <p>The land the cities are built on. Most of it is about delivering power, very evenly.</p>
+    <p class="fate">A desktop board and the inside of a MacBook</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="battery" id="battery" data-name="Battery and charger">
+    <h2>Battery and charger</h2>
+    <p>Lithium that moves from one side to the other and back, a thousand times. And a charger that shrank to the size of an egg.</p>
+    <p class="fate">A phone's battery and an electric car's</p>
+    <p class="note">Not written yet</p>
   </div>
   <div class="block" data-view="ports" id="ports" data-name="Ports">
     <h2>Ports</h2>
     <p>Twenty-four pins that work either way up, and what they say to each other before anything else happens.</p>
     <p class="fate">USB-C, HDMI and DisplayPort</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="watch" id="watch" data-name="System in a package">
+    <h2>System in a package</h2>
+    <p>A whole computer, with its radios and sensors, poured into one block of resin and worn on a wrist.</p>
+    <p class="fate">Apple Watch and Galaxy Watch</p><p class="note">Not written yet</p>
+  </div>
+  <div class="block" data-view="euv" id="euv" data-name="Chip printer">
+    <h2>The machine that prints chips</h2>
+    <p>Drops of tin, a laser, and the flattest mirrors ever made. It is as big as a bus, and everything on this board depends on it.</p>
+    <p class="fate">ASML's EUV machines</p>
+    <p class="note">Not written yet</p>
   </div>
 </section>
 
@@ -119,9 +161,9 @@
   <span class="footer-links"><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Components&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Send feedback</a></span>
 </footer>
 
-<script src="engine/stage.js?v=1"></script>
-<script src="engine/journey.js?v=1"></script>
-<script src="hub.js?v=1"></script>
+<script src="engine/stage.js?v=2"></script>
+<script src="engine/journey.js?v=2"></script>
+<script src="hub.js?v=2"></script>
 <script src="/assets/footbar.js" defer></script>
 </body>
 </html>

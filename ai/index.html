@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI accelerator: The machine that guesses — Karamjot Singh</title>
+<meta name="description" content="What is inside the chips that run AI, and what is each part for? Follow one unfinished sentence through Nvidia's Rubin and Google's TPU.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/ai/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/ai/">
+<meta property="og:title" content="The machine that guesses">
+<meta property="og:description" content="What is inside the chips that run AI, and what is each part for? Follow one unfinished sentence through Nvidia's Rubin and Google's TPU.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/ai/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=2">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="pkg:hero">
+  <h1 class="sign">The machine that guesses</h1>
+  <div class="hero-text">
+    <p>Leave a sentence unfinished, and this chip will finish it. Pick one, then scroll, and go in with it.</p>
+    <div class="picks live-only" role="group" aria-label="Pick a sentence"><button type="button" data-pick="0" aria-pressed="true">Once upon a …</button><button type="button" data-pick="1" aria-pressed="false">Actions speak louder than …</button><button type="button" data-pick="2" aria-pressed="false">The early bird catches the …</button></div>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="pkg" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>An AI model is a very long list of numbers. To answer you, a computer multiplies your words with nearly all of them, adds up the results, and gets one word. Then it does all of it again for the next word.</p><p>An <b>AI accelerator</b> is a chip built for that and hardly anything else. It has two problems to solve: do an enormous number of multiplications at once, and get the numbers there in time. The second is harder.</p><p>Two will show you round. <b>Nvidia's Rubin</b> grew out of graphics cards. <b>Google's TPU</b> was made for this from the start.</p>
+  </div>
+</section>
+<section class="say" data-view="words:say" id="words" data-name="Words into numbers"><h2 class="sign">“<span class="swap sentence">Once upon a</span>” what?</h2></section>
+<section class="stop">
+  <div class="block" data-view="words">
+    <h3>Words become numbers</h3>
+    <p>A chip cannot multiply a word. So each word, or piece of one, is looked up in a table and swapped for a list of several thousand numbers.</p><p>Here every row is one word, and every bar one of its numbers. Words that mean similar things have similar rows. That was not written down by anybody. It came out of the training.</p>
+  </div>
+  <div class="block" data-view="mix">
+    <h3>Then they look at each other</h3>
+    <p>“Bank” means one thing beside “river” and another beside “money”. So every word compares itself with every word before it and takes something from the ones that matter.</p><p>This step is called <b>attention</b>. It is also only multiplying and adding.</p>
+  </div>
+</section>
+<section class="say" data-view="grid:say" id="sum" data-name="One sum"><h2 class="sign">So what does the chip do all day?</h2></section>
+<section class="stop">
+  <div class="block" data-view="cell">
+    <h3>One small sum</h3>
+    <p>Take a number that arrives. Multiply it by a number that lives here. Add what came from the neighbour, and pass it on.</p><p>That is the entire job of this cell. It is called a <b>multiply and add</b>, and a chip like Rubin does tens of thousands of trillions of them in a second.</p>
+  </div>
+  <div class="block" data-view="grid">
+    <h3>A grid that beats like a heart</h3>
+    <p>Put the cells in a grid and feed numbers in from one side. At every tick they all move one place to the right, while the sums move down and grow. When a sum falls out at the bottom, it is finished.</p><p><b>Why it is needed:</b> fetching a number costs far more than multiplying it. In this grid each number is fetched once and used by a whole row.</p><p class="aside">It is called a systolic array, after the beat of the heart. Google's first TPU, in 2015, had one of 256 by 256 cells.</p>
+  </div>
+  <div class="block" data-view="fp">
+    <h3>Rough numbers are good enough</h3>
+    <p>The left wave is kept with great care, 32 bits for each bar. The right one has 4 bits, which allows only 16 different heights. You can still see the wave.</p><p>A neural network can too. A smaller number is quicker to move and needs a far smaller multiplier, so the same chip does much more. Most of the recent jumps in speed come from this.</p>
+  </div>
+</section>
+<section class="ans" data-view="grid:ans"><p class="sign">Multiply, and add.</p></section>
+<section class="say" data-view="pkg:say" id="chips" data-name="Two ways to build one"><h2 class="sign">Why not use a normal processor?</h2></section>
+<section class="stop">
+  <div class="block" data-view="gpu">
+    <h3>Rubin: thousands of small cores</h3><p class="fate">336 billion transistors</p>
+    <p>A CPU core spends most of its space on being clever: guessing, reordering, remembering. There is nothing to guess here. The next million sums are known in advance.</p><p>So Nvidia fills two dies, each as big as a die can be printed, with thousands of simple cores that move in step. Each group has its own small grids.</p>
+  </div>
+  <div class="block" data-view="tpu">
+    <h3>TPU: a few very large grids</h3>
+    <p>Google leaves out even more. No graphics, no small cores to speak of. A few huge grids, memory next to them, and a program that has planned every move before it starts.</p><p><b>What it costs:</b> it is excellent at the sums it was planned for and awkward at anything else. Rubin will run almost any program you can write for it.</p><dl class="pair"><div><dt>Nvidia Rubin</dt><dd>Flexible. You can buy one, or rent one nearly anywhere</dd></div><div><dt>Google TPU 8t</dt><dd>Specialised. You can only rent it, from Google</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="pkg:ans"><p class="sign">Nothing to guess.</p></section>
+<section class="say" data-view="hbm:say" id="memory" data-name="The memory"><h2 class="sign">Where do all the numbers live?</h2></section>
+<section class="stop">
+  <div class="block" data-view="hbm">
+    <h3>In a tower</h3><p class="fate">HBM, eight towers on a Rubin</p>
+    <p>These are ordinary memory chips, ground thinner than paper and stacked twelve high. Thousands of copper pins run straight down through all of them, like lift shafts.</p><p>It is called <b>high bandwidth memory</b>. A normal memory stick has 64 data wires. One of these towers has 2,048.</p>
+  </div>
+  <div class="block" data-view="inter">
+    <h3>On the doorstep</h3>
+    <p>The towers stand a few millimetres from the calculator, and both sit on a thin layer that holds nothing but wires. That many wires would never fit on a circuit board.</p><dl class="pair"><div><dt>Nvidia Rubin</dt><dd>288 GB, at about 20,000 GB a second</dd></div><div><dt>Google TPU 8t</dt><dd>216 GB, at about 6,500 GB a second</dd></div></dl>
+  </div>
+  <div class="block" data-view="wall">
+    <h3>Why it is the real limit</h3>
+    <p>Say a model has 70 billion numbers, squeezed to 4 bits each. That is 35 GB, and the chip has to read all of it for every single word. Rubin can do that more than 500 times a second. The desktop chip from <a href="../cpu/">the processor page</a> could do it about twice.</p><p>Much of the time, the calculators stand and wait. When people talk about a memory wall, they mean this.</p>
+  </div>
+</section>
+<section class="ans" data-view="hbm:ans"><p class="sign">On the doorstep.</p></section>
+<section class="say" data-view="hall:say" id="many" data-name="Many as one"><h2 class="sign">And if one is not enough?</h2></section>
+<section class="stop">
+  <div class="block" data-view="rack">
+    <h3>A cupboard that is one computer</h3>
+    <p>The largest models have trillions of numbers and do not fit in one chip. So 72 Rubins stand in one rack, wired so tightly that any of them can use the memory of any other.</p><p>A thick spine of copper cables runs down the back. Light would carry further, but copper needs less power.</p>
+  </div>
+  <div class="block" data-view="hall">
+    <h3>And a hall that is one computer</h3>
+    <p>Google wires 9,600 TPUs into one pod. Each talks directly only to its neighbours, so a number crosses the hall like a bucket down a line of people.</p><p><b>Why it is needed:</b> training. The model reads a large part of the text on the internet, corrects itself a little, and starts again, for months.</p><dl class="pair"><div><dt>Nvidia Rubin</dt><dd>72 in a rack, all connected to all</dd></div><div><dt>Google TPU 8t</dt><dd>9,600 in a pod, each to its neighbours</dd></div></dl>
+  </div>
+  <div class="block" data-view="cool">
+    <h3>Who pays for it</h3>
+    <p>One such rack takes about as much power as 70 kettles, all boiling, day and night. Air cannot carry that away. Water runs through metal plates that lie right on the chips.</p><p>This is why AI companies now talk about power stations as much as about chips.</p>
+  </div>
+</section>
+<section class="say" data-view="guess:say" id="guess" data-name="The answer"><h2 class="sign">So, “<span class="swap sentence">Once upon a</span>” what?</h2></section>
+<section class="stop">
+  <div class="block" data-view="guess">
+    <h3>A list of chances</h3>
+    <p>After all that multiplying, one number is left for every word the model knows. The higher the number, the likelier the word. Usually it takes the one at the top, and sometimes, on purpose, one a little lower.</p><p>It adds the word to your sentence, and the whole trip starts again from the beginning.</p><p class="aside">The percentages here are made up. A real model would be just as sure about these three.</p>
+  </div>
+</section>
+<section class="ans" data-view="guess:ans"><p class="sign"><span class="swap word">time.</span></p></section>
+<section class="talk" data-view="pkg:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Three of them, side by side</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Three of them, side by side"><table class="board"><thead><tr><td></td><th scope="col">Nvidia Rubin</th><th scope="col">Google TPU 8t</th><th scope="col">Google TPU 8i</th></tr></thead><tbody>
+      <tr><th scope="row">Came out</th><td>Second half of 2026</td><td>Announced April 2026</td><td>Announced April 2026</td></tr>
+      <tr><th scope="row">Made for</th><td>Training and answering</td><td>Training</td><td>Answering</td></tr>
+      <tr><th scope="row">How it multiplies</th><td>Thousands of small cores</td><td>A few large grids</td><td>A few large grids</td></tr>
+      <tr><th scope="row">Memory</th><td>288 GB of HBM4</td><td>216 GB of HBM3e</td><td>288 GB of HBM3e</td></tr>
+      <tr><th scope="row">Memory speed</th><td>About 20 TB a second</td><td>6.5 TB a second</td><td>8.6 TB a second</td></tr>
+      <tr><th scope="row">Works together with</th><td>72 in one rack</td><td>9,600 in one pod</td><td>About 1,000 in one pod</td></tr>
+      <tr><th scope="row">Where to get one</th><td>Buy it, or most clouds</td><td>Google Cloud</td><td>Google Cloud</td></tr>
+    </tbody></table></div>
+    <p>Do not read too much into who has the larger number. What counts is how many words come out for each unit of electricity, and that depends on the model, the software and the building around it.</p>
+  </div>
+</section>
+<section class="talk last" data-view="pkg:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>An AI accelerator multiplies and adds, and spends everything else on feeding itself.</p>
+      <ul>
+        <li data-hue="gold"><b>Numbers for words:</b> each word becomes a list of thousands of numbers.</li>
+        <li data-hue="orange"><b>Multiply and add</b> is the only sum there is, done trillions of times.</li>
+        <li data-hue="violet"><b>A systolic array</b> is a grid that uses each number many times before letting go of it.</li>
+        <li data-hue="azure"><b>Small numbers,</b> 4 or 8 bits, are quicker to move and good enough.</li>
+        <li data-hue="lime"><b>HBM</b> is memory in a tower, a few millimetres from the calculator.</li>
+        <li data-hue="copper"><b>The interposer</b> is the layer of wires that both of them stand on.</li>
+        <li data-hue="sky"><b>The links</b> make 72 chips, or 9,600, behave like one.</li>
+        <li data-hue="rose"><b>Cooling</b> decides how many of them fit in a room.</li>
+      </ul>
+      <h3>Nvidia and Google</h3>
+      <p>Nvidia builds <b>many small cores</b> that can do anything. Google builds <b>a few huge grids</b> that do one thing.</p>
+      <h3>And the word?</h3>
+      <p>It is <b>the likeliest one on a list</b>. The machine does not look the answer up.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="pkg:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>The chips are drawn.</b> The number of dies and memory towers follows what is published. What the dies look like inside is invented, and so is where the towers stand.</p><p><b>The numbers</b> for Rubin are Nvidia's, as reported in 2026. Reports differ on the memory speed that finally shipped, between 19 and 22 TB a second, so I wrote about 20. The TPU figures are Google's. One kettle is 3 kW; reports put the Rubin rack at up to about 227 kW.</p><p><b>The grid has 8 by 8 cells</b> so that you can follow them. Real ones have far more. The size of the TPU 8t's grids is not published. The 70 billion example ignores tricks that let many people share one reading of the model.</p>
+      <ul class="links">
+        <li><a href="https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive">Google: TPU 8t and TPU 8i, a deep dive</a></li>
+        <li><a href="https://www.datacenterdynamics.com/en/news/google-unveils-eighth-generation-tpus-two-dedicated-training-and-inference-chips/">DCD: eighth-generation TPUs</a></li>
+        <li><a href="https://www.tomshardware.com/tech-industry/semiconductors/google-splits-its-tpu-into-two-chips-for-the-first-time-with-training-and-inference-variants">Tom's Hardware: Google splits its TPU</a></li>
+        <li><a href="https://hashrateindex.com/blog/nvidia-vera-rubin-nvl72-specs-breakdown/">Hashrate Index: Vera Rubin NVL72</a></li>
+        <li><a href="https://www.tomshardware.com/pc-components/ram/jedec-finalizes-hbm4-memory-standard-with-major-bandwidth-and-efficiency-upgrades">Tom's Hardware: HBM4 is final</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20AI%20accelerator&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/ai/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=2"></script>
+<script src="../engine/journey.js?v=2"></script>
+<script src="../engine/kit.js?v=2"></script>
+<script src="page.js?v=1"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

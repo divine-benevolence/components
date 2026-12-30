@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wi-Fi, 5G and GPS: The air is full of voices — Karamjot Singh</title>
+<meta name="description" content="How does a message leave your phone without a wire? Follow two letters out through Wi-Fi, 5G, Bluetooth and GPS, and see what each part of a radio is for.">
+<meta name="author" content="Karamjot Singh">
+<link rel="canonical" href="https://divine-benevolence.github.io/components/radio/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Karamjot Singh">
+<meta property="og:url" content="https://divine-benevolence.github.io/components/radio/">
+<meta property="og:title" content="The air is full of voices">
+<meta property="og:description" content="How does a message leave your phone without a wire? Follow two letters out through Wi-Fi, 5G, Bluetooth and GPS, and see what each part of a radio is for.">
+<meta property="og:image" content="https://divine-benevolence.github.io/components/radio/cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-30">
+<meta name="theme-color" content="#04040C">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cstyle%3Epath%7Bstroke:%230E0E0E%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23F5F5F5%7D%7D%3C/style%3E%3Cpath d='M33 5Q30 31.5 15.7 54Q40.7 43.7 58.2 23Q32 17 6.3 25Q29.7 35.2 45.8 55' fill='none' stroke-width='6.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap">
+<link rel="stylesheet" href="../engine/base.css?v=2">
+<script>document.documentElement.className = 'live wait'; setTimeout(function () { document.documentElement.classList.remove('wait'); }, 15000);</script>
+</head>
+<body>
+<a class="skip" href="#answer">Skip to the short answer</a>
+<canvas id="world" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="../">Components</a>
+  <div class="bar-right">
+    <button type="button" id="flat" aria-pressed="false">Text only</button>
+    <details class="jump" id="jump"><summary>Jump to</summary><nav aria-label="Parts of this page"></nav></details>
+  </div>
+</header>
+
+<main>
+<article>
+<section class="hero" data-view="room:hero">
+  <h1 class="sign">The air is full of voices</h1>
+  <div class="hero-text">
+    <p>Right now, dozens of messages are passing through you. This page makes them visible. Send one of your own, then scroll and go with it.</p>
+    <div class="picks live-only"><button type="button" id="send">Send “hi”</button></div>
+    <p class="by">Karamjot Singh, 30 December 2026</p>
+  </div>
+</section>
+
+<section class="talk" data-view="room" id="answer" data-name="The short answer">
+  <div class="col">
+    <h2>The short answer</h2>
+    <p>Shake the electricity in a piece of metal, and the space around it shakes too. The shaking travels outwards at the speed of light, and in any other piece of metal it meets, it moves the electricity a tiny bit. That is radio. There is nothing else to it.</p><p>Wi-Fi, 5G, Bluetooth and GPS all do this. They differ in how fast they shake, how far they reach, and in the tricks they use to carry a message and to stay out of each other's way.</p><p>Two sets of chips will show you round: <b>Apple's N1 and C2</b>, and <b>Qualcomm's FastConnect</b>, which is in many Android phones.</p>
+  </div>
+</section>
+<section class="say" data-view="ant:say" id="antenna" data-name="The antenna"><h2 class="sign">How does it leave without a wire?</h2></section>
+<section class="stop">
+  <div class="block" data-view="ant">
+    <h3>Antenna</h3><p class="fate">A strip of metal, as long as the wave asks</p>
+    <p>Push the electrons in a metal strip up and down, five billion times a second, and rings leave it like rings on a pond.</p><p><b>Why it is needed:</b> it is the only part that touches the air. Everything behind it is there to shake it in exactly the right way, or to listen.</p>
+  </div>
+  <div class="block" data-view="len">
+    <h3>Why it is that size</h3>
+    <p>It works best at about a quarter of the length of the wave. For Wi-Fi that is one to three centimetres, so it fits in a phone. For FM radio it is 75, which is why old radios had a rod.</p><p>Look at the metal edge of an iPhone. The thin lines in it cut the frame into pieces, and the pieces are its antennas.</p>
+  </div>
+</section>
+<section class="ans" data-view="ant:ans"><p class="sign">By shaking.</p></section>
+<section class="say" data-view="wave:say" id="message" data-name="Writing on a wave"><h2 class="sign">But a wave says nothing.</h2></section>
+<section class="stop">
+  <div class="block" data-view="plain">
+    <h3>A wave on its own</h3>
+    <p>This one just goes up and down. It tells the other side that somebody is there, and nothing more.</p>
+  </div>
+  <div class="block" data-view="bent">
+    <h3>Bend it a little</h3>
+    <p>So change it. Make it a little higher or lower, or let it start a little early or late, and hold that for a few millionths of a second. The other side sees the difference and knows which one you meant.</p>
+  </div>
+  <div class="block" data-view="qam">
+    <h3>A table of 4,096 dots</h3>
+    <p>Agree on 64 steps one way and 64 the other, and there are 4,096 places to land. Each one stands for 12 bits, so a single bent piece of wave says 12 zeros and ones. Your “hi” is 16.</p><p><b>The catch:</b> noise nudges every dot. Walk away from the router, and the dots start to blur into each other. Then both sides switch to a table with fewer dots. That is why Wi-Fi gets slower long before it breaks.</p><p class="aside">This is called QAM. Wi-Fi 7 uses up to 4,096 dots, Wi-Fi 6 up to 1,024.</p>
+  </div>
+</section>
+<section class="ans" data-view="wave:ans"><p class="sign">So bend it.</p></section>
+<section class="say" data-view="band:say" id="bands" data-name="Bands and filters"><h2 class="sign">How do they not all talk at once?</h2></section>
+<section class="stop">
+  <div class="block" data-view="band">
+    <h3>Everybody gets a lane</h3>
+    <p>They shake at different speeds. FM radio 100 million times a second, GPS 1.6 billion, Wi-Fi 2.4, 5 or 6 billion. Governments decide who may use which lane, and sell some of them for billions.</p><p>Slow waves go through walls and round corners and carry little. Quick ones carry a lot and are stopped by a hand.</p>
+  </div>
+  <div class="block" data-view="filter">
+    <h3>Filters</h3><p class="fate">A bell for every lane</p>
+    <p>The antenna hears all of it at once. A <b>filter</b> lets one lane through and stops the rest. The best are tiny slices of crystal that ring at one speed only, like a wine glass.</p><p><b>Why it is needed:</b> your own phone may be shouting on the lane next door, a billion times louder than what you want to hear. A modern phone has dozens of these.</p>
+  </div>
+</section>
+<section class="ans" data-view="band:ans"><p class="sign">One lane each.</p></section>
+<section class="say" data-view="chain:say" id="chip" data-name="Inside a radio"><h2 class="sign">What is inside the chip?</h2></section>
+<section class="stop">
+  <div class="block" data-view="amp">
+    <h3>First, make it louder</h3>
+    <p>What arrives is unbelievably weak, often less than a billionth of a milliwatt. An <b>amplifier</b> right behind the antenna makes it bigger, and it has to add almost no noise of its own.</p><p>In the other direction a <b>power amplifier</b> does the shouting. It is the part that makes a phone warm in places with bad reception.</p>
+  </div>
+  <div class="block" data-view="mix">
+    <h3>Then, slow it down</h3>
+    <p>Five billion shakes a second is too quick to look at. The <b>mixer</b> multiplies it with a steady wave made on the chip, and what is left is the message, moving slowly enough to measure.</p>
+  </div>
+  <div class="block" data-view="modem">
+    <h3>Then, make sense of it</h3>
+    <p>A <b>converter</b> turns the wave into numbers, and the <b>modem</b> finds the dots, corrects the mistakes, and hands over your zeros and ones. This is most of the chip.</p><p>It also cleans up echoes. Your message arrives over many paths, off the wall, the floor and the fridge, each a little later. The modem adds them back together.</p><dl class="pair"><div><dt>Apple N1 and C2</dt><dd>N1: Wi-Fi 7, Bluetooth 6 and Thread. C2: 5G</dd></div><div><dt>Qualcomm FastConnect 7900</dt><dd>Wi-Fi 7, Bluetooth and ultra-wideband in one chip. 5G is separate</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="chain:ans"><p class="sign">Mostly listening.</p></section>
+<section class="say" data-view="beam:say" id="beam" data-name="Beams"><h2 class="sign">How does it find me?</h2></section>
+<section class="stop">
+  <div class="block" data-view="beam">
+    <h3>Many antennas make a beam</h3>
+    <p>Give a router eight antennas and let each start a hair later than the one before. In most directions the rings cancel out. In one, they all arrive together. That is a <b>beam</b>, and it turns without anything moving.</p><p><b>Why it is needed:</b> a lamp wastes its light on the whole room. A torch does not. This way the same power reaches further, and two people can use the same lane at once.</p>
+  </div>
+  <div class="block" data-view="hand">
+    <h3>And the mast follows you</h3>
+    <p>A 5G mast has 64 antennas or more, and points a beam at each phone. It moves it many times a second. When you drive out of its reach it hands you to the next mast in the middle of a word, and you do not notice.</p><dl class="pair"><div><dt>Apple N1 and C2</dt><dd>C2 in the iPhone 18 Pro, short-range 5G included</dd></div><div><dt>Qualcomm FastConnect 7900</dt><dd>Paired with a Snapdragon 5G modem</dd></div></dl>
+  </div>
+</section>
+<section class="ans" data-view="beam:ans"><p class="sign">It points.</p></section>
+<section class="say" data-view="gps:say" id="gps" data-name="GPS"><h2 class="sign">And how does it know where I am?</h2></section>
+<section class="stop">
+  <div class="block" data-view="gps">
+    <h3>By asking the time</h3><p class="fate">20,000 kilometres up</p>
+    <p>A GPS satellite says only two things, over and over: where it is, and what time it is. Your phone notes how late each message arrives. A little later means a little further away.</p><p>One satellite puts you somewhere on a sphere. Three narrow it to a point. A fourth is needed because the clock in your phone is not good enough.</p>
+  </div>
+  <div class="block" data-view="clock">
+    <h3>A very good clock</h3>
+    <p>In a millionth of a second, light travels 300 metres. So the satellites carry atomic clocks. And because clocks up there run 38 millionths of a second a day faster than ours, exactly as Einstein said they would, they are set slightly slow before launch.</p><p>Your phone never talks to them. It only listens, to a signal weaker than the noise around it, and finds it because it knows by heart what it should sound like.</p>
+  </div>
+</section>
+<section class="ans" data-view="gps:ans"><p class="sign">It listens for the time.</p></section>
+<section class="talk" data-view="room:back" id="table" data-name="The numbers">
+  <div class="col wide">
+    <h2>Who speaks where</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Who speaks where"><table class="board"><thead><tr><td></td><th scope="col">Wi-Fi 7</th><th scope="col">5G</th><th scope="col">Bluetooth</th><th scope="col">GPS</th><th scope="col">Contactless pay</th></tr></thead><tbody>
+      <tr><th scope="row">Shakes a second</th><td>2.4, 5 or 6 billion</td><td>0.6 to 40 billion</td><td>2.4 billion</td><td>1.2 and 1.6 billion</td><td>13.6 million</td></tr>
+      <tr><th scope="row">Reaches</th><td>A house</td><td>Kilometres</td><td>A room or two</td><td>20,000 km, one way</td><td>4 cm, on purpose</td></tr>
+      <tr><th scope="row">Good at</th><td>A lot, quickly</td><td>Everywhere</td><td>Little, for almost no power</td><td>Where and when</td><td>Being sure you mean it</td></tr>
+      <tr><th scope="row">In an iPhone 18 Pro</th><td>N1</td><td>C2 or a Qualcomm modem</td><td>N1</td><td>Built in</td><td>Built in</td></tr>
+    </tbody></table></div>
+    <p>They share one phone and often one antenna, and they take turns so quickly that you never see it.</p>
+  </div>
+</section>
+<section class="talk last" data-view="room:back" id="remember" data-name="What to remember">
+  <div class="col wide">
+    <div class="box">
+      <h2>What to remember</h2>
+      <p>A radio shakes metal here so that metal over there shakes too.</p>
+      <ul>
+        <li data-hue="gold"><b>The antenna</b> turns electricity into waves and back.</li>
+        <li data-hue="orange"><b>Bending the wave</b> (QAM) is how a message gets on it, 12 bits at a time.</li>
+        <li data-hue="violet"><b>Bands</b> are lanes. Slow waves reach far, quick ones carry more.</li>
+        <li data-hue="azure"><b>Filters</b> let one lane in and ring like a glass.</li>
+        <li data-hue="rose"><b>Amplifiers</b> make a whisper loud enough to work with.</li>
+        <li data-hue="teal"><b>The mixer</b> slows the wave down so that it can be measured.</li>
+        <li data-hue="lime"><b>The modem</b> finds the message in it and repairs it.</li>
+        <li data-hue="sky"><b>Beams</b> are many antennas agreeing on a direction.</li>
+      </ul>
+      <h3>And GPS?</h3>
+      <p>It is <b>four clocks and a lot of listening</b>. Your phone sends nothing.</p>
+      <h3>Apple and Qualcomm</h3>
+      <p>Apple now makes <b>its own radios</b>, one chip for near and one for far. Qualcomm sells <b>one design to everybody else</b>.</p>
+    </div>
+  </div>
+</section>
+<section class="talk sources" data-view="room:back"><div class="col"><details id="sources"><summary>Sources, and what is drawn from imagination</summary>
+      <p><b>Radio waves have no colour</b> and cannot be seen, and they are far larger, or far quicker, than they look here. The rings are slowed down about ten billion times. The room, the chip and the mast are drawn from imagination.</p><p><b>Which modem is in which iPhone 18</b> is reported differently: the smaller iPhone 18 Pro has Apple's C2, while some reports give the Pro Max a Qualcomm modem. Apple does not publish the speed of the N1.</p>
+      <ul class="links">
+        <li><a href="https://www.macobserver.com/tips/round-ups/iphone-18-pro-n1-c2-chips-wifi-7-bluetooth-6-modem-explained/">Mac Observer: what the N1 and C2 do</a></li>
+        <li><a href="https://macrumors.com/2026/09/09/iphone-18-pro-iphone-duo-new-c2-modem/">MacRumors: the C2 modem</a></li>
+        <li><a href="https://www.qualcomm.com/products/technology/wi-fi/fastconnect/fastconnect-7900">Qualcomm: FastConnect 7900</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Wi-Fi_7">Wikipedia: Wi-Fi 7</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System">Wikipedia: error analysis for GPS</a></li>
+      </ul>
+      <p><b>Made with.</b> The typeface is <a href="https://fonts.google.com/specimen/Bricolage+Grotesque">Bricolage Grotesque</a>. The page draws itself in plain WebGL.</p>
+    </details></div></section>
+</article>
+</main>
+
+<footer class="foot">
+  <span>&copy; Karamjot Singh &middot; 2026</span>
+  <span class="footer-links"><a href="../">&larr; All components</a><a href="https://divine-benevolence.github.io/">Home</a><a href="https://github.com/divine-benevolence/components/issues/new?title=Feedback%3A%20Wi-Fi%2C%205G%20and%20GPS&amp;body=Page%3A%20https%3A//divine-benevolence.github.io/components/radio/%0A%0AWhat%20is%20wrong%2C%20unclear%20or%20missing%3F%0A%0A" target="_blank" rel="noopener">Correct a fact</a></span>
+</footer>
+
+<script src="../engine/stage.js?v=2"></script>
+<script src="../engine/journey.js?v=2"></script>
+<script src="../engine/kit.js?v=2"></script>
+<script src="page.js?v=1"></script>
+<script src="/assets/footbar.js" defer></script>
+</body>
+</html>

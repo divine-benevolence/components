@@ -46,6 +46,7 @@ Plain HTML, CSS and WebGL 2. No framework, no build step.
 | [`engine/journey.js`](engine/journey.js) | Turns scrolling into a walk from one view to the next |
 | [`engine/kit.js`](engine/kit.js) | Building blocks for a new page: rings, towers, little cities, and stops |
 | [`engine/base.css`](engine/base.css) | The look shared by all pages |
+| [`engine/i18n.js`](engine/i18n.js) | Shows the pages in Chinese, from the generated dictionaries in `i18n/`. The same file as in the guides |
 | [`cpu/world.js`](cpu/world.js) | What stands in the processor's world |
 | [`cpu/page.js`](cpu/page.js) | Where the camera stands at each stop, and what is lit |
 | [`tools/build-die.py`](tools/build-die.py) | Turns a photograph of a chip into a city |
